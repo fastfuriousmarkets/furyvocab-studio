@@ -68,6 +68,12 @@
       if (where === "head" && a === "glasses") o += `<g fill="none" stroke="${N}" stroke-width="3.5"><circle cx="-18" cy="-18" r="12"/><circle cx="18" cy="-18" r="12"/><path d="M-6,-19 L6,-19"/></g>`;
       if (where === "head" && a === "cap") o += `<path d="M-40,-44 Q0,-84 40,-44 Z" fill="#2F7DE1" stroke="${N}" stroke-width="3"/><path d="M28,-46 L62,-40" stroke="${N}" stroke-width="7" stroke-linecap="round"/>`;
       if (where === "head" && a === "headset") o += `<path d="M-46,-14 Q-46,-74 0,-74 Q46,-74 46,-14" fill="none" stroke="${N}" stroke-width="7"/><rect x="-56" y="-26" width="16" height="28" rx="6" fill="#2F7DE1" stroke="${N}" stroke-width="3"/><rect x="40" y="-26" width="16" height="28" rx="6" fill="#2F7DE1" stroke="${N}" stroke-width="3"/>`;
+      if (where === "head" && a === "strawhat") o += `<ellipse cx="0" cy="-46" rx="74" ry="16" fill="#F2D27A" stroke="${N}" stroke-width="3"/><path d="M-36,-48 Q-34,-92 0,-92 Q34,-92 36,-48 Z" fill="#F2D27A" stroke="${N}" stroke-width="3"/><path d="M-35,-56 Q0,-48 35,-56 L35,-48 Q0,-40 -35,-48Z" fill="#E0384B"/>`;
+      if (where === "head" && a === "sunglasses") o += `<g stroke="${N}" stroke-width="3"><rect x="-34" y="-30" width="28" height="20" rx="8" fill="${N}"/><rect x="6" y="-30" width="28" height="20" rx="8" fill="${N}"/><path d="M-6,-22 L6,-22" fill="none"/></g><path d="M-28,-26 l8,0 M12,-26 l8,0" stroke="#fff" stroke-width="3" opacity=".7"/>`;
+      if (where === "head" && a === "santahat") o += `<path d="M-44,-46 Q-10,-120 50,-90 L36,-46Z" fill="#E0384B" stroke="${N}" stroke-width="3"/><circle cx="52" cy="-90" r="11" fill="#fff" stroke="${N}" stroke-width="3"/><rect x="-48" y="-54" width="96" height="16" rx="8" fill="#fff" stroke="${N}" stroke-width="3"/>`;
+      if (where === "head" && a === "crown") o += `<path d="M-30,-50 L-34,-84 L-16,-66 L0,-92 L16,-66 L34,-84 L30,-50Z" fill="#FFD23F" stroke="${N}" stroke-width="3" stroke-linejoin="round"/><circle cx="0" cy="-62" r="5" fill="#FF5CB8"/>`;
+      if (where === "body" && a === "backpack") o += `<path d="M-30,26 Q-24,60 -30,84 M30,26 Q24,60 30,84" stroke="#E07A5F" stroke-width="7" fill="none"/>`;
+      if (where === "body" && a === "scarf") o += `<path d="M-30,22 Q0,36 30,22 L30,32 Q0,46 -30,32Z" fill="#E0384B" stroke="${N}" stroke-width="2.5"/><path d="M14,34 L22,64 L10,66 L6,38Z" fill="#E0384B" stroke="${N}" stroke-width="2.5"/>`;
       if (where === "body" && a === "apron") o += `<path d="M-26,24 L26,24 L30,80 Q0,90 -30,80 Z" fill="#fff" stroke="${N}" stroke-width="3"/><rect x="-10" y="44" width="20" height="14" rx="3" fill="none" stroke="${N}" stroke-width="2.5"/>`;
       if (where === "body" && a === "tie") o += `<path d="M0,22 L-7,30 L0,64 L7,30 Z" fill="#E0384B" stroke="${N}" stroke-width="2.5"/>`;
       if (where === "body" && a === "vest") o += `<path d="M-34,26 L-8,26 L-4,82 L-36,74 Z M34,26 L8,26 L4,82 L36,74 Z" fill="#04213F" opacity=".85"/>`;
@@ -140,6 +146,7 @@
     let svg = "";
     for (const [id, c] of Object.entries(CH)) {
       if (t < (c.in || 0) || t > (c.out || 1e9)) continue;
+      if (c.hide && c.hide.some(([a, b]) => t >= a && t < b)) continue;
       const s = { x: c.x, y: c.y, y0: 0, rot: 0, sx: 1, sy: 1, scale: c.scale || 2.4, dir: c.dir || 1, head: 0, headY: 0, earL: 0, earR: 0,
         rs1: 12, rs2: 0, ls1: 12, ls2: 0, rl: 0, ll: 0, tail: 0, lx: 0, ly: 0, eyes: c.eyes || "normal", mouth: c.mouth || "smile", open: 0, blush: 0, blink: 0, breath: 0, lift: 0, extra: "" };
       // idle life

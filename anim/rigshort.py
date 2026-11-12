@@ -37,6 +37,19 @@ ROOM = """<svg width="1080" height="1060" viewBox="0 0 1080 1060" style="positio
 <g transform="translate(990,600)"><rect x="-38" y="80" width="76" height="80" rx="10" fill="#E07A5F" stroke="#04213F" stroke-width="6"/><path d="M0,80 C-60,10 -50,-40 -10,-60 M0,80 C40,0 70,-20 50,-70 M0,80 C0,20 10,-30 0,-90" fill="none" stroke="#3FA02A" stroke-width="16" stroke-linecap="round"/></g>
 </svg>"""
 
+STREET = """<svg width="1080" height="1060" viewBox="0 0 1080 1060" style="position:absolute;left:0;top:380">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC6A8"/><stop offset="1" stop-color="#FFE7D6"/></linearGradient></defs>
+<rect width="1080" height="1060" fill="url(#sky)"/><circle cx="820" cy="170" r="70" fill="#FFF1B8" opacity=".9"/>
+<g stroke="#04213F" stroke-width="6"><rect x="-10" y="120" width="300" height="660" fill="#F7A8C8"/><rect x="290" y="250" width="240" height="530" fill="#B9D7F2"/><rect x="530" y="160" width="270" height="620" fill="#FFD9A0"/><rect x="800" y="290" width="300" height="490" fill="#C9B6F2"/></g>
+<g fill="#FFF6D6" stroke="#04213F" stroke-width="4">""" + "".join(f'<rect x="{x}" y="{y}" width="48" height="58" rx="6"/>' for x in (30, 110, 190, 330, 420, 570, 650, 730, 840, 930, 1010) for y in (330, 430, 530) if not (x < 300 and y == 530)) + """</g>
+<g font-family="Baloo" font-weight="800"><rect x="40" y="170" width="200" height="110" rx="14" fill="#E0384B" stroke="#04213F" stroke-width="5"/><text x="140" y="245" font-size="64" text-anchor="middle" fill="#fff">ラーメン</text>
+<rect x="560" y="200" width="210" height="90" rx="14" fill="#fff" stroke="#04213F" stroke-width="5"/><text x="665" y="262" font-size="46" text-anchor="middle" fill="#04213F">CAFÉ</text></g>
+<g>""" + "".join(f'<path d="M{x},120 q30,20 60,0" stroke="#04213F" stroke-width="3" fill="none"/><ellipse cx="{x + 30}" cy="150" rx="18" ry="24" fill="#FF6B5B" stroke="#04213F" stroke-width="3"/>' for x in (300, 420, 840, 960)) + """</g>
+<rect x="0" y="780" width="1080" height="280" fill="#C9CFD8"/><rect x="0" y="772" width="1080" height="16" fill="#04213F" opacity=".85"/>
+<g fill="#fff" opacity=".8">""" + "".join(f'<rect x="{x}" y="900" width="90" height="16" rx="8"/>' for x in range(20, 1080, 170)) + """</g>
+</svg>"""
+BGS = {"room": ROOM, "street": STREET}
+
 def build(name, preview=None):
     sp = SHORTS[name]
     t = 0.25; beats = []; audio = []
@@ -52,22 +65,53 @@ def build(name, preview=None):
         o = int(st * FPS)
         for i, v in enumerate(env):
             if o + i < nf: envs[who][o + i] = round(float(v), 2)
+    def tend(b, i, r1):
+        if r1 == "end": return b["st"] + b["dur"]
+        if r1 == "total": return total
+        if isinstance(r1, str) and r1.startswith("+"): return b["st"] + float(r1[1:])
+        if isinstance(r1, str) and r1.startswith("b"): j = min(len(beats) - 1, i + int(r1[1:])); return beats[j]["st"] + beats[j]["dur"]
+        return b["st"] + r1
     acts = []
-    for b in beats:
+    for i, b in enumerate(beats):
         for a in b.get("acts", []):
             c, kind, r0, r1 = a[:4]; p = a[4] if len(a) > 4 and a[4] else {}
             t0 = b["st"] + r0
-            t1 = b["st"] + b["dur"] if r1 == "end" else (t0 + float(r1[1:]) if isinstance(r1, str) else b["st"] + r1)
+            t1 = t0 + float(r1[1:]) if isinstance(r1, str) and r1.startswith("+") else tend(b, i, r1)
             acts.append(dict(c=c, a=kind, t0=round(t0, 3), t1=round(t1, 3), p=p))
     # walking chars: hold position after walk ends
     chars = {k: dict(v) for k, v in sp["chars"].items()}
-    for a in acts:
-        if a["a"] == "walk":
-            acts.append(dict(c=a["c"], a="move", t0=a["t1"], t1=total + 1, p=dict(x0=a["p"]["x1"], x1=a["p"]["x1"]), blend=0))
+    mv = sorted([a for a in acts if a["a"] in ("walk", "run", "move")], key=lambda a: a["t0"])
+    for j, a in enumerate(mv):
+        nxt = next((b["t0"] for b in mv[j + 1:] if b["c"] == a["c"]), total + 1)
+        acts.insert(0, dict(c=a["c"], a="move", t0=a["t1"], t1=nxt, p=dict(x0=a["p"]["x1"], x1=a["p"]["x1"]), blend=0))
     caps = [dict(t0=b["st"], t1=b["st"] + b["dur"], who=b.get("who"), html=b.get("cap", "")) for b in beats if b.get("cap")]
-    cards = [dict(t0=b["st"], t1=b["st"] + b["dur"] + 2.2, html=b["card"]["html"]) for b in beats if b.get("card")]
+    cards = []
+    for i, b in enumerate(beats):
+        if b.get("card"):
+            t1 = b["st"] + b["dur"] + 2.2
+            for b2 in beats[i + 1:]:
+                if b2.get("phone") or b2.get("gallery") or b2.get("card"): t1 = min(t1, b2["st"]); break
+            cards.append(dict(t0=b["st"], t1=t1, html=b["card"]["html"]))
+    phones, gals, props = [], [], []
+    for i, b in enumerate(beats):
+        if b.get("phone"):
+            ph = dict(b["phone"]); ph["t0"] = b["st"] + ph.get("at", 0); ph["t1"] = tend(b, i, ph.get("until", "end"))
+            ph["scroll"] = [(ph["t0"] + a, y) for a, y in ph.get("scroll", [(0, 0)])]
+            ph["taps"] = [(ph["t0"] + a, x, y) for a, x, y in ph.get("taps", [])]
+            ph["zoom"] = [(ph["t0"] + a, z) for a, z in ph.get("zoom", [])]
+            ph["img"] = "file://" + ph["img"]; phones.append(ph)
+        if b.get("gallery"):
+            g = dict(b["gallery"]); g["t0"] = b["st"] + g.get("at", 0); g["t1"] = tend(b, i, g.get("until", "end"))
+            g["items"] = [f"file://{HERE}/av/{n}.svg" for n in g["items"]]; gals.append(g)
+        for pr in b.get("props", []):
+            props.append(dict(html=pr["html"], x=pr["x"], y=pr["y"], t0=b["st"] + pr.get("at", 0), t1=tend(b, i, pr.get("until", "total"))))
+    for k, c in chars.items():
+        c["hide"] = [(b["st"], tend(b, i, b["hide"][1])) for i, b in enumerate(beats) if b.get("hide") and k in b["hide"][0]]
     cta_t = next((b["st"] for b in beats if b.get("cta")), total - 3)
-    data = dict(chars=chars, acts=acts, envs=envs, caps=caps, cards=cards, cta=cta_t, names=NAME, total=total)
+    data = dict(phones=phones, gals=gals, props=props, chars=chars, acts=acts, envs=envs, caps=caps, cards=cards, cta=cta_t, names=NAME, total=total)
+    import re as _re
+    mx = max(len(_re.sub(r"<[^>]+>", "", l)) for l in sp["title"].split("<br>"))
+    tsize = min(104, int(1010 / (0.56 * mx)))
     page = f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Baloo;src:url(/home/claude/fv/fonts/baloo-2-latin-800-normal.woff2)}}
 @font-face{{font-family:Nunito;font-weight:900;src:url(/home/claude/fv/fonts/nunito-latin-900-normal.woff2)}}
@@ -83,13 +127,19 @@ def build(name, preview=None):
 #card{{position:absolute;left:150px;top:420px;width:780px;background:#fff;border:7px solid #04213F;border-radius:36px;box-shadow:0 12px 0 #04213F;padding:30px 40px;text-align:center}}
 #card .w,#card .w2{{font-family:Baloo;font-size:76px;line-height:1.1}} #card .w{{color:#D93A96}} #card .w2{{color:#2F7DE1;margin-top:14px}} #card i{{font:700 44px Nunito;color:#04213F;font-style:normal}}
 #card .m{{font-size:44px;font-weight:900}}
-#cta{{position:absolute;left:0;top:1790px;width:1080px;text-align:center;font:900 40px Nunito;white-space:nowrap}}
-#cta span{{background:#FF5CB8;color:#fff;padding:14px 34px;border-radius:40px;border:5px solid #04213F}}
+#phone{{position:absolute;left:440px;top:400px;width:610px;height:1020px;border:14px solid #04213F;border-radius:64px;background:#fff;overflow:hidden;box-shadow:0 20px 0 rgba(4,33,63,.25);display:none}}
+#phone img{{position:absolute;left:0;top:0;width:582px;transform-origin:0 0}} #phone .notch{{position:absolute;left:211px;top:8px;width:160px;height:30px;background:#04213F;border-radius:20px;z-index:3}}
+.tap{{position:absolute;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;border:8px solid #FF5CB8;background:rgba(255,92,184,.25);z-index:4}}
+#gal{{position:absolute;left:290px;top:440px;width:500px;height:640px;background:#fff;border:8px solid #04213F;border-radius:48px;box-shadow:0 14px 0 #04213F;display:none;overflow:hidden}}
+#gal img{{position:absolute;left:62px;top:14px;width:360px}} #gal .lbl{{position:absolute;left:0;bottom:16px;width:100%;text-align:center;font:900 44px Nunito;color:#D93A96}}
+.prop{{position:absolute;transform-origin:50% 100%}}
+#cta{{position:absolute;left:0;top:1736px;width:1080px;text-align:center;font:900 40px Nunito;white-space:nowrap}}
+#cta .path{{display:table;margin:0 auto 12px;background:#04213F;color:#fff;padding:8px 26px;border-radius:30px;font:900 32px Nunito}} #cta span{{background:#FF5CB8;color:#fff;padding:14px 34px;border-radius:40px;border:5px solid #04213F}}
 </style></head><body>
-<div id="head"><div class="brand">FURYVOCAB</div><div class="t">{sp['title']}</div></div>
-{ROOM}
+<div id="head"><div class="brand">FURYVOCAB</div><div class="t" style="font-size:{tsize}px">{sp['title']}</div></div>
+{BGS[sp.get('bg','room')]}
 <svg id="rigsvg" width="1080" height="1920"><g id="rig"></g></svg>
-<div id="card"></div><div id="cap"></div><div id="who"></div><div id="cta"><span>🦊 english.fastfuriousmarkets.com</span></div>
+<div id="props"></div><div id="phone"><div class="notch"></div><img id="phimg"><div id="taps"></div></div><div id="gal"><img id="galimg"><div class="lbl" id="gallbl"></div></div><div id="card"></div><div id="cap"></div><div id="who"></div><div id="cta">{("<div class=path>" + sp["cta_path"] + "</div>") if sp.get("cta_path") else ""}<span>🦊 english.fastfuriousmarkets.com</span></div>
 <script src="file://{HERE}/rig.js"></script>
 <script>
 const D={json.dumps(data, ensure_ascii=False)};
@@ -103,6 +153,21 @@ window.frame=t=>{{render(t);
  else {{cap.style.opacity=0;who.style.display='none'}}
  const k=D.cards.find(c=>t>=c.t0&&t<c.t1),card=document.getElementById('card');
  if(k){{if(card.dataset.k!=k.t0){{card.innerHTML=k.html;card.dataset.k=k.t0}} card.style.display='block';pop(card,Math.min((t-k.t0)/.3,(k.t1-t)/.2))}} else card.style.display='none';
+
+ const ph=D.phones.find(p=>t>=p.t0&&t<p.t1),pe=document.getElementById('phone');
+ if(ph){{pe.style.display='block';const im=document.getElementById('phimg');if(im.dataset.k!=ph.img){{im.src=ph.img;im.dataset.k=ph.img}}
+   const sc=582/860;const ki=Math.min((t-ph.t0)/.45,(ph.t1-t)/.3,1);const e=1-Math.pow(1-Math.max(0,ki),3);pe.style.transform=`translateY(${{(1-e)*900}}px) rotate(${{(1-e)*8}}deg)`;
+   let y=ph.scroll[0][1];for(let i=0;i<ph.scroll.length;i++){{const [a,v]=ph.scroll[i];const nx=ph.scroll[i+1];if(t>=a){{y=v;if(nx&&t<nx[0]){{const u=Math.min(1,(t-a)/Math.min(.9,nx[0]-a));y=v;}}}}
+     if(nx&&t>=nx[0]-Math.min(.9,nx[0]-a)&&t<nx[0]){{const d=Math.min(.9,nx[0]-a);const u=(t-(nx[0]-d))/d;const w=u*u*(3-2*u);y=v+(nx[1]-v)*w}}}}
+   let z=1;const Z=ph.zoom||[];for(let i=0;i<Z.length;i++){{const [a,v,cx]=Z[i];const d=.5;if(t>=a){{const pv=i?Z[i-1][1]:1;const u=Math.min(1,(t-a)/d);const w=u*u*(3-2*u);z=pv+(v-pv)*w}}}}
+   const zx=ph.zx||430;const ox=-(zx*sc)*(z-1);
+   im.style.transform=`translate(${{ox}}px,${{-y*sc*z}}px) scale(${{z}})`;
+   let th='';ph.taps.forEach(([a,x,yy])=>{{const u=(t-a)/.7;if(u>=0&&u<1)th+=`<div class="tap" style="left:${{x*sc*z+ox}}px;top:${{(yy-y)*sc*z}}px;transform:scale(${{.6+.7*u}});opacity:${{1-u}}"></div>`}});document.getElementById('taps').innerHTML=th;
+ }} else pe.style.display='none';
+ const g=D.gals.find(p=>t>=p.t0&&t<p.t1),ge=document.getElementById('gal');
+ if(g){{ge.style.display='block';const n=Math.min(g.items.length-1,Math.floor((t-g.t0)/g.every));const gi=document.getElementById('galimg');if(gi.dataset.k!=n){{gi.src=g.items[n];gi.dataset.k=n;document.getElementById('gallbl').textContent=(g.labels||[])[n]||''}}
+   const u=((t-g.t0)%g.every)/.22;pop(gi,u);pop(ge,Math.min((t-g.t0)/.3,(g.t1-t)/.2))}} else ge.style.display='none';
+ let pr='';D.props.forEach(p=>{{if(t>=p.t0&&t<p.t1){{const u=Math.min(1,(t-p.t0)/.3);const s=u<1?(1-Math.pow(1-u,3))*(1+.15*Math.sin(u*Math.PI)):1;pr+=`<div class="prop" style="left:${{p.x}}px;top:${{p.y}}px;transform:scale(${{s}})">${{p.html}}</div>`}}}});document.getElementById('props').innerHTML=pr;
  const cta=document.getElementById('cta');cta.style.opacity=t>=D.cta?1:.0;cta.style.transform=`scale(${{t>=D.cta?1+.04*Math.sin(t*6):1}})`;
 }};
 </script></body></html>"""
