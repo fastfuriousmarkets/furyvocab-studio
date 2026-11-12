@@ -80,6 +80,10 @@ SC["c_pay"] = mini(CAFE, [("💳", 520, 200, 110), ("📱", 660, 210, 90), ("�
 SC["c_wrong"] = mini(CAFE, [("☕", 520, 200, 110), ("🤔", 700, 90, 100), ("🍬", 680, 240, 70)], "oops")
 SC["c_table"] = mini(CAFE, [("🪑", 480, 220, 120), ("💻", 650, 230, 90), ("🔁", 760, 100, 80)], "think")
 
+for _k, (_bg, _items, _pose, _sign) in getattr(_m, "SCENES", {}).items():
+    _b = {"OFFICE": OFFICE, "ROOM": ROOM, "CAFE": CAFE}.get(_bg) if isinstance(_bg, str) else wall(_bg[0], _bg[1]) + floor(_bg[2], 100)
+    SC[_k] = mini(_b, _items, _pose, sign(_sign, max(330, 860 - len(_sign) * 30), 345, 44, "#FF5CB8") if _sign else "")
+
 def fury_inline():
     return ""
 
@@ -92,7 +96,7 @@ def plan():
             sp, t = item[0], item[1]; pause = len(item) > 2
             low = t.lower()
             found = [v for v in VOCAB if re.search(r"\b" + re.escape(v[0]) + r"\b", low)]
-            if found and pk not in ("recap", "shadow"): cur = found[0][1]
+            if found and pk not in ("recap", "shadow") and found[0][1] != "-": cur = found[0][1]
             items.append(dict(chap=title, scene=cur, sp=sp, t=t, vocab=(found[:1] if pk == "shadow" else (found if (pk != "recap" or len(found) >= 3) else [])), dur=A["dur"][i], file=A["files"][i], pause=pause, part=pk))
             i += 1
     return items
