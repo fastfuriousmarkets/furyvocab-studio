@@ -14,7 +14,7 @@ Schedule (GMT+7): Shorts 06:30 daily (YouTube + TikTok + Instagram), Instagram c
 6. Shorts: add 7 entries to SHORTS and COVERS in shorts_spec.py (each Short teases that day's long video), render covers with shorts/cover.py from /home/claude/fv/covers, then `python3 shorts2.py name ...`.
 7. Carousels: 3 entries in carousel_spec.py, `python3 carousel.py`.
 8. Upload media to R2 bucket furyvocab-media, enable managed r2.dev domain, import to vidIQ (video_upload / upload_image), DISABLE the domain again.
-9. vidIQ drafts (0 credits): podcasts YouTube only with thumbnailImageId, chapters, IPA vocab, quiz, site link, tags; Shorts to YouTube (title, cover as thumbnail, own description) + TikTok (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true) + Instagram; carousels Instagram only. Max 5 hashtags. No dashes in any text.
+9. vidIQ drafts (0 credits): podcasts YouTube only with thumbnailImageId, chapters, IPA vocab, quiz, site link, tags; Shorts to YouTube (title, cover as thumbnail, own description) + TikTok (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true) + Instagram; carousels to Instagram AND TikTok photo mode (same images, separate TikTok caption with its own title up to 90 characters, PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, autoAddMusic only if Joy has said yes). Max 5 hashtags. No dashes in any text.
 10. Never publish without Joy's approval of the drafts. Send her a summary table + playlist mapping and wait for "duyệt hết".
 11. Commit new episode/spec files to this repo.
 
