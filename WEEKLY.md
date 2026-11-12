@@ -1,6 +1,6 @@
 # Weekly batch runbook (runs every Thursday for the NEXT Monday to Sunday)
 
-Schedule (GMT+7): Shorts 06:30 daily (YouTube + TikTok + Instagram), Instagram carousel 12:30 Tue/Thu/Sat, long video 19:30 daily (Mon to Fri podcast, Sat/Sun weekend special).
+Schedule (GMT+7): Shorts 06:30 daily (YouTube + TikTok + Instagram), Instagram carousel 12:30 Tue/Thu/Sat, long video 19:30 daily on YouTube (Mon to Fri podcast, Sat/Sun weekend special), plus a 9:16 clip of that day's long video at 19:30 on TikTok + Instagram (podcast/clips.py: pick one chapter of 50 to 150 seconds per day).
 
 1. `FV_TTS_KEY=... ./setup.sh`
 2. Pick topics: vidIQ keyword research (max 2 calls), avoid topics already used (see podcast/ep*.py and podcast/shorts_spec.py).
