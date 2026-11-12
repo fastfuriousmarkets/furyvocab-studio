@@ -1,6 +1,6 @@
 # Weekly batch runbook (runs every Thursday for the NEXT Monday to Sunday)
 
-Schedule (GMT+7): Shorts 06:30 daily (YouTube + TikTok + Instagram), Instagram carousel 12:30 Tue/Thu/Sat, long video 19:30 daily on YouTube (Mon to Fri podcast, Sat/Sun weekend special), plus a 9:16 clip of that day's long video at 19:30 on TikTok + Instagram (podcast/clips.py: pick one chapter of 50 to 150 seconds per day).
+Schedule (GMT+7): Shorts 06:30 daily (regular stream, keeps the existing playlists fed) (YouTube + TikTok + Instagram), Instagram carousel 12:30 Tue/Thu/Sat, long video 19:30 daily on YouTube (Mon to Fri podcast, Sat/Sun weekend special), plus a 9:16 clip of that day's long video at 19:30 on TikTok + Instagram (podcast/clips.py: pick one chapter of 50 to 150 seconds per day).
 
 1. `FV_TTS_KEY=... ./setup.sh`
 2. Pick topics for conversion, value and fun:
@@ -25,3 +25,10 @@ Content rules: no copyrighted material, nothing illegal, no guarantees or luring
 - On TikTok and Instagram the same day: the 06:30 Short, the 12:30 carousel and the 19:30 clip must cover three DIFFERENT topics or angles, with no repeated example sentences.
 - Carousels use topics that are not in that week's Shorts; clips use chapters whose phrases are not shown in the Shorts.
 - Before drafting, list every hook and phrase of the week and remove overlaps.
+
+## Two streams (Joy, 13/11)
+1. Regular stream, never paused: 06:30 Shorts that tease the day's podcast, 19:30 podcasts and weekend specials, 19:30 clips, 12:30 carousels. Each video goes in its existing playlist. From now on the 06:30 Shorts use the rigged animation (anim/rigshort.py, specs in anim/rig_spec.py): dialogue in the first second, a relatable wrong line, one correction with an IPA card, a funny payoff, comment question.
+2. Website PR stream, 11:30 daily (YouTube Shorts + TikTok + Instagram Reels): series "Leo's trip" style episodes that show one real site feature each on a phone mockup (screens captured from the live site in EN mode with anim/site/*.py, tap rings and gentle zoom, no jitter). Use site characters and outfits (anim/av, SETS from the site incl. Costumes of the world), Action Stage frames, the phone widget, map, travel, scan, read, shadowing. Each episode teases the next one (`next=` in the spec) so viewers binge the series. Put them in the playlist "Fury shows the website".
+
+Every rig Short ends with the automatic outro (Follow @FuryVocab + Next teaser, both characters wave), so no video ends abruptly.
+Before capturing site screens, check EN mode for leftover Vietnamese; small text fixes go into web/fixes_en.py and are deployed through the fastfurious-english-yt edge worker (web/yt_worker.js).

@@ -53,13 +53,18 @@ BGS = {"room": ROOM, "street": STREET}
 def build(name, preview=None):
     sp = SHORTS[name]
     t = 0.25; beats = []; audio = []
-    for b in sp["beats"]:
+    nxt = sp.get("next")
+    outro = dict(who="F", say=("Follow FuryVocab. Next: " + nxt) if nxt else "Follow FuryVocab for a new one every day!", hold=1.4, outro=True,
+                 cap="Follow <b>@FuryVocab</b> 💗" + (f"<br>Next: {nxt}" if nxt else ""),
+                 card=dict(html="<div class='w'>Follow @FuryVocab</div><div class='m'>🦊 " + ("Next: " + nxt if nxt else "one new English trap every day") + "</div>"),
+                 acts=[("F", "wave", 0, "end"), ("L", "wave", 0, "end"), ("F", "expr", 0, "end", dict(eyes="happy")), ("L", "expr", 0, "end", dict(eyes="happy", mouth="grin"))])
+    for b in sp["beats"] + [outro]:
         st = t; dur = b.get("hold", .25)
         if b.get("who") and b.get("say"):
             f, d, env = tts(VOICE[b["who"]], b["say"])
             audio.append((f, st, b["who"], env)); dur = d + b.get("hold", .25)
         beats.append(dict(b, st=st, dur=dur)); t = st + dur
-    total = round(t + .6, 2); nf = int(total * FPS)
+    total = round(t + .3, 2); nf = int(total * FPS)
     envs = {k: [0.0] * nf for k in sp["chars"]}
     for f, st, who, env in audio:
         o = int(st * FPS)
@@ -99,7 +104,9 @@ def build(name, preview=None):
             ph["scroll"] = [(ph["t0"] + a, y) for a, y in ph.get("scroll", [(0, 0)])]
             ph["taps"] = [(ph["t0"] + a, x, y) for a, x, y in ph.get("taps", [])]
             ph["zoom"] = [(ph["t0"] + a, z) for a, z in ph.get("zoom", [])]
-            ph["img"] = "file://" + ph["img"]; phones.append(ph)
+            ph["img"] = "file://" + ph["img"]
+            if ph.get("frames"): ph["frames"] = ["file://" + f for f in ph["frames"]]
+            phones.append(ph)
         if b.get("gallery"):
             g = dict(b["gallery"]); g["t0"] = b["st"] + g.get("at", 0); g["t1"] = tend(b, i, g.get("until", "end"))
             g["items"] = [f"file://{HERE}/av/{n}.svg" for n in g["items"]]; gals.append(g)
@@ -109,6 +116,8 @@ def build(name, preview=None):
         c["hide"] = [(b["st"], tend(b, i, b["hide"][1])) for i, b in enumerate(beats) if b.get("hide") and k in b["hide"][0]]
     cta_t = next((b["st"] for b in beats if b.get("cta")), total - 3)
     data = dict(phones=phones, gals=gals, props=props, chars=chars, acts=acts, envs=envs, caps=caps, cards=cards, cta=cta_t, names=NAME, total=total)
+    allf = sorted({f for ph in phones for f in ph.get("frames", [])})
+    frs = "".join(f'<img class="fr" src="{f}" style="display:none">' for f in allf)
     import re as _re
     mx = max(len(_re.sub(r"<[^>]+>", "", l)) for l in sp["title"].split("<br>"))
     tsize = min(104, int(1010 / (0.56 * mx)))
@@ -128,10 +137,10 @@ def build(name, preview=None):
 #card .w,#card .w2{{font-family:Baloo;font-size:76px;line-height:1.1}} #card .w{{color:#D93A96}} #card .w2{{color:#2F7DE1;margin-top:14px}} #card i{{font:700 44px Nunito;color:#04213F;font-style:normal}}
 #card .m{{font-size:44px;font-weight:900}}
 #phone{{position:absolute;left:440px;top:400px;width:610px;height:1020px;border:14px solid #04213F;border-radius:64px;background:#fff;overflow:hidden;box-shadow:0 20px 0 rgba(4,33,63,.25);display:none}}
-#phone img{{position:absolute;left:0;top:0;width:582px;transform-origin:0 0}} #phone .notch{{position:absolute;left:211px;top:8px;width:160px;height:30px;background:#04213F;border-radius:20px;z-index:3}}
+#phone img,#phone .fr{{position:absolute;left:0;top:0;width:582px;transform-origin:0 0}} #phone .notch{{position:absolute;left:211px;top:8px;width:160px;height:30px;background:#04213F;border-radius:20px;z-index:3}}
 .tap{{position:absolute;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;border:8px solid #FF5CB8;background:rgba(255,92,184,.25);z-index:4}}
 #gal{{position:absolute;left:290px;top:440px;width:500px;height:640px;background:#fff;border:8px solid #04213F;border-radius:48px;box-shadow:0 14px 0 #04213F;display:none;overflow:hidden}}
-#gal img{{position:absolute;left:62px;top:14px;width:360px}} #gal .lbl{{position:absolute;left:0;bottom:16px;width:100%;text-align:center;font:900 44px Nunito;color:#D93A96}}
+#gal img{{display:block;margin:12px auto 0;height:540px}} #gal .lbl{{position:absolute;left:0;bottom:16px;width:100%;text-align:center;font:900 44px Nunito;color:#D93A96}}
 .prop{{position:absolute;transform-origin:50% 100%}}
 #cta{{position:absolute;left:0;top:1736px;width:1080px;text-align:center;font:900 40px Nunito;white-space:nowrap}}
 #cta .path{{display:table;margin:0 auto 12px;background:#04213F;color:#fff;padding:8px 26px;border-radius:30px;font:900 32px Nunito}} #cta span{{background:#FF5CB8;color:#fff;padding:14px 34px;border-radius:40px;border:5px solid #04213F}}
@@ -139,7 +148,7 @@ def build(name, preview=None):
 <div id="head"><div class="brand">FURYVOCAB</div><div class="t" style="font-size:{tsize}px">{sp['title']}</div></div>
 {BGS[sp.get('bg','room')]}
 <svg id="rigsvg" width="1080" height="1920"><g id="rig"></g></svg>
-<div id="props"></div><div id="phone"><div class="notch"></div><img id="phimg"><div id="taps"></div></div><div id="gal"><img id="galimg"><div class="lbl" id="gallbl"></div></div><div id="card"></div><div id="cap"></div><div id="who"></div><div id="cta">{("<div class=path>" + sp["cta_path"] + "</div>") if sp.get("cta_path") else ""}<span>🦊 english.fastfuriousmarkets.com</span></div>
+<div id="props"></div><div id="phone"><div class="notch"></div><img id="phimg"><div id="frs">{frs}</div><div id="taps"></div></div><div id="gal"><img id="galimg"><div class="lbl" id="gallbl"></div></div><div id="card"></div><div id="cap"></div><div id="who"></div><div id="cta">{("<div class=path>" + sp["cta_path"] + "</div>") if sp.get("cta_path") else ""}<span>🦊 english.fastfuriousmarkets.com</span></div>
 <script src="file://{HERE}/rig.js"></script>
 <script>
 const D={json.dumps(data, ensure_ascii=False)};
@@ -161,7 +170,11 @@ window.frame=t=>{{render(t);
      if(nx&&t>=nx[0]-Math.min(.9,nx[0]-a)&&t<nx[0]){{const d=Math.min(.9,nx[0]-a);const u=(t-(nx[0]-d))/d;const w=u*u*(3-2*u);y=v+(nx[1]-v)*w}}}}
    let z=1;const Z=ph.zoom||[];for(let i=0;i<Z.length;i++){{const [a,v,cx]=Z[i];const d=.5;if(t>=a){{const pv=i?Z[i-1][1]:1;const u=Math.min(1,(t-a)/d);const w=u*u*(3-2*u);z=pv+(v-pv)*w}}}}
    const zx=ph.zx||430;const ox=-(zx*sc)*(z-1);
-   im.style.transform=`translate(${{ox}}px,${{-y*sc*z}}px) scale(${{z}})`;
+   let tgt=im;
+   if(ph.frames){{const fi=Math.floor((t-ph.t0)*(ph.fps||12))%ph.frames.length;const src=ph.frames[fi];im.style.display='none';
+     document.querySelectorAll('#frs .fr').forEach(e=>{{const on=e.getAttribute('src')===src;e.style.display=on?'block':'none';if(on)tgt=e}})}}
+   else {{im.style.display='block';document.querySelectorAll('#frs .fr').forEach(e=>e.style.display='none')}}
+   tgt.style.transform=`translate(${{ox}}px,${{-y*sc*z}}px) scale(${{z}})`;
    let th='';ph.taps.forEach(([a,x,yy])=>{{const u=(t-a)/.7;if(u>=0&&u<1)th+=`<div class="tap" style="left:${{x*sc*z+ox}}px;top:${{(yy-y)*sc*z}}px;transform:scale(${{.6+.7*u}});opacity:${{1-u}}"></div>`}});document.getElementById('taps').innerHTML=th;
  }} else pe.style.display='none';
  const g=D.gals.find(p=>t>=p.t0&&t<p.t1),ge=document.getElementById('gal');
@@ -174,7 +187,7 @@ window.frame=t=>{{render(t);
     hp = f"/tmp/rig_{name}.html"; open(hp, "w").write(page)
     with sync_playwright() as p:
         br = p.chromium.launch(); pg = br.new_page(viewport=dict(width=1080, height=1920))
-        pg.goto("file://" + hp); pg.wait_for_timeout(500)
+        pg.goto("file://" + hp); pg.wait_for_function("[...document.images].every(i=>i.complete)", timeout=60000); pg.wait_for_timeout(300)
         if preview:
             for tt in preview:
                 pg.evaluate(f"frame({tt})"); pg.screenshot(path=f"/tmp/prev_{name}_{tt}.jpg", type="jpeg", quality=80)

@@ -41,7 +41,7 @@ LEO_TRAVEL = dict(x=760, y=1350, palette="leo", dir=-1, acc=["strawhat", "sungla
 TO_SIDE = lambda c, x0, x1: (c, "move", 0, .5, dict(x0=x0, x1=x1))
 
 SHORTS.update({
-"r02_character": dict(
+"r02_character": dict(next="Leo tries on costumes of the world",
     title="Too <b>SHY</b> to speak<br>English? 😳", bg="room", cta_path="Character and pet › Character",
     chars={"F": dict(FURY_L), "L": dict(LEO_R)},
     beats=[
@@ -65,10 +65,10 @@ SHORTS.update({
              acts=[("F", "nod", 0, "end")]),
         dict(who="L", say="Learn English and get a superstar cape? Deal!", cap="Learn English AND get<br>a superstar cape? <b>Deal!</b> 🤝",
              acts=[TO_SIDE("F", 220, 320), ("L", "cheer", 0, "end"), ("L", "sparkle", 0, "end"), ("F", "laugh", .6, "end")]),
-        dict(who="F", say="Next stop: Leo goes to Tokyo!", cap="Next: Leo goes to <b>Tokyo</b> ✈️", cta=True,
+        dict(who="F", say="Pack your bags. Leo is going to Tokyo!", cap="Pack your bags:<br>Leo goes to <b>Tokyo</b> ✈️", cta=True,
              acts=[("F", "wave", 0, "end"), ("L", "jump", .2, 1.0, dict(h=120))]),
     ]),
-"r03_tipping": dict(
+"r03_tipping": dict(next="Leo meets a very slippery sign",
     title="Don't <b>TIP</b><br>in Japan?! 💴", bg="street", cta_path="Map and travel › Travel",
     chars={"F": dict(x=330, y=1350, palette="fury", dir=1, scale=2.9, acc=["apron"]), "L": dict(LEO_TRAVEL)},
     beats=[
@@ -94,7 +94,7 @@ SHORTS.update({
         dict(who="F", say="Comment: is tipping normal in your country?", cap="Is <b>tipping</b> normal<br>in your country? 👇", cta=True,
              acts=[("F", "wave", 0, "end"), ("L", "qmark", 0, "end")]),
     ]),
-"r04_wetfloor": dict(
+"r04_wetfloor": dict(next="Leo tries to read English news",
     title="What does <b>WET FLOOR</b><br>mean? ⚠️", bg="street", cta_path="Look up and translate › Scan and translate",
     chars={"F": dict(x=1300, y=1350, palette="fury", dir=-1, scale=2.9), "L": dict(x=-200, y=1350, palette="leo", dir=1, acc=["strawhat", "backpack"], scale=2.9)},
     beats=[
@@ -118,7 +118,7 @@ SHORTS.update({
         dict(who="F", say="Comment the funniest sign you've seen!", cap="Comment the funniest<br><b>sign</b> you've seen! 👇", cta=True,
              acts=[("F", "turn", 0, "end", dict(dir=1)), ("F", "laugh", 0, "end"), ("L", "turn", 0, "end", dict(dir=-1)), ("L", "shrug", 0, "end")]),
     ]),
-"r05_news": dict(
+"r05_news": dict(next="Leo stops sounding like a robot",
     title="English <b>NEWS</b><br>too hard? 📰", bg="room", cta_path="Read and library › Read articles",
     chars={"F": dict(FURY_L), "L": dict(LEO_R)},
     beats=[
@@ -139,7 +139,7 @@ SHORTS.update({
         dict(who="F", say="Read real articles with IPA, or paste any link. Comment a word you always mix up!", cap="Which words do you<br>always <b>mix up</b>? 👇", cta=True,
              acts=[("F", "wave", 0, "end"), ("L", "nod", 0, "end")]),
     ]),
-"r06_shadow": dict(
+"r06_shadow": dict(next="English on your lock screen",
     title="Stop sounding like<br>a <b>ROBOT</b> 🤖", bg="room", cta_path="Shadowing and video › Shadowing",
     chars={"F": dict(FURY_L), "L": dict(LEO_R)},
     beats=[
@@ -178,5 +178,75 @@ SHORTS.update({
              acts=[TO_SIDE("F", 220, 320), ("L", "wave", 0, "end"), ("L", "sparkle", 0, "end"), ("F", "laugh", .4, "end")]),
         dict(who="F", say="Comment how you say good morning in your language!", cap="How do you say <b>good morning</b><br>in your language? 👇", cta=True,
              acts=[("F", "wave", 0, "end"), ("L", "cheer", 0, "end")]),
+    ]),
+})
+
+NAT = ["japan_yukata", "korea_hanbok", "india_sari", "china_qipao", "scotland_kilt", "spain_flamenco", "american_cowboy", "white_ao_dai", "thailand", "indonesia_batik"]
+NATL = ["Japan yukata", "Korea hanbok", "India sari", "China qipao", "Scotland kilt", "Spain flamenco", "American cowboy", "Vietnam ao dai", "Thailand", "Indonesia batik"]
+STF = "/tmp/site/stf/"
+SHORTS.update({
+"r09_costumes": dict(next="Leo tries to tip in Japan",
+    title="<b>Costumes</b> of<br>the world 👘", bg="street", cta_path="Character and pet › Outfit sets",
+    chars={"F": dict(x=-200, y=1350, palette="fury", dir=1, scale=2.9), "L": dict(LEO_TRAVEL)},
+    beats=[
+        dict(who="L", say="We're in Japan, and I only packed one T shirt!", cap="We're in Japan…<br>and I only packed <b>one T shirt</b>! 😱",
+             acts=[("L", "shrug", 0, "end"), ("L", "sweat", 0, "end"), ("F", "walk", 0, "end", dict(x0=-200, x1=320))]),
+        dict(who="F", say="Then wear a yukata. It's a light summer kimono.", cap="Wear a <b>yukata</b>:<br>a light summer kimono 👘",
+             card=dict(html="<div class='w'>yukata <i>/juˈkɑːtə/</i></div><div class='m'>👘 light cotton kimono</div><div class='w2'>costume <i>/ˈkɑːstuːm/</i></div><div class='m'>🎭 clothes of a culture or a show</div>"),
+             acts=[("F", "point", 0, "+1.3"), ("F", "nod", 1.4, "end"), ("L", "expr", 0, "end", dict(eyes="wide", mouth="o"))]),
+        dict(who="F", say="Or try costumes from around the world. Hanbok, sari, qipao, kilt, flamenco, cowboy, ao dai!", cap="Costumes of the world 🌏",
+             hide=("FL", "end"), gallery=dict(items=["nat/" + n for n in NAT], labels=NATL, every=.6)),
+        dict(who="L", say="Wait. A kilt is a skirt?!", cap="Wait. A <b>kilt</b> is a <b>skirt</b>?! 😳",
+             acts=[("L", "jump", .1, .9, dict(h=130)), ("L", "expr", 0, "end", dict(eyes="wide", mouth="o")), ("L", "qmark", 0, "end")]),
+        dict(who="F", say="Yes! In Scotland, men wear kilts to weddings and festivals.", cap="In Scotland, men wear <b>kilts</b><br>to weddings and festivals 🎉",
+             card=dict(html="<div class='w'>kilt <i>/kɪlt/</i></div><div class='m'>Scottish skirt for men</div><div class='w2'>wedding <i>/ˈwedɪŋ/</i></div><div class='m'>💍 a marriage party</div>"),
+             acts=[("F", "laugh", 0, "+1.2"), ("F", "nod", 1.3, "end")]),
+        dict(who="F", say="Every outfit teaches a word. Level up to unlock more.", cap="Every outfit teaches a word.<br><b>Level up</b> to unlock more 🔓",
+             hide=("L", "end"), phone=dict(img=S + "en_sets.jpg", until="end", scroll=[(0, 200), (1.6, 700), (3.2, 2300)], zoom=[(1.2, 1.3), (2.8, 1)], taps=[(.8, 271, 464), (1.9, 685, 1021)]),
+             acts=[TO_SIDE("F", 320, 220), ("F", "point", .5, "end")]),
+        dict(who="L", say="Okay. Yukata for Tokyo, kilt for the wedding!", cap="Yukata for Tokyo,<br><b>kilt</b> for the wedding! 😎", cta=True,
+             acts=[TO_SIDE("F", 220, 320), ("L", "dance", 0, "end"), ("F", "laugh", .3, "end")]),
+    ]),
+"r08_widget": dict(next="Leo learns verbs on the Action Stage",
+    title="Never forget a<br><b>NEW WORD</b> 📱", bg="room", cta_path="Home › Put the pack on your phone",
+    chars={"F": dict(FURY_L), "L": dict(LEO_R)},
+    beats=[
+        dict(who="L", say="I learn a new word, and the next day, it's gone.", cap="I learn a new word…<br>next day, it's <b>gone</b>. 💨",
+             acts=[("L", "slump", 0, "end"), ("F", "walk", 0, "end", dict(x0=-200, x1=320))]),
+        dict(who="F", say="Because you only see it once. Put it on your phone screen.", cap="You only see it <b>once</b>.<br>Put it on your <b>phone screen</b> 📱",
+             acts=[("F", "point", 0, "end"), ("L", "look", 0, "end", dict(lx=-4))]),
+        dict(who="F", say="Every day, a five minute pack: five words, examples, and a fun fact.", cap="A <b>5 minute pack</b> every day:<br>5 words, examples, a fun fact",
+             hide=("L", "b1"), phone=dict(img=S + "en_widget_home.jpg", until="end", scroll=[(0, 0)], zoom=[(.8, 1.3), (3.6, 1)], zx=430, taps=[(1.0, 260, 230), (2.6, 200, 1040)]),
+             acts=[TO_SIDE("F", 320, 220), ("F", "point", .5, "end")]),
+        dict(who="F", say="Even on your lock screen. You'll see it fifty times a day.", cap="Even on your <b>lock screen</b>.<br>50 looks a day 👀",
+             phone=dict(img=S + "en_widget_lock.jpg", until="end", scroll=[(0, 0)], zoom=[(.6, 1.35)], zx=430, taps=[(1.0, 420, 540)]),
+             acts=[("F", "nod", 0, "end")]),
+        dict(who="L", say="Fifty times a day? Then I can't forget it!", cap="50 times a day?<br>Then I <b>can't forget</b> it! 🤯",
+             acts=[TO_SIDE("F", 220, 320), ("L", "cheer", 0, "end"), ("L", "sparkle", 0, "end")]),
+        dict(who="F", say="Today's word: apply. You apply for a job, but apply to a company.", cap="apply <b>for</b> a job ·<br>apply <b>to</b> a company 📝",
+             card=dict(html="<div class='w'>apply <i>/əˈplaɪ/</i></div><div class='m'>📝 to ask formally</div><div class='w2'>for a job · to a company</div><div class='m'>I applied for a job at Google.</div>"),
+             acts=[("F", "point", 0, "+1.2"), ("F", "nod", 1.3, "end"), ("L", "think", 0, "end")]),
+        dict(who="F", say="Free on iPhone with the Scriptable app, and on Telegram for Android.", cap="Free: iPhone widget,<br>Android via Telegram ✈️", cta=True,
+             acts=[("F", "wave", 0, "end"), ("L", "nod", 0, "end")]),
+    ]),
+"r10_actions": dict(next="Leo flies to a new city",
+    title="Learn <b>VERBS</b><br>by acting 🎬", bg="room", cta_path="Character and pet › Action stage",
+    chars={"F": dict(FURY_L), "L": dict(LEO_R)},
+    beats=[
+        dict(who="L", say="Run, jump, climb. Verbs are so boring.", cap="Run, jump, climb…<br>verbs are so <b>boring</b>. 🥱",
+             acts=[("L", "slump", 0, "end"), ("F", "walk", 0, "end", dict(x0=-200, x1=320))]),
+        dict(who="F", say="Not if your own character acts them out!", cap="Not if your <b>character</b><br>acts them out! 🎬",
+             acts=[("F", "jump", 0, .9, dict(h=150)), ("F", "cheer", .9, "end"), ("L", "expr", 0, "end", dict(eyes="wide", mouth="o"))]),
+        dict(who="F", say="On the Action Stage, it jumps, swims, climbs, and flies. Watch, listen, repeat, then guess.", cap="It <b>jumps</b>, <b>swims</b>, <b>climbs</b>, <b>flies</b>.<br>Watch ▸ listen ▸ repeat ▸ guess",
+             hide=("L", "end"), phone=dict(img=S + "en_me.jpg", until="end", scroll=[(0, 0)], zoom=[(.3, 1.25)], zx=430, fps=12,
+                                            frames=[f"{STF}{w}_{k:02d}.jpg" for w in ("jump", "swim", "climb", "fly") for k in list(range(24))]),
+             acts=[TO_SIDE("F", 320, 220), ("F", "point", .5, "end")]),
+        dict(who="L", say="Can I fly too? Watch this!", cap="Can I <b>fly</b> too?<br>Watch this! 🦅",
+             acts=[TO_SIDE("F", 220, 320), ("L", "walk", 0, .6, dict(x0=760, x1=520)), ("L", "jump", .6, 1.5, dict(h=220)), ("L", "fall", 1.5, "b1")]),
+        dict(who="F", say="Leo, you're a fox, not a bird! Fly, flew, flown.", cap="You're a fox, not a bird! 😂<br><b>fly · flew · flown</b>",
+             card=dict(html="<div class='w'>fly <i>/flaɪ/</i></div><div class='m'>🕊️ flew <i>/fluː/</i> · flown <i>/floʊn/</i></div><div class='m' style='margin-top:10px'>Birds fly. Foxes don't! 🦊</div><div class='m'>irregular verb</div>"),
+             acts=[("F", "laugh", 0, "end")]),
+        dict(who="L", say="Okay. I'll just take the plane.", cap="Okay… I'll just take<br>the <b>plane</b>. ✈️", cta=True,
+             acts=[("L", "shrug", 0, "end"), ("F", "laugh", 0, "end")]),
     ]),
 })
