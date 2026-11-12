@@ -1,0 +1,18 @@
+# Weekly batch runbook (runs every Thursday for the NEXT Monday to Sunday)
+
+Schedule (GMT+7): Shorts 06:30 daily (YouTube + TikTok + Instagram), Instagram carousel 12:30 Tue/Thu/Sat, long video 19:30 daily (Mon to Fri podcast, Sat/Sun weekend special).
+
+1. `FV_TTS_KEY=... ./setup.sh`
+2. Pick topics: vidIQ keyword research (max 2 calls), avoid topics already used (see podcast/ep*.py and podcast/shorts_spec.py).
+3. Write podcast/epN.py for 5 weekday podcasts (aim 12 to 15 min: 120 to 150 lines) and 2 weekend specials (aim 15 to 20 min) using ep4.py / ep8.py / ep9.py as the pattern (SCENES, PARTS, VOCAB, "pause" lines).
+   Weekend ideas to rotate: City Survival style game, Shadow With Me, English level test, 30 day challenge check in, Career English, Fury's café roleplay.
+4. Build: `cd /home/claude/fv/pod && ./build.sh epN` (one at a time). Check 4 frames per episode.
+5. Thumbnails: add entries to podcast/thumb_seo.py EPS/BG, run `python3 thumb_seo.py N ...` in /home/claude/fv/pod.
+6. Shorts: add 7 entries to SHORTS and COVERS in shorts_spec.py (each Short teases that day's long video), render covers with shorts/cover.py from /home/claude/fv/covers, then `python3 shorts2.py name ...`.
+7. Carousels: 3 entries in carousel_spec.py, `python3 carousel.py`.
+8. Upload media to R2 bucket furyvocab-media, enable managed r2.dev domain, import to vidIQ (video_upload / upload_image), DISABLE the domain again.
+9. vidIQ drafts (0 credits): podcasts YouTube only with thumbnailImageId, chapters, IPA vocab, quiz, site link, tags; Shorts to YouTube (title, cover as thumbnail, own description) + TikTok (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true) + Instagram; carousels Instagram only. Max 5 hashtags. No dashes in any text.
+10. Never publish without Joy's approval of the drafts. Send her a summary table + playlist mapping and wait for "duyệt hết".
+11. Commit new episode/spec files to this repo.
+
+Content rules: no copyrighted material, nothing illegal, no guarantees or luring claims, no dashes, Fury in every visual, IPA for every key word, global audience.
