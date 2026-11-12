@@ -1,15 +1,20 @@
 BAR = "🧑‍🍳"
 FP = (60, 960, 540)
 OP = (680, 1110, 330)
+SMALLF = (40, 1230, 330)
 COMICS = {
-"k01_togo": dict(lead=0.6, beats=[
-  dict(caption="When the barista talks <b>too fast</b> ☕", keep=True, hold=0.9, fury="listen", fpos=FP, other=BAR, opos=OP),
-  dict(who="B", say="Hi! For here or to go?", tempo=1.45, fury="think", fpos=FP, other=BAR, opos=OP, bubble="Forhereortogo?", bpos=(430, 560), side="r", props=[("☕", 880, 1330, 120)]),
-  dict(who="F", say="Um... yes!", fury="yay", fpos=FP, other=BAR, opos=OP, bubble="Um... YES! 😅", bpos=(90, 600), side="l"),
-  dict(who="B", say="Yes?", fury="oops", fpos=FP, other=BAR, opos=OP, bubble="...Yes? 🤨", bpos=(560, 620), side="r", props=[("❓", 820, 960, 120), ("💧", 470, 1000, 90)]),
-  dict(hold=1.2, fury="oops", fpos=FP, other=BAR, opos=OP, bubble="Fury.exe stopped working 💀", bpos=(110, 640), side="l"),
-  dict(who="F", say="For here means you drink it in the café. To go means you take it with you. Just say: To go, please!", fury="point", fpos=(60, 1080, 420),
-       card='<h2>For here or to go?</h2><div>🪑 <b>For here</b>: drink it in the café</div><div>🥤 <b>To go</b> <span class="ipa">/tə ɡoʊ/</span>: take it with you</div><div style="margin-top:16px;color:#FF5CB8">✅ "To go, please!"</div>', until="end"),
-  dict(who="F", say="Comment: for here, or to go?", hold=1.0, props=[("💬", 520, 1200, 160)], until="end"),
+"k01_togo": dict(lead=0.4, beats=[
+  dict(caption="When the barista talks <b>too fast</b> ☕", keep=True, hold=1.3, fury="listen", fpos=FP, ffx=("walkin",), other=BAR, opos=OP, ofx=("dropin",)),
+  dict(who="B", say="Hi! For here or to go?", tempo=1.5, punch=True, fury="think", fpos=FP, ffx=("tilt",), other=BAR, opos=OP, ofx=("bob",), bubble="Forhereortogo?", bpos=(430, 560), side="r", props=[("☕", 880, 1330, 120)]),
+  dict(who="F", say="Um... yes!", fury="yay", fpos=FP, ffx=("jump",), other=BAR, opos=OP, bubble="Um... YES! 😅", bpos=(90, 600), side="l"),
+  dict(who="B", say="Yes?", fury="oops", fpos=FP, ffx=("shake",), other=BAR, opos=OP, ofx=("tilt",), bubble="...Yes? 🤨", bpos=(560, 620), side="r", props=[("❓", 820, 960, 120), ("💧", 470, 1000, 90)]),
+  dict(hold=1.3, punch=True, fury="oops", fpos=FP, ffx=("spin",), other=BAR, opos=OP, bubble="Fury.exe stopped working 💀", bpos=(110, 640), side="l"),
+  dict(who="F", say="Quick quiz! You want to take your coffee with you. What do you say?", hold=1.8,
+       quiz=dict(q="You want to take it with you ☕ What do you say?", opts=[("A", "For here, please."), ("B", "To go, please.")], correct="B", reveal=4.6),
+       fury="think", fpos=SMALLF, ffx=("float",)),
+  dict(who="F", say="To go! To go, please.", chips=["tə", "goʊ"], chipx=270, fury="speak", fpos=SMALLF, ffx=("squash",),
+       props=[("🥤", 760, 640, 170), ("🚶", 600, 700, 120)]),
+  dict(hold=3.2, yourturn="To go, please!", fury="listen", fpos=SMALLF, ffx=("pulse",)),
+  dict(who="F", say="Nice! Now comment: for here, or to go?", hold=0.8, fury="yay", fpos=(300, 960, 520), ffx=("jump", ("exit", 1.6)), props=[("💬", 120, 700, 180), ("🎉", 760, 760, 160)]),
  ]),
 }

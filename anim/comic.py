@@ -32,9 +32,18 @@ def build(name):
         beats.append(dict(b, start=start, dur=dur)); t = start + dur
     total = t + c.get("tail", 0.5)
     css, els = [], []
-    def anim(i, start, end=None, kind="pop"):
+    FX = {"walkin": ("walkin", 1.0, 1, "ease-out"), "bob": ("bob", .25, 4, "ease-in-out"), "jump": ("jump", .45, 2, "ease-out"), "spin": ("spin", .6, 1, "ease-in-out"),
+          "shake": ("shake", .08, 8, "linear"), "squash": ("squash", .5, 1, "ease-out"), "tilt": ("tilt", .4, 2, "ease-in-out"), "exit": ("exitr", .7, 1, "ease-in"),
+          "pulse": ("pulse", .6, 6, "ease-in-out"), "float": ("floaty", 1.2, 4, "ease-in-out"), "dropin": ("dropin", .6, 1, "cubic-bezier(.3,1.6,.6,1)")}
+    def anim(i, start, end=None, kind="pop", fx=()):
         end = total if end is None else end
-        css.append(f"#e{i}{{animation:{kind} .35s ease-out {start:.2f}s both{', out .2s ease-in ' + format(end - .2, '.2f') + 's forwards' if end < total else ''}}}")
+        parts = [f"{kind} .35s ease-out {start:.2f}s both"]
+        if end < total: parts.append(f"out .2s ease-in {end - .2:.2f}s forwards")
+        for f in fx:
+            nm, at = (f, 0.0) if isinstance(f, str) else f
+            k, d, it, ez = FX[nm]
+            parts.append(f"{k} {d}s {ez} {start + at:.2f}s {it}" + (" both" if nm in ("walkin", "dropin") else (" forwards" if nm == "exit" else "")))
+        css.append(f"#e{i}{{animation:{', '.join(parts)}}}")
     n = 0
     for b in beats:
         end = b["start"] + b["dur"] if b.get("until_next", True) and b is not beats[-1] else None
@@ -43,15 +52,32 @@ def build(name):
             n += 1; els.append(f'<div class="cap" id="e{n}">{b["caption"]}</div>'); anim(n, b["start"], None if b.get("keep") else end, "fade")
         if b.get("fury"):
             n += 1; x, y, s = b.get("fpos", (300, 980, 520))
-            els.append(f'<div class="ch" id="e{n}" style="left:{x}px;top:{y}px"><ff-fury pose="{b["fury"]}" size="{s}"></ff-fury></div>'); anim(n, b["start"], end, "show")
+            els.append(f'<div class="ch" id="e{n}" style="left:{x}px;top:{y}px"><ff-fury pose="{b["fury"]}" size="{s}"></ff-fury></div>'); anim(n, b["start"], end, "appear", b.get("ffx", ()))
         if b.get("other"):
             n += 1; x, y, s = b.get("opos", (760, 1020, 330))
-            els.append(f'<div class="ch emo" id="e{n}" style="left:{x}px;top:{y}px;font-size:{s}px">{b["other"]}</div>'); anim(n, b["start"], end, "show")
+            els.append(f'<div class="ch emo" id="e{n}" style="left:{x}px;top:{y}px;font-size:{s}px">{b["other"]}</div>'); anim(n, b["start"], end, "appear", b.get("ofx", ()))
         if b.get("bubble"):
             n += 1; x, y = b.get("bpos", (90, 560)); side = b.get("side", "l")
             els.append(f'<div class="bub {side}" id="e{n}" style="left:{x}px;top:{y}px">{html.escape(b["bubble"])}</div>'); anim(n, b["start"] + 0.05, end, "pop")
         for (emo, x, y, s) in b.get("props", []):
             n += 1; els.append(f'<div class="emo" id="e{n}" style="left:{x}px;top:{y}px;font-size:{s}px">{emo}</div>'); anim(n, b["start"] + 0.1, end, "pop")
+        if b.get("quiz"):
+            q = b["quiz"]; n += 1
+            els.append(f'<div class="quiz" id="e{n}"><div class="qq">{q["q"]}</div></div>'); anim(n, b["start"], end, "pop")
+            for j, (lab, txt) in enumerate(q["opts"]):
+                n += 1; ok = lab == q["correct"]
+                els.append(f'<div class="opt" id="e{n}" style="top:{820 + j * 190}px"><i>{lab}</i>{txt}</div>'); anim(n, b["start"] + .3 + j * .25, end, "pop")
+                if ok:
+                    n += 1; els.append(f'<div class="opt good" id="e{n}" style="top:{820 + j * 190}px"><i>✓</i>{txt}</div>'); anim(n, b["start"] + q.get("reveal", 2.2), end, "pop")
+                    n += 1; els.append(f'<div class="emo" id="e{n}" style="left:760px;top:{870 + j * 190}px;font-size:110px">👆</div>'); anim(n, b["start"] + q.get("reveal", 2.2) - .6, end, "tap")
+            n += 1; els.append(f'<div class="emo" id="e{n}" style="left:0;top:1230px;width:1080px;text-align:center;font-size:120px;padding-left:300px">🎉✨🎉</div>'); anim(n, b["start"] + q.get("reveal", 2.2) + .1, end, "pop")
+        if b.get("yourturn"):
+            n += 1; els.append(f'<div class="yt" id="e{n}"><div class="mic">🎤</div><div class="ytl">YOUR TURN</div><div class="ytx">{b["yourturn"]}</div><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>'); anim(n, b["start"], end, "pop")
+        if b.get("chips"):
+            for j, ch in enumerate(b["chips"]):
+                n += 1; els.append(f'<div class="chip" id="e{n}" style="left:{b.get("chipx", 140) + j * 270}px">{ch}</div>'); anim(n, b["start"] + .2 + j * .35, end, "pop", ("jump",))
+        if b.get("punch"):
+            css.append(f"#stage{{animation:punch .5s ease-out {b['start']:.2f}s 1}}")
         if b.get("card"):
             n += 1; els.append(f'<div class="card" id="e{n}">{b["card"]}</div>'); anim(n, b["start"], None, "up")
     page = f'''<!doctype html><html><head><meta charset="utf-8"><style>
@@ -76,8 +102,37 @@ body{{font-family:Nunito,'Noto Color Emoji';color:#111;position:relative}}
 @keyframes fade{{0%{{opacity:0}}100%{{opacity:1}}}}
 @keyframes up{{0%{{opacity:0;transform:translateY(400px)}}100%{{opacity:1;transform:none}}}}
 @keyframes out{{to{{opacity:0}}}}
+@keyframes appear{{from{{opacity:0}}to{{opacity:1}}}}
+@keyframes walkin{{from{{transform:translateX(-750px)}}to{{transform:none}}}}
+@keyframes bob{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-35px)}}}}
+@keyframes jump{{0%,100%{{transform:translateY(0) scale(1)}}15%{{transform:translateY(0) scale(1.1,.88)}}50%{{transform:translateY(-160px) scale(.95,1.08)}}85%{{transform:translateY(0) scale(1.08,.92)}}}}
+@keyframes spin{{to{{transform:rotate(360deg)}}}}
+@keyframes shake{{0%,100%{{transform:translateX(0)}}25%{{transform:translateX(-22px) rotate(-3deg)}}75%{{transform:translateX(22px) rotate(3deg)}}}}
+@keyframes squash{{0%{{transform:scale(1)}}30%{{transform:scale(1.25,.75)}}60%{{transform:scale(.88,1.15)}}100%{{transform:scale(1)}}}}
+@keyframes tilt{{0%,100%{{transform:rotate(0)}}50%{{transform:rotate(-14deg)}}}}
+@keyframes exitr{{to{{transform:translateX(1100px) rotate(20deg)}}}}
+@keyframes pulse{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.12)}}}}
+@keyframes floaty{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-25px)}}}}
+@keyframes dropin{{from{{transform:translateY(-1400px)}}to{{transform:none}}}}
+@keyframes tap{{0%{{opacity:0;transform:translate(160px,160px)}}60%{{opacity:1;transform:none}}80%{{transform:scale(.85)}}100%{{opacity:1;transform:none}}}}
+@keyframes punch{{0%{{transform:scale(1)}}30%{{transform:scale(1.12) rotate(-1deg)}}100%{{transform:scale(1)}}}}
+@keyframes wv{{0%,100%{{height:30px}}50%{{height:130px}}}}
+.quiz{{position:absolute;left:60px;right:60px;top:520px;text-align:center}}
+.qq{{font-family:Baloo;font-size:70px;line-height:1.05}}
+.opt{{position:absolute;left:90px;right:90px;height:150px;background:#fff;border:6px solid #111;border-radius:40px;display:flex;align-items:center;gap:28px;padding:0 36px;font-weight:900;font-size:58px;box-shadow:8px 8px 0 #111}}
+.opt i{{font-style:normal;width:90px;height:90px;border-radius:50%;background:#FFD23F;display:flex;align-items:center;justify-content:center;font-family:Baloo;font-size:56px;border:5px solid #111}}
+.opt.good{{background:#D9F7E3;border-color:#1E9E5A;box-shadow:8px 8px 0 #1E9E5A}}
+.opt.good i{{background:#1E9E5A;color:#fff}}
+.yt{{position:absolute;left:60px;right:60px;top:520px;background:#111;color:#fff;border-radius:48px;padding:40px;text-align:center}}
+.mic{{font-size:130px;animation:pulse .6s ease-in-out infinite}}
+.ytl{{display:inline-block;background:#FFD23F;color:#111;font-family:Baloo;font-size:54px;padding:4px 30px 0;border-radius:30px;margin:10px 0}}
+.ytx{{font-family:Baloo;font-size:76px;line-height:1.05}}
+.wave{{display:flex;justify-content:center;align-items:center;gap:16px;height:140px;margin-top:20px}}
+.wave i{{width:22px;height:40px;background:#FF5CB8;border-radius:12px;animation:wv .6s ease-in-out infinite}}
+.wave i:nth-child(2){{animation-delay:.1s}}.wave i:nth-child(3){{animation-delay:.2s}}.wave i:nth-child(4){{animation-delay:.3s}}.wave i:nth-child(5){{animation-delay:.2s}}.wave i:nth-child(6){{animation-delay:.1s}}
+.chip{{position:absolute;top:1000px;width:240px;height:150px;background:#FF5CB8;color:#fff;border:6px solid #111;border-radius:36px;display:flex;align-items:center;justify-content:center;font-family:Baloo;font-size:70px}}
 {"".join(css)}
-</style><script src="file:///home/claude/fv/fury.js"></script></head><body><div class="floor"></div>{"".join(els)}<div class="brand">🦊 FuryVocab</div></body></html>'''
+</style><script src="file:///home/claude/fv/fury.js"></script></head><body><div id="stage" style="position:absolute;inset:0;transform-origin:50% 60%"><div class="floor"></div>{"".join(els)}</div><div class="brand">🦊 FuryVocab</div></body></html>'''
     w = f"/tmp/comic_{name}"; subprocess.run(["rm", "-rf", w]); os.makedirs(w)
     open(f"{w}/page.html", "w").write(page)
     asyncio.run(capture(f"{w}/page.html", w, total))
