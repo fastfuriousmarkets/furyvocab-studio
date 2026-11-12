@@ -16,3 +16,9 @@ Schedule (GMT+7): Shorts 06:30 daily (YouTube + TikTok + Instagram), Instagram c
 11. Commit new episode/spec files to this repo.
 
 Content rules: no copyrighted material, nothing illegal, no guarantees or luring claims, no dashes, Fury in every visual, IPA for every key word, global audience.
+
+## No duplicate content (Joy's rule, 12/11)
+- Every post must be unique on its platform. Never reuse the same video, the same phrase list or the same hook twice.
+- On TikTok and Instagram the same day: the 06:30 Short, the 12:30 carousel and the 19:30 clip must cover three DIFFERENT topics or angles, with no repeated example sentences.
+- Carousels use topics that are not in that week's Shorts; clips use chapters whose phrases are not shown in the Shorts.
+- Before drafting, list every hook and phrase of the week and remove overlaps.
