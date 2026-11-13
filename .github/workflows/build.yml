@@ -1,0 +1,56 @@
+name: Build week (free render)
+# Claude (or Joy) edits queue.sh and pushes. GitHub renders everything for free,
+# masters the audio, and uploads the files to R2 under week/<run date>/.
+on:
+  push:
+    branches: [main]
+    paths: [queue.sh]
+  workflow_dispatch:
+concurrency: { group: build, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      FV_TTS_KEY: ${{ secrets.FV_TTS_KEY }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-cjk >/dev/null
+          pip install -q playwright pillow numpy
+          python -m playwright install --with-deps chromium >/dev/null
+          sudo mkdir -p /home/claude && sudo chown -R "$USER" /home/claude
+      - name: Layout
+        run: |
+          ./setup.sh
+          mkdir -p /home/claude/fv/pod/ah
+          touch /tmp/start_marker
+      - name: Render queue
+        run: bash -e queue.sh
+      - name: Collect, master audio
+        run: |
+          mkdir -p out
+          find /home/claude/fv "$GITHUB_WORKSPACE/anim" "$GITHUB_WORKSPACE/podcast" -newer /tmp/start_marker -type f \
+            \( -name '*.mp4' -o -name '*_cover.jpg' -o -name '*_thumbSEO.jpg' -o -path '*carousel*/*.jpg' \) \
+            ! -path '*/seg/*' ! -path '*/fr/*' ! -path '*/html/*' ! -name '*tmp*' ! -name 'v.mp4' \
+            -exec cp {} out/ \;
+          python3 scripts/master.py out/*.mp4
+          ls -la out
+      - name: Upload to R2
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          W=week/$(date -u +%Y-%m-%d)
+          for f in out/*; do
+            npx -y wrangler@3 r2 object put "furyvocab-media/$W/$(basename "$f")" --file "$f" --remote >/dev/null
+            echo "$W/$(basename "$f")" >> out/MANIFEST.txt
+          done
+          npx -y wrangler@3 r2 object put "furyvocab-media/$W/MANIFEST.txt" --file out/MANIFEST.txt --remote >/dev/null
+          cat out/MANIFEST.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: week-output, path: out, retention-days: 14 }

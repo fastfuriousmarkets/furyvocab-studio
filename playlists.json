@@ -1,0 +1,6 @@
+{
+  "_note": "First match wins. match = regex on the YouTube title, playlist = exact playlist title on @FuryVocab. The workflow log lists unmatched videos and all playlist titles; add rules here.",
+  "rules": [
+    {"match": "Leo'?s trip|Fury shows", "playlist": "Fury shows the website"}
+  ]
+}

@@ -48,3 +48,27 @@ Python 3.11+, `pip install playwright`, Chrome (`/usr/bin/google-chrome`), ffmpe
 ## Content rules
 
 No copyrighted material, nothing illegal, no guarantees or luring claims, no dashes in on-screen or caption text.
+
+## Free automation (GitHub Actions, set up once)
+
+Rendering and playlist sorting run on GitHub for free, so a Claude session only
+writes the week's scripts and specs, then pushes.
+
+- `queue.sh` + `.github/workflows/build.yml`: push a new `queue.sh` and GitHub
+  renders every command in it, masters the audio (`scripts/master.py`, -14 LUFS,
+  -1.5 dBTP, AAC 48 kHz) and uploads all outputs to R2 `furyvocab-media/week/<date>/`
+  with a `MANIFEST.txt`. Also kept 14 days as the run artifact `week-output`.
+- `playlists.json` + `.github/workflows/playlists.yml`: three times a day, new
+  @FuryVocab uploads are added to the right playlist (no more Studio by hand).
+
+Repository secrets (Settings > Secrets and variables > Actions), added once:
+
+| Secret | Value |
+|---|---|
+| `FV_TTS_KEY` | key of the `fv-tts` worker |
+| `CF_API_TOKEN`, `CF_ACCOUNT_ID` | the narrow Cloudflare token (Workers Scripts + R2 edit) |
+| `YT_CLIENT_ID`, `YT_CLIENT_SECRET` | Google Cloud OAuth client (type Web app, redirect `https://developers.google.com/oauthplayground`), YouTube Data API v3 enabled, consent screen set to In production |
+| `YT_REFRESH_TOKEN` | from OAuth Playground: gear icon > use your own credentials, scope `https://www.googleapis.com/auth/youtube`, sign in as the @FuryVocab account, exchange code, copy the refresh token |
+
+Uploading videos stays on vidIQ: the YouTube API keeps uploads from unaudited
+projects private, but adding to playlists works normally.

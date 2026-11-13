@@ -9,14 +9,15 @@ Schedule (GMT+7): Shorts 06:30 daily (regular stream, keeps the existing playlis
    - Pick topics where real search demand meets a site feature. Avoid anything already used (podcast/ep*.py, shorts_spec.py, carousel_spec.py, clips.py).
 3. Write podcast/epN.py for 5 weekday podcasts (aim 12 to 15 min: 120 to 150 lines) and 2 weekend specials (aim 15 to 20 min) using ep4.py / ep8.py / ep9.py as the pattern (SCENES, PARTS, VOCAB, "pause" lines).
    Weekend ideas to rotate: City Survival style game, Shadow With Me, English level test, 30 day challenge check in, Career English, Fury's café roleplay.
-4. Build: `cd /home/claude/fv/pod && ./build.sh epN` (one at a time). Check 4 frames per episode.
+4. Build on GitHub for free: write every build command of the week into queue.sh (podcasts, rig Shorts, shorts2, clips, covers, thumbnails, carousels), commit and push. The "Build week" workflow renders, masters audio to -14 LUFS and uploads to R2 week/<date>/ with MANIFEST.txt. Only preview a few frames locally (rigshort.py --preview) before pushing.
 5. Thumbnails: add entries to podcast/thumb_seo.py EPS/BG, run `python3 thumb_seo.py N ...` in /home/claude/fv/pod.
 6. Shorts: add 7 entries to SHORTS and COVERS in shorts_spec.py (each Short teases that day's long video), render covers with shorts/cover.py from /home/claude/fv/covers, then `python3 shorts2.py name ...`.
 7. Carousels: 3 entries in carousel_spec.py, `python3 carousel.py`.
-8. Upload media to R2 bucket furyvocab-media, enable managed r2.dev domain, import to vidIQ (video_upload / upload_image), DISABLE the domain again.
+8. Media is already in R2 (week/<date>/ from the workflow): enable managed r2.dev domain, import to vidIQ (video_upload / upload_image), DISABLE the domain again.
 9. vidIQ drafts (0 credits): podcasts YouTube only with thumbnailImageId, chapters, IPA vocab, quiz, site link, tags; Shorts to YouTube (title, cover as thumbnail, own description) + TikTok (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true) + Instagram; carousels to Instagram AND TikTok photo mode (same images, separate TikTok caption with its own title up to 90 characters, PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, autoAddMusic true (Joy chose yes on 12/11)). Max 5 hashtags. No dashes in any text.
 10. Never publish without Joy's approval of the drafts. Send her a summary table + playlist mapping and wait for "duyệt hết".
 11. Commit new episode/spec files to this repo.
+12. Playlists are sorted automatically by the "Playlists (auto)" workflow using playlists.json; add a rule there when a new series starts.
 
 Content rules: no copyrighted material, nothing illegal, no guarantees or luring claims, no dashes, Fury in every visual, IPA for every key word, global audience.
 
