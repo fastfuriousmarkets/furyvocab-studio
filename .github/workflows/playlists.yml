@@ -2,6 +2,9 @@ name: Playlists (auto)
 # Adds new @FuryVocab uploads to the right playlist (rules in playlists.json).
 # Runs after each posting slot: 07:00, 12:00, 20:30 GMT+7.
 on:
+  push:
+    branches: [main]
+    paths: [playlists.json, scripts/yt_playlists.py]
   schedule:
     - cron: "0 0 * * *"
     - cron: "0 5 * * *"
