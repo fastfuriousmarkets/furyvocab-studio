@@ -31,5 +31,5 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets[matrix.secret] }}
           PLAYLIST_CONFIG: ${{ matrix.config }}
         run: |
-          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "secret ${{ matrix.secret }} not set yet, skipping"; exit 0; fi
+          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "secret ${{ matrix.secret }} not set"; exit 1; fi
           python3 scripts/yt_playlists.py --recent 50
