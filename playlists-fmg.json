@@ -1,0 +1,30 @@
+{
+  "_note": "Fury Markets Global (English). map wins, then rules (first match).",
+  "channel_id": "UCXdiMQHFLA4in9eGpjzVHog",
+  "playlist_description": "Fury Markets: gold, crypto and money explained simply. fastfuriousmarkets.com",
+  "create_missing": [
+    "Fury Markets Podcast",
+    "Crypto Explained Simply",
+    "Trading Risk and Psychology",
+    "Gold and Macro Explained"
+  ],
+  "map": {},
+  "rules": [
+    {
+      "match": "Podcast",
+      "playlist": "Fury Markets Podcast"
+    },
+    {
+      "match": "Bitcoin|crypto|stablecoin|USDT|altcoin|DeFi|token|blockchain|halving|Ethereum|Solana",
+      "playlist": "Crypto Explained Simply"
+    },
+    {
+      "match": "Stop Loss|Position Siz|Risk|Drawdown|Psycholog|Lots?\\b|Leverage|FOMO",
+      "playlist": "Trading Risk and Psychology"
+    },
+    {
+      "match": ".",
+      "playlist": "Gold and Macro Explained"
+    }
+  ]
+}

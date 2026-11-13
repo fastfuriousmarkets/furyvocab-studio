@@ -1,10 +1,10 @@
 name: Playlists (auto)
-# Adds new @FuryVocab uploads to the right playlist (rules in playlists.json).
-# Runs after each posting slot: 07:00, 12:00, 20:30 GMT+7.
+# Adds new uploads to the right playlist on 3 channels (rules in playlists*.json).
+# Runs after each posting slot: 07:00, 12:00, 20:30 GMT+7, and when rules change.
 on:
   push:
     branches: [main]
-    paths: [playlists.json, scripts/yt_playlists.py]
+    paths: [playlists.json, playlists-fm.json, playlists-fmg.json, scripts/yt_playlists.py]
   schedule:
     - cron: "0 0 * * *"
     - cron: "0 5 * * *"
@@ -14,10 +14,22 @@ jobs:
   sort:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: FuryVocab, config: playlists.json, secret: YT_REFRESH_TOKEN }
+          - { name: Fury Markets, config: playlists-fm.json, secret: YT_REFRESH_TOKEN_FM }
+          - { name: Fury Markets Global, config: playlists-fmg.json, secret: YT_REFRESH_TOKEN_FMG }
+    name: sort ${{ matrix.name }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/yt_playlists.py --recent 50
+      - name: Sort
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN: ${{ secrets[matrix.secret] }}
+          PLAYLIST_CONFIG: ${{ matrix.config }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "secret ${{ matrix.secret }} not set yet, skipping"; exit 0; fi
+          python3 scripts/yt_playlists.py --recent 50

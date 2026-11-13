@@ -17,7 +17,7 @@ Schedule (GMT+7): Shorts 06:30 daily (regular stream, keeps the existing playlis
 9. vidIQ drafts (0 credits): podcasts YouTube only with thumbnailImageId, chapters, IPA vocab, quiz, site link, tags; Shorts to YouTube (title, cover as thumbnail, own description) + TikTok (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true) + Instagram; carousels to Instagram AND TikTok photo mode (same images, separate TikTok caption with its own title up to 90 characters, PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, autoAddMusic true (Joy chose yes on 12/11)). Max 5 hashtags. No dashes in any text.
 10. Never publish without Joy's approval of the drafts. Send her a summary table + playlist mapping and wait for "duyệt hết".
 11. Commit new episode/spec files to this repo.
-12. Playlists are sorted automatically by the "Playlists (auto)" workflow using playlists.json. When creating drafts, add every new YouTube title to "map" in playlists.json with its playlist (exact title), so sorting never depends on guessing; add a rule only when a new series starts.
+12. Playlists are sorted automatically by the "Playlists (auto)" workflow using playlists.json. When creating drafts, add every new YouTube title to "map" in playlists.json with its playlist (exact title), so sorting never depends on guessing; add a rule only when a new series starts. Fury Markets channels use playlists-fm.json and playlists-fmg.json the same way (their weekly batch adds titles to those maps).
 
 Content rules: no copyrighted material, nothing illegal, no guarantees or luring claims, no dashes, Fury in every visual, IPA for every key word, global audience.
 

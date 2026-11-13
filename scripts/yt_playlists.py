@@ -10,16 +10,16 @@ script is safe to run many times a day. Unmatched videos and the channel's
 playlist titles are printed, so a missing rule is easy to add.
 
 env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (scope: youtube)
-usage: python3 scripts/yt_playlists.py [--dry] [--recent 50]
+usage: [PLAYLIST_CONFIG=playlists-fm.json] python3 scripts/yt_playlists.py [--dry] [--recent 50]
 """
-import json, os, re, sys, urllib.parse, urllib.request
+import json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 API = "https://www.googleapis.com/youtube/v3/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def norm(t):
-    return " ".join(re.sub(r"[^a-z0-9 ]", "", t.lower()).split())
+    return " ".join(re.sub(r"[^\w ]", "", t.lower()).replace("_", " ").split())
 
 
 def find(pls, name):
@@ -53,16 +53,18 @@ def pages(tok, path, params, limit=500):
 def main():
     dry = "--dry" in sys.argv
     recent = int(sys.argv[sys.argv.index("--recent") + 1]) if "--recent" in sys.argv else 50
-    cfg = json.load(open(os.path.join(ROOT, "playlists.json")))
+    cfg = json.load(open(os.path.join(ROOT, os.environ.get("PLAYLIST_CONFIG", "playlists.json"))))
     rules, tmap = cfg["rules"], cfg.get("map", {})
     tok = token()
     ch = call(tok, "channels", dict(part="contentDetails,snippet", mine="true"))["items"][0]
     print("channel:", ch["snippet"]["title"])
+    if cfg.get("channel_id") and cfg["channel_id"] != ch["id"]:
+        sys.exit(f"wrong channel: token is for {ch['id']}, config expects {cfg['channel_id']}")
     pls = {norm(p["snippet"]["title"]): p["id"] for p in pages(tok, "playlists", dict(part="snippet", mine="true"))}
     for name in cfg.get("create_missing", []):
         if find(pls, name) or dry: continue
         r = call(tok, "playlists", dict(part="snippet,status"),
-                 {"snippet": {"title": name, "description": "Learn English with Fury: english.fastfuriousmarkets.com"}, "status": {"privacyStatus": "public"}})
+                 {"snippet": {"title": name, "description": cfg.get("playlist_description", "")}, "status": {"privacyStatus": "public"}})
         pls[norm(name)] = r["id"]; print("created playlist:", name)
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     vids = pages(tok, "playlistItems", dict(part="snippet", playlistId=uploads), limit=recent)[:recent]
@@ -77,7 +79,10 @@ def main():
         if not pid:
             print("playlist not found:", target); continue
         if pid not in members:
-            members[pid] = {i["snippet"]["resourceId"]["videoId"] for i in pages(tok, "playlistItems", dict(part="snippet", playlistId=pid), limit=2000)}
+            try:
+                members[pid] = {i["snippet"]["resourceId"]["videoId"] for i in pages(tok, "playlistItems", dict(part="snippet", playlistId=pid), limit=2000)}
+            except urllib.error.HTTPError:
+                members[pid] = set()  # playlist just created, not readable yet
         if vid in members[pid]: continue
         print(("would add" if dry else "add"), title, "->", target)
         if not dry:

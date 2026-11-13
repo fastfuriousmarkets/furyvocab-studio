@@ -1,0 +1,34 @@
+{
+  "_note": "Fury Markets (kênh Việt). map ưu tiên, rồi rules (khớp đầu tiên). Lô tuần Fury Markets thêm tiêu đề mới vào map.",
+  "channel_id": "UC3PAROzFuF6AAFBSkdYiQpg",
+  "playlist_description": "Fury Markets: kiến thức vàng, crypto và tài chính giải thích dễ hiểu. fastfuriousmarkets.com",
+  "create_missing": [
+    "Fury Podcast thị trường",
+    "Crypto dễ hiểu cùng Fury",
+    "Quản trị rủi ro và tâm lý giao dịch",
+    "Fury giải thích bằng hoạt hình"
+  ],
+  "map": {},
+  "rules": [
+    {
+      "match": "Podcast",
+      "playlist": "Fury Podcast thị trường"
+    },
+    {
+      "match": "Bitcoin|crypto|stablecoin|altcoin|DeFi|token|blockchain|halving|ETH\\b|Ethereum|Solana",
+      "playlist": "Crypto dễ hiểu cùng Fury"
+    },
+    {
+      "match": "Stop Loss|Quản lý vốn|Risk Reward|Drawdown|Tâm lý|lot\\b|Đòn bẩy|FOMO|cắt lỗ|kỷ luật",
+      "playlist": "Quản trị rủi ro và tâm lý giao dịch"
+    },
+    {
+      "match": "^(?!.*#shorts)",
+      "playlist": "Fury giải thích bằng hoạt hình"
+    },
+    {
+      "match": ".",
+      "playlist": "Từ điển Fury: thuật ngữ vàng và vĩ mô dễ hiểu"
+    }
+  ]
+}
