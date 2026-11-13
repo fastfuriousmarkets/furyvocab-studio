@@ -1,5 +1,5 @@
 {
-  "_note": "map (exact YouTube title -> playlist) wins; then rules, first match wins (regex on title). Playlist names match without emoji. Playlists in create_missing are created (public) if absent. The weekly batch adds each new title to map. Pushing a change here runs the sorter at once.",
+  "_note": "map (exact YouTube title -> playlist) wins; then rules, first match wins (regex on title). Playlist names match without emoji. Playlists in create_missing are created (public) if absent. The weekly batch adds each new title to map. Pushing a change here runs the sorter at once (all 3 channels).",
   "create_missing": [
     "Fury shows the website"
   ],
