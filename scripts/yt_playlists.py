@@ -2,9 +2,8 @@
 """Put new @FuryVocab uploads into the right playlist, automatically and for free.
 
 Uses the YouTube Data API (playlistItems.insert, 50 quota units each; free
-daily quota is 10,000). Reads rules from playlists.json at the repo root:
-
-  {"rules": [{"match": "regex on the video title", "playlist": "exact playlist title"}]}
+daily quota is 10,000). Reads playlists.json at the repo root: map (exact title -> playlist), rules
+(regex -> playlist), create_missing (playlists to create if absent).
 
 First matching rule wins. Videos already in that playlist are skipped, so the
 script is safe to run many times a day. Unmatched videos and the channel's
@@ -17,6 +16,15 @@ import json, os, re, sys, urllib.parse, urllib.request
 
 API = "https://www.googleapis.com/youtube/v3/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def norm(t):
+    return " ".join(re.sub(r"[^a-z0-9 ]", "", t.lower()).split())
+
+
+def find(pls, name):
+    n = norm(name)
+    return pls.get(n) or next((v for k, v in pls.items() if k.startswith(n)), None)
 
 
 def token():
@@ -45,27 +53,33 @@ def pages(tok, path, params, limit=500):
 def main():
     dry = "--dry" in sys.argv
     recent = int(sys.argv[sys.argv.index("--recent") + 1]) if "--recent" in sys.argv else 50
-    rules = json.load(open(os.path.join(ROOT, "playlists.json")))["rules"]
+    cfg = json.load(open(os.path.join(ROOT, "playlists.json")))
+    rules, tmap = cfg["rules"], cfg.get("map", {})
     tok = token()
     ch = call(tok, "channels", dict(part="contentDetails,snippet", mine="true"))["items"][0]
     print("channel:", ch["snippet"]["title"])
-    pls = {p["snippet"]["title"]: p["id"] for p in pages(tok, "playlists", dict(part="snippet", mine="true"))}
+    pls = {norm(p["snippet"]["title"]): p["id"] for p in pages(tok, "playlists", dict(part="snippet", mine="true"))}
+    for name in cfg.get("create_missing", []):
+        if find(pls, name) or dry: continue
+        r = call(tok, "playlists", dict(part="snippet,status"),
+                 {"snippet": {"title": name, "description": "Learn English with Fury: english.fastfuriousmarkets.com"}, "status": {"privacyStatus": "public"}})
+        pls[norm(name)] = r["id"]; print("created playlist:", name)
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     vids = pages(tok, "playlistItems", dict(part="snippet", playlistId=uploads), limit=recent)[:recent]
     members = {}
     added = 0
     for v in vids:
         vid, title = v["snippet"]["resourceId"]["videoId"], v["snippet"]["title"]
-        rule = next((r for r in rules if re.search(r["match"], title, re.I)), None)
-        if not rule:
+        target = tmap.get(title) or next((r["playlist"] for r in rules if re.search(r["match"], title, re.I)), None)
+        if not target:
             print("no rule:", title); continue
-        pid = pls.get(rule["playlist"])
+        pid = find(pls, target)
         if not pid:
-            print("playlist not found:", rule["playlist"]); continue
+            print("playlist not found:", target); continue
         if pid not in members:
             members[pid] = {i["snippet"]["resourceId"]["videoId"] for i in pages(tok, "playlistItems", dict(part="snippet", playlistId=pid), limit=2000)}
         if vid in members[pid]: continue
-        print(("would add" if dry else "add"), title, "->", rule["playlist"])
+        print(("would add" if dry else "add"), title, "->", target)
         if not dry:
             call(tok, "playlistItems", dict(part="snippet"),
                  {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
