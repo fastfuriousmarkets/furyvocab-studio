@@ -15,6 +15,7 @@ jobs:
       FV_TTS_KEY: ${{ secrets.FV_TTS_KEY }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      R2: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/r2/buckets/furyvocab-media/objects
     defaults:
       run:
         shell: bash -eo pipefail {0}
@@ -53,13 +54,14 @@ jobs:
         run: |
           W=week/$(date -u +%Y-%m-%d)
           for f in out/*; do
-            npx -y wrangler@3 r2 object put "furyvocab-media/$W/$(basename "$f")" --file "$f" --remote >/dev/null
+            curl -sS -f -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" --data-binary @"$f" "$R2/$W/$(basename "$f")" >/dev/null
             echo "$W/$(basename "$f")" >> out/MANIFEST.txt
           done
-          npx -y wrangler@3 r2 object put "furyvocab-media/$W/MANIFEST.txt" --file out/MANIFEST.txt --remote >/dev/null
+          curl -sS -f -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" --data-binary @out/MANIFEST.txt "$R2/$W/MANIFEST.txt" >/dev/null
           cat out/MANIFEST.txt
       - name: Upload log to R2
         if: always() && env.CLOUDFLARE_API_TOKEN != ''
-        run: npx -y wrangler@3 r2 object put "furyvocab-media/logs/build-$(date -u +%Y-%m-%d-%H%M).txt" --file /tmp/build.log --remote >/dev/null || true
+        run: |
+          curl -sS -f -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" --data-binary @/tmp/build.log "$R2/logs/build-$(date -u +%Y-%m-%d-%H%M).txt" >/dev/null || true
       - uses: actions/upload-artifact@v4
         with: { name: week-output, path: out, retention-days: 14 }
