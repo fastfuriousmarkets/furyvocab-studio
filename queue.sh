@@ -4,4 +4,5 @@
 #   python3 anim/rigshort.py r08_name
 #   (cd /home/claude/fv/pod && python3 shorts2.py name)
 #   (cd /home/claude/fv/pod && python3 carousel.py)
-echo "queue empty"
+# Test run 13/11: one rig Short.
+python3 anim/rigshort.py r01_bored
