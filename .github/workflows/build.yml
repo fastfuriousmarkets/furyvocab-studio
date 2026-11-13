@@ -9,18 +9,22 @@ on:
 concurrency: { group: build, cancel-in-progress: false }
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 300
     env:
       FV_TTS_KEY: ${{ secrets.FV_TTS_KEY }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - name: Tools
         run: |
+          exec > >(tee -a /tmp/build.log) 2>&1
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-cjk >/dev/null
           pip install -q playwright pillow numpy
@@ -28,13 +32,15 @@ jobs:
           sudo mkdir -p /home/claude && sudo chown -R "$USER" /home/claude
       - name: Layout
         run: |
+          exec > >(tee -a /tmp/build.log) 2>&1
           ./setup.sh
           mkdir -p /home/claude/fv/pod/ah
           touch /tmp/start_marker
       - name: Render queue
-        run: bash -e queue.sh
+        run: bash -e queue.sh 2>&1 | tee -a /tmp/build.log
       - name: Collect, master audio
         run: |
+          exec > >(tee -a /tmp/build.log) 2>&1
           mkdir -p out
           find /home/claude/fv "$GITHUB_WORKSPACE/anim" "$GITHUB_WORKSPACE/podcast" -newer /tmp/start_marker -type f \
             \( -name '*.mp4' -o -name '*_cover.jpg' -o -name '*_thumbSEO.jpg' -o -path '*carousel*/*.jpg' \) \
@@ -52,5 +58,8 @@ jobs:
           done
           npx -y wrangler@3 r2 object put "furyvocab-media/$W/MANIFEST.txt" --file out/MANIFEST.txt --remote >/dev/null
           cat out/MANIFEST.txt
+      - name: Upload log to R2
+        if: always() && env.CLOUDFLARE_API_TOKEN != ''
+        run: npx -y wrangler@3 r2 object put "furyvocab-media/logs/build-$(date -u +%Y-%m-%d-%H%M).txt" --file /tmp/build.log --remote >/dev/null || true
       - uses: actions/upload-artifact@v4
         with: { name: week-output, path: out, retention-days: 14 }
