@@ -23,3 +23,7 @@ ep13 f58cedfa-154b-4342-9a2b-60dbaddfa0d1 d980c03c
 ep14 f50a5a31-c8e0-4e62-bf07-8606362b2664 b0a3c155
 ep15 3460f09f-0643-4bda-b0bc-abb9e42287f9 cc99eea9
 ep16 bb94b558-d1a3-40f1-b0f7-673b84a05f3d 6352bf04
+# Published 19/11 after Joy's "duyet het". YouTube video ids (private until publish time):
+# f23_food bM45y1KUTnE | f24_work GRgmD4gEuGA | f25_travel Xki95p7ookk | f26_health fCYcGoma3Hc | f27_money JtINSaX2oXQ | f28_home QnJ69dRsTCg | f29_feelings C4nlnVSPK_c
+# r11_mute c8FHmWePCNg | r12_hotel CuShCbCR3eo | r13_order f-g7tAzUH4E | r14_invite F0r6do1vFEY | r15_repeat uyWu-Tthn6k | r16_bag m0n9pttOjCg | r17_favor nls4tUZR948
+# ep10 05-W66vRXFg | ep11 QNmYgwqxNEk | ep12 xicfA-SelMY | ep13 ABXJLLuht9Y | ep14 IfvIAGOqKCk | ep15 idz4ZI6m_vU | ep16 4oaO7xQp-5w
