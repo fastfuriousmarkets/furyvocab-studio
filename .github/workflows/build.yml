@@ -47,7 +47,7 @@ jobs:
             \( -name '*.mp4' -o -name '*_cover.jpg' -o -name '*_thumbSEO.jpg' -o -path '*carousel*/*.jpg' \) \
             ! -path '*/seg/*' ! -path '*/fr/*' ! -path '*/html/*' ! -name '*tmp*' ! -name 'v.mp4' \
             ! -path '*carousel*' -exec cp {} out/ \;
-          for d in /home/claude/fv/carousels/*/; do [ -d "$d" ] || continue; for f in "$d"*.jpg; do [ "$f" -nt /tmp/start_marker ] && cp "$f" "out/$(basename "$d")_$(basename "$f")"; done; done
+          for d in /home/claude/fv/carousels/*/; do [ -d "$d" ] || continue; for f in "$d"*.jpg; do [ "$f" -nt /tmp/start_marker ] && cp "$f" "out/$(basename "$d")_$(basename "$f")" || true; done; done
           python3 scripts/master.py out/*.mp4
           ls -la out
       - name: Upload to R2
