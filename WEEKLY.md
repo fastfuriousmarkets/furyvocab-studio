@@ -33,3 +33,10 @@ Content rules: no copyrighted material, nothing illegal, no guarantees or luring
 
 Every rig Short ends with the automatic outro (Follow @FuryVocab + Next teaser, both characters wave), so no video ends abruptly.
 Before capturing site screens, check EN mode for leftover Vietnamese; small text fixes go into web/fixes_en.py and are deployed through the fastfurious-english-yt edge worker (web/yt_worker.js).
+
+## Performance learnings (Joy's stats, 19/11) — apply every week
+- YouTube Shorts winners all use a CHALLENGE or MISTAKE hook with a big bold title on the sunburst cover and Fury large: "You say it wrong" (1K views), "Silent letters" (293), "B2 listening, no subtitles" (218). Shorts built from podcast scenes with a small caption box flop on YouTube (4 to 45 views).
+  -> Every YouTube Short: title framed as a test or a mistake ("You say it wrong", "Can you…", "Stop saying…", "90% get this wrong"), and set a sunburst cover made with shorts/cover.py (big 2 line title, Fury large, one prop) as thumbnailImageId in the YouTube draft (free). The first second of the video must show the same big hook text.
+  -> Do not post podcast scene cutdowns as YouTube Shorts; those cutdowns go to TikTok and Instagram only.
+- TikTok: most posts sit at 100 to 150 plays; the ones that broke 300 are practical speaking situations people face (job interview "Tell me about yourself", small talk "How's it going?"). Prioritize real situation topics (interview, work chat, travel problems, complaints, phone calls) for clips and PR episodes.
+- Long podcasts get 0 to 18 views so far (new channel, search driven). Keep the daily schedule, but make titles search phrases people type ("English listening practice", "job interview English conversation"), pin a comment on every Short linking its full episode, and end each Short with "Full episode on the channel".
