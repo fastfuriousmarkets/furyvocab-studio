@@ -78,3 +78,80 @@ FIVE = {
    ("ge · nu · INE (WINE)", "genuine", "/ˈdʒenjuɪn/", "ends in IN: JEN · yoo · in", "real and sincere", "Her smile was *genuine*.", ROOMC, [("😊", 480, 110, 140), ("💗", 700, 150, 110)], "yay", "Word five. Genuine. Genuine. It ends like in, not wine. Her smile was genuine."),
   ]),
 }
+
+# ---- Week 30 Nov to 06 Dec 2026 ----
+SHOP = ("#FFF0F6", "#FFF8FB", "#E8D3BE")
+NAT = ("#E3F7EA", "#F4FCF6", "#C9DDB8")
+CITYC = ("#E2F3FF", "#F5FBFF", "#CFD8E3")
+FIVE.update({
+"f30_clothes": dict(chip="Clothes words 👕",
+  hook="Can you say clothes? Five clothing words most learners get wrong. Let's test you!",
+  end="How many did you get right? Comment your score. Hear every word with real audio on our website.",
+  words=[
+   ("clo · thes (2 parts)", "clothes", "/kloʊðz/", "1 part: KLOHZ", "things you wear", "I need new *clothes* for winter.", SHOP, [("👕", 470, 110, 140), ("👖", 700, 150, 120)], "think", "Word one. Clothes. Clothes. Just one part. I need new clothes for winter."),
+   ("jew · el · ER · y", "jewelry", "/ˈdʒuːəlri/", "3 parts: JOO · ul · ree", "rings, necklaces and earrings", "She loves silver *jewelry*.", SHOP, [("💍", 470, 120, 140), ("📿", 700, 150, 120)], "yay", "Word two. Jewelry. Jewelry. Rings, necklaces and earrings. She loves silver jewelry."),
+   ("SWEE · ter", "sweater", "/ˈswetɚ/", "sounds like SWET · er", "a warm top made of soft yarn", "Grab a *sweater*, it's cold outside.", SHOP, [("🧶", 470, 120, 140), ("❄️", 700, 140, 110)], "point", "Word three. Sweater. Sweater. It sounds like sweat. Grab a sweater, it's cold outside."),
+   ("PA · ja · mas", "pajamas", "/pəˈdʒɑːməz/", "stress on 2: puh · JAH · muz", "clothes you sleep in", "Are you still in your *pajamas*?", SHOP, [("🛌", 470, 120, 140), ("🌙", 700, 130, 110)], "oops", "Word four. Pajamas. Pajamas. Stress the middle. Are you still in your pajamas?"),
+   ("wool (WOOOL, like pool)", "wool", "/wʊl/", "short vowel, like FULL", "soft hair from sheep, used for clothes", "This scarf is made of *wool*.", SHOP, [("🐑", 470, 120, 140), ("🧣", 700, 150, 110)], "speak", "Word five. Wool. Wool. A short sound, like full. This scarf is made of wool."),
+  ]),
+"f01_time": dict(chip="Time words ⏰",
+  hook="Time words quiz! Can you say February and twelfth without a mistake?",
+  end="How many did you get right? Comment your score. Practice every hard sound on our website.",
+  words=[
+   ("hour (H spoken)", "hour", "/ˈaʊɚ/", "silent H: sounds like OUR", "sixty minutes", "The train leaves in an *hour*.", OFFC, [("⏳", 470, 110, 140), ("🚆", 700, 140, 120)], "point", "Word one. Hour. Hour. The H is silent. The train leaves in an hour."),
+   ("Feb · YOO · ar · y", "February", "/ˈfebrueri/", "say the first R: FEB · roo · air · ee", "the second month of the year", "My birthday is in *February*.", OFFC, [("🎂", 470, 110, 140), ("📆", 700, 140, 120)], "yay", "Word two. February. February. Say the first R. My birthday is in February."),
+   ("month (MONT)", "month", "/mʌnθ/", "ends with TH: MUNTH", "about thirty days", "I go there once a *month*.", OFFC, [("🗓️", 470, 110, 140), ("🔁", 700, 150, 110)], "think", "Word three. Month. Month. Finish with T H. I go there once a month."),
+   ("twelf (no TH)", "twelfth", "/twelfθ/", "end with F plus TH: TWELFTH", "number 12 in order", "Today is the *twelfth* of May.", OFFC, [("1️⃣", 470, 110, 120), ("2️⃣", 600, 110, 120), ("🥇", 740, 150, 100)], "warn", "Word four. Twelfth. Twelfth. End with F and T H. Today is the twelfth of May."),
+   ("ca · LEN · dar", "calendar", "/ˈkæləndɚ/", "stress on 1: KAL · un · der", "a chart of days and months", "Put it in your *calendar*.", OFFC, [("📅", 470, 110, 150), ("✏️", 700, 150, 110)], "point", "Word five. Calendar. Calendar. Stress the first part. Put it in your calendar."),
+  ]),
+"f02_nature": dict(chip="Nature words 🏔️",
+  hook="Hikers say these five nature words wrong. Can you get them all right?",
+  end="How many did you get right? Comment below. Practice the tricky sounds with real audio on our website.",
+  words=[
+   ("GLASS · ee · er", "glacier", "/ˈɡleɪʃɚ/", "US: GLAY · sher", "a huge river of ice", "That *glacier* is melting fast.", NAT, [("🧊", 470, 110, 140), ("🏔️", 700, 110, 140)], "yay", "Word one. Glacier. Glacier. In the US, GLAY sher. That glacier is melting fast."),
+   ("breath (for the verb)", "breathe", "/briːð/", "long EE plus soft TH: BREETHE", "take air in and out", "Just relax and *breathe*.", NAT, [("🌬️", 470, 110, 140), ("🌿", 700, 150, 110)], "listen", "Word two. Breathe. Breathe. The verb has a long E. Just relax and breathe."),
+   ("cli · MATE", "climate", "/ˈklaɪmət/", "ends like IT: KLY · mit", "the usual weather of a place", "The *climate* here is mild.", NAT, [("🌡️", 470, 110, 140), ("🌍", 700, 140, 120)], "think", "Word three. Climate. Climate. It ends like it. The climate here is mild."),
+   ("moun · TAIN", "mountain", "/ˈmaʊntən/", "2 parts: MOUN · tn", "a very high hill", "That *mountain* is covered in snow.", NAT, [("🏔️", 470, 90, 160), ("🥾", 700, 170, 100)], "point", "Word four. Mountain. Mountain. That mountain is covered in snow."),
+   ("deb · RISS (S spoken)", "debris", "/dəˈbriː/", "silent S: duh · BREE", "broken pieces left after a storm", "The storm left *debris* on the road.", NAT, [("🌪️", 470, 110, 140), ("🪵", 700, 160, 110)], "warn", "Word five. Debris. Debris. The S is silent. The storm left debris on the road."),
+  ]),
+"f03_tech": dict(chip="Tech words 💻",
+  hook="Ninety percent of people say these tech words wrong. Are you one of them?",
+  end="How many did you get right? Comment your score. Learn English for tech jobs on our website.",
+  words=[
+   ("ca · CHE (ka SHAY)", "cache", "/kæʃ/", "1 part: sounds like CASH", "saved data that loads things faster", "Clear the *cache* and try again.", OFFC, [("💻", 470, 110, 140), ("🧹", 700, 150, 110)], "point", "Word one. Cache. Cache. It sounds like cash. Clear the cache and try again."),
+   ("al · go · RITH · m", "algorithm", "/ˈælɡərɪðəm/", "stress on 1: AL · guh · rith · um", "a set of steps a computer follows", "The *algorithm* shows you new videos.", OFFC, [("🤖", 470, 110, 140), ("📱", 700, 150, 120)], "think", "Word two. Algorithm. Algorithm. Stress the first part. The algorithm shows you new videos."),
+   ("ROO · ter (US)", "router", "/ˈraʊtɚ/", "US: ROW · ter, like OW", "the box that gives you internet", "Did you restart the *router*?", OFFC, [("📶", 470, 110, 140), ("🔌", 700, 150, 110)], "oops", "Word three. Router. Router. In the US it rhymes with outer. Did you restart the router?"),
+   ("TECH · no · lo · gy", "technology", "/tekˈnɑːlədʒi/", "stress on 2: tek · NAH · luh · jee", "machines and tools made with science", "*Technology* changes so fast.", OFFC, [("🔬", 470, 110, 140), ("🚀", 700, 140, 120)], "yay", "Word four. Technology. Technology. Stress the second part. Technology changes so fast."),
+   ("ar · CHEEV", "archive", "/ˈɑːrkaɪv/", "CH sounds like K: AR · kive", "a place to store old files", "Old photos go in the *archive*.", OFFC, [("🗄️", 470, 110, 140), ("📧", 700, 150, 110)], "speak", "Word five. Archive. Archive. C H sounds like K. Old photos go in the archive."),
+  ]),
+"f04_body": dict(chip="Body words 🖐️",
+  hook="Silent letter trap! Five body words that almost everyone says wrong. Ready?",
+  end="How many did you get right? Comment below. Practice silent letters with real audio on our website.",
+  words=[
+   ("thumb (B spoken)", "thumb", "/θʌm/", "silent B: THUM", "the short thick finger", "Give me a *thumbs* up!", CLIN, [("👍", 470, 110, 150), ("✨", 700, 150, 100)], "yay", "Word one. Thumb. Thumb. The B is silent. Give me a thumbs up!"),
+   ("w · rist (WUH rist)", "wrist", "/rɪst/", "silent W: RIST", "the joint between hand and arm", "I wear my watch on my left *wrist*.", CLIN, [("⌚", 470, 110, 150), ("✋", 700, 150, 110)], "point", "Word two. Wrist. Wrist. The W is silent. I wear my watch on my left wrist."),
+   ("calf (L spoken)", "calf", "/kæf/", "silent L: KAF", "the back of your lower leg", "My *calf* hurts after running.", CLIN, [("🏃", 470, 110, 140), ("🦵", 700, 150, 120)], "oops", "Word three. Calf. Calf. The L is silent. My calf hurts after running."),
+   ("ton · GUE (TONG yoo)", "tongue", "/tʌŋ/", "1 part: TUNG", "the soft part in your mouth for tasting", "Don't burn your *tongue*, it's hot!", CLIN, [("👅", 470, 110, 140), ("🍜", 700, 150, 120)], "warn", "Word four. Tongue. Tongue. Just one part. Don't burn your tongue, it's hot!"),
+   ("k · nuck · le", "knuckle", "/ˈnʌkəl/", "silent K: NUK · ul", "the joint in the middle of a finger", "He cracked his *knuckles*.", CLIN, [("✊", 470, 110, 150), ("💥", 700, 150, 100)], "think", "Word five. Knuckle. Knuckle. The K is silent. He cracked his knuckles."),
+  ]),
+"f05_city": dict(chip="City words 🏙️",
+  hook="Can you say restaurant? Five city words that tourists say wrong. Try it!",
+  end="How many did you get right? Comment your score. Practice speaking for your trips on our website.",
+  words=[
+   ("res · tau · rant (4 parts)", "restaurant", "/ˈrestərɑːnt/", "3 parts: RES · tuh · rahnt", "a place to buy and eat meals", "Let's try that new *restaurant*.", CITYC, [("🍽️", 470, 110, 140), ("🏪", 700, 120, 130)], "speak", "Word one. Restaurant. Restaurant. Just three parts. Let's try that new restaurant."),
+   ("LIE · berry", "library", "/ˈlaɪbreri/", "say the first R: LIE · brair · ee", "a place to borrow books", "I study at the *library*.", CITYC, [("📚", 470, 110, 140), ("🏛️", 700, 120, 130)], "think", "Word two. Library. Library. Say both R sounds. I study at the library."),
+   ("buf · FET (T spoken)", "buffet", "/bəˈfeɪ/", "silent T: buh · FAY", "a meal where you serve yourself", "The hotel has a breakfast *buffet*.", CITYC, [("🥐", 470, 120, 140), ("🍳", 700, 150, 120)], "yay", "Word three. Buffet. Buffet. The T is silent. The hotel has a breakfast buffet."),
+   ("bou · le · VARD", "boulevard", "/ˈbʊləvɑːrd/", "stress on 1: BOOL · uh · vard", "a wide city street with trees", "The café is on Main *Boulevard*.", CITYC, [("🌳", 470, 110, 140), ("🚗", 700, 160, 110)], "point", "Word four. Boulevard. Boulevard. Stress the first part. The café is on Main Boulevard."),
+   ("sub · URB", "suburb", "/ˈsʌbɝːb/", "stress on 1: SUB · urb", "a quiet area outside the city center", "They moved to a quiet *suburb*.", CITYC, [("🏡", 470, 110, 140), ("🌲", 700, 150, 110)], "wave", "Word five. Suburb. Suburb. Stress the first part. They moved to a quiet suburb."),
+  ]),
+"f06_hardest": dict(chip="Hardest words 🤯",
+  hook="The five hardest English words to say. Nobody gets all five. Can you?",
+  end="How many did you get right? Comment your score. Train your pronunciation every day on our website.",
+  words=[
+   ("co · lo · nel", "colonel", "/ˈkɝːnəl/", "sounds like KERNEL", "a high rank in the army", "The *colonel* gave the order.", ROOMC, [("🎖️", 470, 110, 140), ("🌽", 700, 150, 110)], "oops", "Word one. Colonel. Colonel. It sounds like kernel. The colonel gave the order."),
+   ("que · ue (KWEE way)", "queue", "/kjuː/", "1 sound: KYOO, like the letter Q", "a line of people waiting", "Please join the *queue*.", ROOMC, [("🧍", 460, 120, 120), ("🧍", 560, 120, 120), ("🧍", 660, 120, 120)], "point", "Word two. Queue. Queue. Just like the letter Q. Please join the queue."),
+   ("CHOY · er", "choir", "/ˈkwaɪɚ/", "starts with KW: KWIRE", "a group of singers", "She sings in a *choir*.", ROOMC, [("🎶", 470, 110, 140), ("🎤", 700, 150, 120)], "listen", "Word three. Choir. Choir. It starts with K W. She sings in a choir."),
+   ("EP · i · tome", "epitome", "/ɪˈpɪtəmi/", "4 parts: ih · PIT · uh · mee", "the perfect example of something", "He is the *epitome* of calm.", ROOMC, [("🏆", 470, 110, 140), ("😌", 700, 150, 110)], "think", "Word four. Epitome. Epitome. Four parts. He is the epitome of calm."),
+   ("sub · tle (B spoken)", "subtle", "/ˈsʌtəl/", "silent B: SUT · ul", "small and not easy to notice", "There's a *subtle* difference.", ROOMC, [("🔍", 470, 110, 140), ("🤏", 700, 150, 110)], "warn", "Word five. Subtle. Subtle. The B is silent. There's a subtle difference."),
+  ]),
+})

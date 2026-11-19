@@ -1,0 +1,310 @@
+{
+ "f30_clothes": {
+  "bg": "pink",
+  "a": "CAN YOU SAY",
+  "b": "CLOTHES?",
+  "sub": "5 clothing words 👕",
+  "pose": "think",
+  "size": 135,
+  "props": [
+   [
+    "👕",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🧶",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f01_time": {
+  "bg": "yellow",
+  "a": "SAY FEBRUARY",
+  "b": "RIGHT? 🤔",
+  "sub": "5 time words ⏰",
+  "pose": "think",
+  "size": 125,
+  "props": [
+   [
+    "⏰",
+    90,
+    1150,
+    170
+   ],
+   [
+    "📅",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f02_nature": {
+  "bg": "green",
+  "a": "HIKERS SAY",
+  "b": "THESE WRONG",
+  "sub": "5 nature words 🏔️",
+  "pose": "oops",
+  "size": 130,
+  "props": [
+   [
+    "🏔️",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🧊",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f03_tech": {
+  "bg": "blue",
+  "a": "90% SAY",
+  "b": "CACHE WRONG",
+  "sub": "5 tech words 💻",
+  "pose": "warn",
+  "size": 130,
+  "props": [
+   [
+    "💻",
+    90,
+    1150,
+    170
+   ],
+   [
+    "📶",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f04_body": {
+  "bg": "orange",
+  "a": "SILENT",
+  "b": "LETTER TRAP",
+  "sub": "5 body words 🖐️",
+  "pose": "oops",
+  "size": 135,
+  "props": [
+   [
+    "👍",
+    90,
+    1150,
+    170
+   ],
+   [
+    "👅",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f05_city": {
+  "bg": "blue",
+  "a": "CAN YOU SAY",
+  "b": "RESTAURANT?",
+  "sub": "5 city words 🏙️",
+  "pose": "point",
+  "size": 125,
+  "props": [
+   [
+    "🍽️",
+    90,
+    1150,
+    170
+   ],
+   [
+    "📚",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f06_hardest": {
+  "bg": "pink",
+  "a": "5 HARDEST",
+  "b": "WORDS EVER 🤯",
+  "sub": "Nobody gets 5/5",
+  "pose": "oops",
+  "size": 125,
+  "props": [
+   [
+    "🎖️",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🎶",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r18_ride": {
+  "bg": "yellow",
+  "a": "DON'T SHOUT",
+  "b": "STOP HERE! 🚕",
+  "sub": "to a driver",
+  "pose": "warn",
+  "size": 130,
+  "props": [
+   [
+    "🚕",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🛑",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r19_weakness": {
+  "bg": "blue",
+  "a": "BIGGEST",
+  "b": "WEAKNESS? 😬",
+  "sub": "Job interview answer",
+  "pose": "think",
+  "size": 135,
+  "props": [
+   [
+    "💼",
+    90,
+    1150,
+    170
+   ],
+   [
+    "📈",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r20_dayoff": {
+  "bg": "green",
+  "a": "NEED A",
+  "b": "DAY OFF? 🙏",
+  "sub": "Ask your boss like this",
+  "pose": "speak",
+  "size": 145,
+  "props": [
+   [
+    "📅",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🐱",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r21_noise": {
+  "bg": "pink",
+  "a": "DON'T SHOUT",
+  "b": "SHUT UP! 🔊",
+  "sub": "Noisy neighbor?",
+  "pose": "warn",
+  "size": 135,
+  "props": [
+   [
+    "🥁",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🎺",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r22_atm": {
+  "bg": "orange",
+  "a": "THE ATM",
+  "b": "ATE MY CARD 💳",
+  "sub": "What do you say?",
+  "pose": "oops",
+  "size": 130,
+  "props": [
+   [
+    "💳",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🏦",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r23_haircut": {
+  "bg": "yellow",
+  "a": "DON'T SAY",
+  "b": "CUT IT ✂️",
+  "sub": "at the barber",
+  "pose": "warn",
+  "size": 145,
+  "props": [
+   [
+    "✂️",
+    90,
+    1150,
+    170
+   ],
+   [
+    "💈",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r24_bill": {
+  "bg": "green",
+  "a": "WHO",
+  "b": "PAYS? 💸",
+  "sub": "Split the bill in English",
+  "pose": "think",
+  "size": 150,
+  "props": [
+   [
+    "🧾",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🎂",
+    820,
+    1180,
+    150
+   ]
+  ]
+ }
+}

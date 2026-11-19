@@ -53,3 +53,32 @@ CAROUSELS.update({
    dict(scene="k48_plan", label="The future", bad="do a plan", say="make a plan", keys=["make"], ipa="/meɪk ə plæn/", mean="decide what to do later", ex="Let's make a plan for Sunday."),
   ], end_a="MAKE OR DO:", end_b="___ HOMEWORK?", cta=["💬 Comment your answer", "💾 Save this list", "🔗 Practice: link in bio"]),
 })
+
+# ---- Week 30 Nov to 06 Dec 2026 ----
+CAROUSELS.update({
+"c01_idioms": dict(a="FOOD", b="IDIOMS", sub="5 tasty phrases natives use 🍰", bg="orange", pose="yay",
+  items=[
+   dict(scene="k49_cake", label="Very easy", say="It's a piece of cake.", keys=["piece of cake"], ipa="/piːs əv keɪk/", mean="very, very easy", ex="The test? A piece of cake!"),
+   dict(scene="k49_beans", label="Tell a secret", say="Who spilled the beans?", keys=["spilled the beans"], ipa="/spɪld ðə biːnz/", mean="told a secret too early", ex="The party was a surprise, but Leo spilled the beans."),
+   dict(scene="k49_nut", label="Short version", say="In a nutshell, it worked.", keys=["In a nutshell"], ipa="/ɪn ə ˈnʌtʃel/", mean="in very few words", ex="In a nutshell: we won!"),
+   dict(scene="k49_bacon", label="Earn money", say="She brings home the bacon.", keys=["brings home the bacon"], ipa="/brɪŋz hoʊm ðə ˈbeɪkən/", mean="earns the money for the family"),
+   dict(scene="k49_cucumber", label="Very calm", say="He's cool as a cucumber.", keys=["cool as a cucumber"], ipa="/kuːl æz ə ˈkjuːkʌmbɚ/", mean="very calm, even under stress", ex="Exam day and she's cool as a cucumber."),
+  ], end_a="WHICH ONE", end_b="IS NEW TO YOU?", cta=["💬 Comment your favorite", "💾 Save these idioms", "🔗 Practice: link in bio"]),
+"c03_email": dict(a="EMAIL", b="ENGLISH", sub="5 phrases for polite emails ✉️", bg="blue", pose="speak",
+  items=[
+   dict(scene="k49_hope", label="Friendly start", bad="Dear Sir, how are you?", say="I hope you're doing well.", keys=["doing well"], ipa="/ˈduːɪŋ wel/", mean="a warm, simple opener"),
+   dict(scene="k49_reach", label="Say why you write", say="I'm reaching out about the meeting.", keys=["reaching out"], ipa="/ˈriːtʃɪŋ aʊt/", mean="I'm contacting you about"),
+   dict(scene="k49_attach", label="Files", bad="I send you the file in attach.", say="Please find attached the report.", keys=["find attached"], ipa="/faɪnd əˈtætʃt/", mean="the file is added to this email"),
+   dict(scene="k49_clarify", label="Ask politely", say="Could you clarify the deadline?", keys=["clarify"], ipa="/ˈklerəfaɪ/", mean="explain more clearly", ex="Could you clarify what you mean by soon?"),
+   dict(scene="k49_regards", label="Close the email", bad="Bye bye!", say="Best regards, Fury", keys=["Best regards"], ipa="/best rɪˈɡɑːrdz/", mean="a polite way to end an email"),
+  ], end_a="SAVE IT FOR", end_b="YOUR NEXT EMAIL", cta=["💬 Which one do you use most?", "💾 Save for work", "🔗 Practice: link in bio"]),
+"c05_inonat": dict(a="IN, ON", b="OR AT?", sub="Time prepositions made easy ⏰", bg="green", pose="think",
+  items=[
+   dict(scene="k49_in1", label="IN: months, years, seasons", bad="on December", say="in December", keys=["in"], ipa="/ɪn dɪˈsembɚ/", mean="long periods of time", ex="It snows in winter."),
+   dict(scene="k49_on", label="ON: days and dates", bad="in Monday", say="on Monday", keys=["on"], ipa="/ɑːn ˈmʌndeɪ/", mean="days and special dates", ex="See you on my birthday!"),
+   dict(scene="k49_at", label="AT: clock times", bad="in 7 o'clock", say="at 7 o'clock", keys=["at"], ipa="/æt ˈsevən əˈklɑːk/", mean="exact times", ex="Class starts at 9."),
+   dict(scene="k49_in2", label="IN: parts of the day", bad="at the morning", say="in the morning", keys=["in"], ipa="/ɪn ðə ˈmɔːrnɪŋ/", mean="morning, afternoon, evening", ex="I study in the evening."),
+   dict(scene="k49_night", label="The exception", bad="in the night", say="at night", keys=["at"], ipa="/æt naɪt/", mean="night is different!", ex="I can't sleep at night."),
+  ], end_a="QUIZ:", end_b="___ THE WEEKEND?", cta=["💬 Comment: in, on or at?", "💾 Save this rule", "🔗 Practice: link in bio"]),
+})
+

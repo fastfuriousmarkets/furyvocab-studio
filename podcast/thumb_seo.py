@@ -1,6 +1,6 @@
 import sys, subprocess
 from PIL import Image
-BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA")}
+BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA"),"17":("#7FD4FF","#BDEBFF"),"18":("#B9A8FF","#E3DCFF"),"19":("#FFD23F","#FFF0A8"),"20":("#FF9ED4","#FFD6EE"),"21":("#8EE3A8","#CFF5DA"),"22":("#FFB36B","#FFE3C2"),"23":("#7FD4FF","#BDEBFF")}
 EPS = {
  "1": ("TRAVEL", "ENGLISH", "✈️", "Airport to hotel 🧳", "Where is gate 12?", "point"),
  "2": ("15 MIN", "A DAY", "⏱️", "The habit that works 🔥", "Just 15 minutes!", "yay"),
@@ -18,6 +18,13 @@ EPS = {
  "14": ("MY", "FAMILY", "👪", "Talk about family 🏡", "I take after my mom!", "point"),
  "15": ("LEVEL", "TEST", "🎯", "A1 to C1 in one episode 📝", "What's your level?", "point"),
  "16": ("CAREER", "ENGLISH", "💼", "6 jobs · 6 conversations 🗣️", "What do you do?", "speak"),
+ "17": ("DOCTOR", "VISIT", "🩺", "Describe symptoms 🤒", "It comes and goes!", "oops"),
+ "18": ("YOUR", "OPINION", "💭", "Agree, disagree, politely 🤝", "What's your take?", "think"),
+ "19": ("MOVIE", "TALK", "🎬", "Review and recommend 🍿", "No spoilers!", "yay"),
+ "20": ("DESCRIBE", "PEOPLE", "👓", "Looks and personality 👓", "What's she like?", "point"),
+ "21": ("MY GOALS", "NEXT YEAR", "🎯", "Plans, resolutions, progress 📈", "I'm going to do it!", "yay"),
+ "22": ("30 DAY", "CHALLENGE", "🔥", "5 minutes a day 🎙️", "Done is better than perfect!", "yay"),
+ "23": ("WINTER", "SHADOWING", "❄️", "3 stories · 3 levels 🗣️", "Repeat after me!", "listen"),
 }
 import sys
 ONLY = sys.argv[1:] or list(EPS)
