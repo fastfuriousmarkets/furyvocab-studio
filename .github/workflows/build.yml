@@ -46,7 +46,8 @@ jobs:
           find /home/claude/fv "$GITHUB_WORKSPACE/anim" "$GITHUB_WORKSPACE/podcast" -newer /tmp/start_marker -type f \
             \( -name '*.mp4' -o -name '*_cover.jpg' -o -name '*_thumbSEO.jpg' -o -path '*carousel*/*.jpg' \) \
             ! -path '*/seg/*' ! -path '*/fr/*' ! -path '*/html/*' ! -name '*tmp*' ! -name 'v.mp4' \
-            -exec cp {} out/ \;
+            ! -path '*carousel*' -exec cp {} out/ \;
+          for d in /home/claude/fv/carousels/*/; do [ -d "$d" ] || continue; for f in "$d"*.jpg; do [ "$f" -nt /tmp/start_marker ] && cp "$f" "out/$(basename "$d")_$(basename "$f")"; done; done
           python3 scripts/master.py out/*.mp4
           ls -la out
       - name: Upload to R2
@@ -54,7 +55,8 @@ jobs:
         run: |
           W=week/$(date -u +%Y-%m-%d)
           for f in out/*; do
-            curl -sS -f -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" --data-binary @"$f" "$R2/$W/$(basename "$f")" >/dev/null
+            case "$f" in *.mp4) CT=video/mp4;; *.jpg) CT=image/jpeg;; *) CT=text/plain;; esac
+            curl -sS -f -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: $CT" --data-binary @"$f" "$R2/$W/$(basename "$f")" >/dev/null
             echo "$W/$(basename "$f")" >> out/MANIFEST.txt
           done
           curl -sS -f -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" --data-binary @out/MANIFEST.txt "$R2/$W/MANIFEST.txt" >/dev/null
