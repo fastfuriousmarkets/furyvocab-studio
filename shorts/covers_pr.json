@@ -1,0 +1,10 @@
+{"pr23_character":{"a":"TOO SHY","b":"TO SPEAK?","sub":"Let your character talk 😳","bg":"pink","pose":"wave","props":[["🛡️",110,880,150],["👗",830,900,140],["✨",120,1190,120]]},
+ "pr24_costumes":{"a":"A KILT","b":"IS A SKIRT?!","sub":"Costumes of the world 🌏","bg":"yellow","pose":"oops","size":135,"props":[["👘",110,880,150],["🤠",830,900,140],["💃",120,1190,130]]},
+ "pr25_tipping":{"a":"DON'T TIP","b":"IN JAPAN?!","sub":"Keep the change 😬","bg":"orange","pose":"warn","props":[["💴",110,880,150],["🍜",830,900,140],["🗾",120,1190,130]]},
+ "pr26_wetfloor":{"a":"WET FLOOR","b":"= WELCOME?","sub":"90% read it wrong ⚠️","bg":"blue","pose":"oops","size":140,"props":[["⚠️",110,880,150],["💦",830,900,140],["📷",120,1190,130]]},
+ "pr27_news":{"a":"BAKER","b":"OR BIKER?","sub":"You mix them up 📰","bg":"green","pose":"think","props":[["🍞",110,880,150],["🏍️",830,900,140],["📰",120,1190,130]]},
+ "pr28_shadow":{"a":"YOU SOUND","b":"LIKE A ROBOT","sub":"Fix it in 30 seconds 🤖","bg":"blue","pose":"speak","size":130,"props":[["🤖",110,880,150],["🎧",830,900,140],["🔗",120,1190,130]]},
+ "pr29_widget":{"a":"NEVER","b":"FORGET A WORD","sub":"See it 50 times a day 📱","bg":"pink","pose":"yay","size":130,"props":[["📱",110,880,150],["🧠",830,900,140],["📝",120,1190,130]]},
+ "pr30_actions":{"a":"FLY, FLEW","b":"FLOWN?","sub":"Can you say all 3? 🎬","bg":"yellow","pose":"yay","props":[["🕊️",110,880,150],["🦘",830,900,140],["🧗",120,1190,130]]},
+ "pr01_map":{"a":"SAY HELLO","b":"IN JAKARTA","sub":"Can you guess it? 🌏","bg":"green","pose":"wave","size":135,"props":[["🇮🇩",110,880,140],["✈️",830,900,140],["☀️",120,1190,130]]},
+ "pr02_bored":{"a":"BORED OR","b":"BORING?","sub":"Most learners say it wrong 😬","bg":"orange","pose":"warn","props":[["🥱",110,880,150],["📺",830,900,140],["❌",120,1190,120]]}}
