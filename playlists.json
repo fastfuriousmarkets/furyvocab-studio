@@ -1,39 +1,62 @@
 {
-  "_note": "map (exact YouTube title -> playlist) wins; then rules, first match wins (regex on title). Playlist names match without emoji. Playlists in create_missing are created (public) if absent. The weekly batch adds each new title to map. Pushing a change here runs the sorter at once (all 3 channels, fails if a token is missing).",
-  "create_missing": [
-    "Fury shows the website"
-  ],
-  "map": {},
-  "rules": [
-    {
-      "match": "Listening Test|Listening Practice|Without Subtitles|Repeat After Me",
-      "playlist": "English Listening Practice Stories"
-    },
-    {
-      "match": "Shadow With Me|Survive a US City|Speaking Practice Game|Weekend Special",
-      "playlist": "Learn English with Fury Weekend Specials"
-    },
-    {
-      "match": "English Podcast for Learning English",
-      "playlist": "English Podcast for Learning English"
-    },
-    {
-      "match": "Leo'?s trip|Fury shows|Selamat Pagi|Widget|Read English News|Costumes of the World|Let Your Character|by Acting|Caution Signs|Tipping in",
-      "playlist": "Fury shows the website"
-    },
-    {
-      "match": "Silent Letter|Says? Wrong|Mistake|Pronounc|Sounding Like|Shadowing|Stop Saying",
-      "playlist": "English Pronunciation Mistakes"
-    },
-    {
-      "match": "Guess|Quiz|in 1 Minute",
-      "playlist": "English Vocabulary Quiz"
-    },
-    {
-      "match": "^(?!.*#shorts)",
-      "playlist": "English Podcast for Learning English"
-    }
-  ],
-  "channel_id": "UCKyxbU2G8CaFDUUwxGij0vA",
-  "playlist_description": "Learn English with Fury: english.fastfuriousmarkets.com"
+ "_note": "map (exact YouTube title -> playlist) wins; then rules, first match wins (regex on title). Playlist names match without emoji. Playlists in create_missing are created (public) if absent. The weekly batch adds each new title to map. Pushing a change here runs the sorter at once (all 3 channels, fails if a token is missing).",
+ "create_missing": [
+  "Fury shows the website",
+  "Real Life English Situations"
+ ],
+ "map": {
+  "5 Food Words You Say Wrong 😳 Can You Get 5/5? #shorts": "English Pronunciation Mistakes",
+  "Your Boss Hears This 😬 5 Work Words People Say Wrong #shorts": "English Pronunciation Mistakes",
+  "Tourists Say These 5 Words Wrong ✈️ Can You? #shorts": "English Pronunciation Mistakes",
+  "90% Say These Doctor Words Wrong 🩺 #shorts": "English Pronunciation Mistakes",
+  "Money Words You Say Wrong 💸 Black Friday Quiz #shorts": "English Pronunciation Mistakes",
+  "Can You Say Cupboard? 5 Home Words People Say Wrong 🏠 #shorts": "English Pronunciation Mistakes",
+  "Stop Saying These 5 Feeling Words Wrong 😳 #shorts": "English Pronunciation Mistakes",
+  "You're on Mute! Stop Saying No Sound 🔇 Meeting English #shorts": "Real Life English Situations",
+  "Don't Say It's Broken at a Hotel 🏨 Say This Instead #shorts": "Real Life English Situations",
+  "Wrong Food? Don't Say This Is Wrong 🍝 Restaurant English #shorts": "Real Life English Situations",
+  "Stop Saying Just No to an Invitation 🙅 Say This #shorts": "Real Life English Situations",
+  "Stop Saying WHAT? When You Didn't Hear 😬 #shorts": "Real Life English Situations",
+  "Your Bag Didn't Arrive! What Do You Say? 🧳 Airport English #shorts": "Real Life English Situations",
+  "Don't Say Give Me! Ask for a Favor in English 🙏 #shorts": "Real Life English Situations",
+  "Daily Routine in English: Easy Conversation Practice for Beginners | FuryVocab Podcast Ep10": "English Podcast for Learning English",
+  "Talk About Your Hobbies in English | Speaking Practice Podcast Ep11": "English Podcast for Learning English",
+  "Describe Your Hometown in English | English Listening Practice Podcast Ep12": "English Podcast for Learning English",
+  "How to Say Thank You in English, Beyond Thanks | Thanksgiving Podcast Ep13": "English Podcast for Learning English",
+  "Talk About Your Family in English | Conversation Practice Podcast Ep14": "English Podcast for Learning English",
+  "English Level Test A1 to C1: Find Your Level | Weekend Special": "Learn English with Fury Weekend Specials",
+  "Career English: Talk About Your Job in 6 Professions | Weekend Special": "Learn English with Fury Weekend Specials"
+ },
+ "rules": [
+  {
+   "match": "Listening Test|Listening Practice|Without Subtitles|Repeat After Me",
+   "playlist": "English Listening Practice Stories"
+  },
+  {
+   "match": "Shadow With Me|Survive a US City|Speaking Practice Game|Weekend Special",
+   "playlist": "Learn English with Fury Weekend Specials"
+  },
+  {
+   "match": "English Podcast for Learning English",
+   "playlist": "English Podcast for Learning English"
+  },
+  {
+   "match": "Leo'?s trip|Fury shows|Selamat Pagi|Widget|Read English News|Costumes of the World|Let Your Character|by Acting|Caution Signs|Tipping in",
+   "playlist": "Fury shows the website"
+  },
+  {
+   "match": "Silent Letter|Says? Wrong|Mistake|Pronounc|Sounding Like|Shadowing|Stop Saying",
+   "playlist": "English Pronunciation Mistakes"
+  },
+  {
+   "match": "Guess|Quiz|in 1 Minute",
+   "playlist": "English Vocabulary Quiz"
+  },
+  {
+   "match": "^(?!.*#shorts)",
+   "playlist": "English Podcast for Learning English"
+  }
+ ],
+ "channel_id": "UCKyxbU2G8CaFDUUwxGij0vA",
+ "playlist_description": "Learn English with Fury: english.fastfuriousmarkets.com"
 }

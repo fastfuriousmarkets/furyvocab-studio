@@ -1,6 +1,6 @@
 import sys, subprocess
 from PIL import Image
-BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2")}
+BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA")}
 EPS = {
  "1": ("TRAVEL", "ENGLISH", "✈️", "Airport to hotel 🧳", "Where is gate 12?", "point"),
  "2": ("15 MIN", "A DAY", "⏱️", "The habit that works 🔥", "Just 15 minutes!", "yay"),
@@ -11,6 +11,13 @@ EPS = {
  "7": ("PHONE", "CALLS", "📱", "Stop panicking on calls 📞", "Hi, this is Fury!", "speak"),
  "8": ("SURVIVE", "THE CITY", "🏙️", "6 stops · speaking game 🎮", "Where's the subway?", "point"),
  "9": ("SHADOW", "WITH ME", "🎧", "3 stories · 3 levels 🗣️", "Repeat after me!", "listen"),
+ "10": ("DAILY", "ROUTINE", "⏰", "Talk about your day 🗓️", "My alarm goes off at 7!", "oops"),
+ "11": ("HOBBIES", "FOR FUN", "🎸", "What do you do for fun? 🎨", "Count me in!", "yay"),
+ "12": ("MY", "HOMETOWN", "🏡", "Describe where you're from 🌏", "It's a must see!", "point"),
+ "13": ("SAY", "THANK YOU", "🙏", "Beyond thanks 💗", "You shouldn't have!", "yay"),
+ "14": ("MY", "FAMILY", "👪", "Talk about family 🏡", "I take after my mom!", "point"),
+ "15": ("LEVEL", "TEST", "🎯", "A1 to C1 in one episode 📝", "What's your level?", "point"),
+ "16": ("CAREER", "ENGLISH", "💼", "6 jobs · 6 conversations 🗣️", "What do you do?", "speak"),
 }
 import sys
 ONLY = sys.argv[1:] or list(EPS)

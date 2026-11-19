@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render as R
 from scenes import wall, floor, sign
 SC = R.SC
-for ep in ["ep4", "ep5", "ep6", "ep7", "ep8", "ep9"]:
+for ep in ["ep4", "ep5", "ep6", "ep7", "ep8", "ep9", "scenes_w48"]:
     m = importlib.import_module(ep)
     for k, (bg, items, pose, sg) in getattr(m, "SCENES", {}).items():
         b = {"OFFICE": R.OFFICE, "ROOM": R.ROOM, "CAFE": R.CAFE}.get(bg) if isinstance(bg, str) else wall(bg[0], bg[1]) + floor(bg[2], 100)

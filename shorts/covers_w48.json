@@ -1,0 +1,310 @@
+{
+ "f23_food": {
+  "bg": "orange",
+  "a": "FOOD WORDS",
+  "b": "YOU SAY WRONG",
+  "sub": "Can you get 5/5? 🍣",
+  "pose": "oops",
+  "size": 130,
+  "props": [
+   [
+    "🍣",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍰",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f24_work": {
+  "bg": "blue",
+  "a": "YOUR BOSS",
+  "b": "HEARS THIS 😬",
+  "sub": "5 work words · test yourself",
+  "pose": "warn",
+  "size": 135,
+  "props": [
+   [
+    "💼",
+    90,
+    1150,
+    170
+   ],
+   [
+    "📅",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f25_travel": {
+  "bg": "green",
+  "a": "TOURISTS SAY",
+  "b": "THESE WRONG",
+  "sub": "5 travel words ✈️",
+  "pose": "point",
+  "size": 125,
+  "props": [
+   [
+    "🏝️",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🏰",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f26_health": {
+  "bg": "pink",
+  "a": "90% SAY",
+  "b": "THESE WRONG",
+  "sub": "5 doctor words 🩺",
+  "pose": "oops",
+  "size": 140,
+  "props": [
+   [
+    "🩺",
+    90,
+    1150,
+    170
+   ],
+   [
+    "💊",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f27_money": {
+  "bg": "yellow",
+  "a": "MONEY WORDS",
+  "b": "YOU SAY WRONG",
+  "sub": "Black Friday quiz 💸",
+  "pose": "think",
+  "size": 125,
+  "props": [
+   [
+    "💸",
+    90,
+    1150,
+    170
+   ],
+   [
+    "💎",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f28_home": {
+  "bg": "blue",
+  "a": "CAN YOU SAY",
+  "b": "CUPBOARD?",
+  "sub": "5 home words 🏠",
+  "pose": "think",
+  "size": 135,
+  "props": [
+   [
+    "🗄️",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🪮",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f29_feelings": {
+  "bg": "orange",
+  "a": "STOP SAYING",
+  "b": "THESE WRONG",
+  "sub": "5 feeling words 😳",
+  "pose": "warn",
+  "size": 130,
+  "props": [
+   [
+    "😳",
+    90,
+    1150,
+    170
+   ],
+   [
+    "💗",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r11_mute": {
+  "bg": "blue",
+  "a": "YOU'RE ON",
+  "b": "MUTE! 🔇",
+  "sub": "Say it politely",
+  "pose": "oops",
+  "size": 150,
+  "props": [
+   [
+    "💻",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🎙️",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r12_hotel": {
+  "bg": "yellow",
+  "a": "DON'T SAY",
+  "b": "IT'S BROKEN",
+  "sub": "at a hotel 🏨",
+  "pose": "warn",
+  "size": 135,
+  "props": [
+   [
+    "🏨",
+    90,
+    1150,
+    170
+   ],
+   [
+    "❄️",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r13_order": {
+  "bg": "orange",
+  "a": "WRONG FOOD?",
+  "b": "DON'T SAY THIS",
+  "sub": "Say this instead 🍝",
+  "pose": "think",
+  "size": 125,
+  "props": [
+   [
+    "🍝",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍕",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r14_invite": {
+  "bg": "pink",
+  "a": "DON'T JUST",
+  "b": "SAY NO 🙅",
+  "sub": "to an invitation 🎉",
+  "pose": "warn",
+  "size": 145,
+  "props": [
+   [
+    "🎉",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🌧️",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r15_repeat": {
+  "bg": "green",
+  "a": "STOP SAYING",
+  "b": "WHAT? 😬",
+  "sub": "when you didn't hear",
+  "pose": "oops",
+  "size": 140,
+  "props": [
+   [
+    "👂",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🔁",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r16_bag": {
+  "bg": "blue",
+  "a": "YOUR BAG",
+  "b": "IS LOST! 🧳",
+  "sub": "What do you say?",
+  "pose": "oops",
+  "size": 145,
+  "props": [
+   [
+    "🧳",
+    90,
+    1150,
+    170
+   ],
+   [
+    "✈️",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r17_favor": {
+  "bg": "yellow",
+  "a": "DON'T SAY",
+  "b": "GIVE ME 🙏",
+  "sub": "Ask for help politely",
+  "pose": "think",
+  "size": 145,
+  "props": [
+   [
+    "🙏",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🚲",
+    820,
+    1180,
+    150
+   ]
+  ]
+ }
+}
