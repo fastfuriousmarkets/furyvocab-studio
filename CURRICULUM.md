@@ -43,3 +43,19 @@ Example sentences match the week's theme when possible.
 ## Rules
 Evergreen titles (no dates), IPA on every key word, Fury in every visual, English on screen, no dashes, max 5 hashtags, original drawings only (no AI copies of their scenes, no copied word lists), site link english.fastfuriousmarkets.com.
 Track used scenes, grids, grammar points and situations in content_log.json so nothing repeats.
+
+## Easy learning toolkit (Joy 20/11: "more like this, so users learn vocab with pictures and grammar more easily")
+Approved samples (photo/ folder): Spot the words living room (posted 03/12 13:30), Present perfect pack (04/12 12:30).
+Vocab with pictures (rotate in the Mon/Wed/Thu/Sun slots, one per day):
+- Spot the words scene: 12 labels + Fury hidden + IPA slide (Mon/Thu).
+- Picture grid 3x3: icon, word, IPA (Wed, week A).
+- Parts of a thing: one big object with arrow labels (parts of a shoe, laptop, bike, face, car, tree) (Wed, week B).
+- Opposites in pictures: 6 picture pairs (full/empty, open/closed, tight/loose) (Wed, week C).
+- What's inside: Fury opens a bag, fridge, first aid box, toolbox; items labeled with IPA (Wed, week D).
+- Odd one out quiz: 4 pictures, one does not belong, answer on slide 2 (Sun, with the weekly recap).
+Grammar made easy (Tue/Fri):
+- Same 4 slide pack (+ / − / ? / when to use) for every grammar point, with FIXED colour code across the whole channel: subject blue, helper verb pink, main verb green, time word orange.
+- Slide 4 may be a Fury timeline picture (yesterday, now, tomorrow on one arrow, the action marked on it) instead of a list when the tense is about time.
+- Every 3rd grammar post: a 4 panel Fury comic that uses the grammar point 4 times, last panel asks the reader to finish the sentence.
+Saturday rotation: situation card / Fix the mistake (3 wrong sentences, slide 2 answers with the reason) / irregular verbs with pictures (10 verbs, base, past, past participle, one picture each) / prepositions of place with Fury and a box (in, on, under, behind, next to, between, in front of).
+Design rules for all photo posts: 1080x1350, max 12 items per slide, IPA under every new word, one small task in the caption, Fury on every slide, site footer and FuryVocab badge, no dashes, English on screen.
