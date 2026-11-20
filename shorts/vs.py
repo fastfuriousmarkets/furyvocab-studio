@@ -30,8 +30,14 @@ CARDS = {
    lb=[("🚌","the bus"),("✈️","a flight"),("👨‍👩‍👧","my family"),("📞","a call"),("🎯","the target")],
    rule_a="it is gone, or you did not win", rule_b="too late, or you feel sad without it"),
 }
+import sys as _s
+if len(_s.argv)>1:
+    sys.path.insert(0,'.'); from dec_spec import P
+    cols=[('#FFD6EA','#BFE3FF'),('#FFE3C2','#D6F5DE'),('#FFF0A8','#E6DCFF'),('#C9F0FF','#FFD6EA'),('#D6F5DE','#FFE3C2'),('#E6DCFF','#FFF0A8')]
+    CARDS={p[0]:dict(a=p[1],ai=p[2],b=p[3],bi=p[4],la=p[5],lb=p[6],rule_a=p[7],rule_b=p[8],ca=cols[i%6][0],cb=cols[i%6][1]) for i,p in enumerate(P)}
 for k, c in CARDS.items():
-    rows = lambda L: "".join(f'<div class="r"><span class="e">{e}</span>{w}</div>' for e, w in L)
+    fs = lambda L: min(52, int(330/(0.56*max(len(w) for e,w in L))))
+    rows = lambda L: "".join(f'<div class="r" style="font-size:{fs(L)}px"><span class="e">{e}</span>{w}</div>' for e, w in L)
     h = f'''<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Baloo;src:url(file:///home/claude/fv/fonts/baloo-2-latin-800-normal.woff2)}}
 @font-face{{font-family:Nunito;font-weight:900;src:url(file:///home/claude/fv/fonts/nunito-latin-900-normal.woff2)}}
@@ -46,9 +52,9 @@ h1{{font-family:Baloo;line-height:1;white-space:nowrap}} .ipa{{font:700 44px Nun
 ff-fury{{position:absolute;left:50%;bottom:20px;transform:translateX(-50%)}}
 .site{{position:absolute;right:30px;bottom:24px;font:700 28px Nunito;opacity:.7}}
 </style><script src="file:///home/claude/fv/fury.js"></script></head><body>
-<div class="c a"><h1 style="font-size:{min(130,int(560/len(c["a"])))}px">{c["a"]}</h1><div class="ipa">{c["ai"]}</div>{rows(c["la"])}<div class="rule">= {c["rule_a"]}</div></div>
-<div class="c b"><h1 style="font-size:{min(130,int(560/len(c["b"])))}px">{c["b"]}</h1><div class="ipa">{c["bi"]}</div>{rows(c["lb"])}<div class="rule">= {c["rule_b"]}</div></div>
+<div class="c a"><h1 style="font-size:{min(130,int(520/len(c["a"])))}px">{c["a"]}</h1><div class="ipa">{c["ai"]}</div>{rows(c["la"])}<div class="rule">= {c["rule_a"]}</div></div>
+<div class="c b"><h1 style="font-size:{min(130,int(520/len(c["b"])))}px">{c["b"]}</h1><div class="ipa">{c["bi"]}</div>{rows(c["lb"])}<div class="rule">= {c["rule_b"]}</div></div>
 <div class="brand">🦊 FuryVocab</div><div class="vs">VS</div><ff-fury pose="think" size="230"></ff-fury>
 </body></html>'''
     open(f"{k}.html","w").write(h)
-    subprocess.run(["python3","/tmp/shot.py","1080","1350",f"/home/claude/fv/vs/{k}.html",f"/home/claude/fv/vs/{k}.png"],check=True)
+    subprocess.run(["python3","/tmp/shot.py","1080","1350",f"/home/claude/fv/vs/{k}.html",f"/home/claude/fv/vs/dec/{k}.png" if len(_s.argv)>1 else f"/home/claude/fv/vs/{k}.png"],check=True)
