@@ -48,3 +48,10 @@ Before capturing site screens, check EN mode for leftover Vietnamese; small text
 
 ## Thumbnails for Shorts (19/11)
 YouTube often ignores a thumbnail attached at upload for Shorts. After the YouTube video exists, set the sunburst cover with vidiq_update_video_thumbnail (5 credits each). Check vidiq_balance first; if credits are short, send Joy the covers as a zip named by date so she can upload them in YouTube Studio, and say so plainly. Never report thumbnails as done without checking.
+
+## Fury VS cards (Joy 20/11, learned from @learntrainenglish / Vocab app, remixed, never copied)
+Format that works for them: one confusing pair, split screen in two soft colours, 5 short collocations per side, each with an icon, a fill in the blank question in the caption, a one line rule.
+Our version: shorts/vs.py (1080x1350): pair + IPA, 5 items per side with emoji icons, "= rule" line, Fury thinking in the middle, FuryVocab badge.
+Use: 1 VS card per week as an Instagram/TikTok photo post (inside the 12:30 carousel slot, usually slide 1 of the carousel) and send Joy the image + a ready Threads caption (she posts Threads herself).
+Caption pattern: "A or B? Fill in the blanks: ___ x, ___ y, ___ z." + one line rule + "Answers in the comments 👇" + site link, max 5 hashtags.
+Pairs queue (never repeat, never copy their exact pair lists): say/tell, borrow/lend, bring/take, look/see/watch, listen/hear, rob/steal, remember/remind, fun/funny, lose/miss, make/do (our own items), raise/rise, affect/effect, job/work, travel/trip/journey, already/yet.
