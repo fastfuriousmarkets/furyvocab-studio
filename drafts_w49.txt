@@ -23,3 +23,7 @@ ep20 ef3a4ede-2af6-4660-8d0c-3c3a02a55dcc 7499dac1
 ep21 6b77d48d-b56f-46ec-ae39-33fc0ca250d0 bbf4e55b
 ep22 e0fa0546-e8d1-4ba0-8237-dc0d0f40460e caccb9b8
 ep23 1f91a0fc-70f5-4c75-9b6a-0b926cc4b383 c12d968d
+# Published 20/11 after Joy's "duyet het". YouTube video ids (private until publish time):
+# f30_clothes A3553fZBprs | f01_time bLdGbwCi9AQ | f02_nature I6lYROEdlUE | f03_tech hm9Ddyd3apw | f04_body zV-kCl3nEjU | f05_city iU_7AtdklWE | f06_hardest mRJ6HBiwFiA
+# r18_ride tiZEaH8bjLM | r19_weakness HcG1fpqISZg | r20_dayoff 46TOTh80JS0 | r21_noise cHKgbSmxvT8 | r22_atm OgdS_RG7TUE | r23_haircut ifrFSQWD-AM | r24_bill 8u8WYpQEnQg
+# ep17 aJxkzhvAUdc | ep18 34hyOMZAWfo | ep19 532DvWJyeFU | ep20 6zGG0Ui-zBY | ep21 sNsV_qOPXyk | ep22 bVyI9-Pz9M4 | ep23 RuXFxKHwWaM
