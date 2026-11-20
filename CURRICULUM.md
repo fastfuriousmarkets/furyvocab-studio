@@ -1,0 +1,45 @@
+# FuryVocab curriculum (Joy 20/11): long term, evergreen, one theme per week
+
+Learned from @learntrainenglish (Vocab app) top posts, remixed with Fury, never copied:
+- Highest shares: grammar packs split into + / − / ? / "when to use" (present perfect 47 likes, 14 shares), how much vs how many (48 likes).
+- Strong: labeled scenes of a real place (living room 45, bedroom 36, supermarket 31, city 28), picture grid of 9 actions (39).
+- Weak: abstract family words (8). Keep to concrete, daily life, visual words.
+- Every caption ends with ONE small task ("Name 3 things", "Write one sentence", "In or on?") to pull comments.
+
+## 12 week theme cycle (all slots of the week follow the theme, no word repeated across slots)
+| Wk | Theme | Spot the words scenes (Mon/Thu) | Picture grid (Wed) | Situation card (Sat) |
+|---|---|---|---|---|
+| 1 | Home | living room, bathroom | household chores | asking a landlord |
+| 2 | Food | kitchen, restaurant table | cooking verbs | ordering food |
+| 3 | Shopping and money | supermarket, pharmacy | containers (a jar of, a can of) | returning an item |
+| 4 | City and transport | street corner, train station | road signs | asking for directions |
+| 5 | Travel | airport, hotel room | packing list | hotel check in problem |
+| 6 | Work | office desk, meeting room | office actions | job interview answers |
+| 7 | Health and body | doctor's office, first aid kit | body actions | describing symptoms |
+| 8 | School and study | classroom, library | stationery | asking the teacher |
+| 9 | People and feelings | family party, park bench | emotions faces | small talk openers |
+| 10 | Nature and weather | park, beach | weather | talking about weather |
+| 11 | Tech | desk setup, phone screen | phone and internet verbs | tech support call |
+| 12 | Free time | gym, bedroom hobby corner | sports | making plans with friends |
+Cycle 2 uses new places for the same themes (garage, garden, laundry room, bakery, bank, bus stop, campsite, factory, dentist, campus, zoo, cinema).
+
+## Grammar ladder (Tue/Fri, A1 to B2, 4 slides: + / − / ? / when to use, Fury in each)
+1 present simple, 2 present continuous, 3 past simple, 4 past continuous, 5 present perfect, 6 will vs going to, 7 can / could, 8 must / have to / should, 9 comparatives and superlatives, 10 some / any, 11 a / an / the, 12 in / on / at time, 13 prepositions of place, 14 question words, 15 there is / there are, 16 first conditional, 17 second conditional, 18 passive voice, 19 reported speech, 20 gerund vs infinitive, 21 used to, 22 present perfect continuous, 23 relative clauses, 24 phrasal verbs with get.
+Example sentences match the week's theme when possible.
+
+## Daily slot map (GMT+7, from 03/12 when the 11:30 PR series ends)
+- 06:30 Short "5 new words" (YouTube, TikTok, IG): 5 words of the week's theme.
+- 12:30 photo post DAILY (IG + TikTok photo, Joy reuses on Threads), replacing the Tue/Thu/Sat carousel:
+  - Mon: Spot the words scene (1080x1350 flat vector scene drawn in house, 10 to 12 labels, Fury hidden somewhere; slide 2 = word list with IPA; caption "Can you find Fury? Name 3 things you have at home").
+  - Tue: Grammar pack (4 slides).
+  - Wed: Picture grid 3x3 (icon + word + IPA, one silent letter or stress tip in the caption).
+  - Thu: Spot the words scene #2.
+  - Fri: Grammar pack.
+  - Sat: Situation card (5 real phrases for one situation + IPA of the key word; TikTok's best topics are speaking situations).
+  - Sun: Weekly recap quiz carousel (10 words of the week, picture first, answer slide last).
+- 17:30 VS card (IG + TikTok photo), through 31/12 already scheduled; from January the pairs follow the week's theme where possible.
+- 19:30 topic Short (YouTube, TikTok, IG) + long podcast (YouTube), using the week's theme for the situation skit.
+
+## Rules
+Evergreen titles (no dates), IPA on every key word, Fury in every visual, English on screen, no dashes, max 5 hashtags, original drawings only (no AI copies of their scenes, no copied word lists), site link english.fastfuriousmarkets.com.
+Track used scenes, grids, grammar points and situations in content_log.json so nothing repeats.

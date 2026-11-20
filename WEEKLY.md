@@ -4,7 +4,7 @@ Schedule (GMT+7, Joy 19/11, replaces earlier slots):
 - 06:30 daily, YouTube Shorts + TikTok + Instagram: "5 new words" Short in the format of the first Short that hit 1K views ("5 words almost everyone says wrong"): hook card with a challenge title, then WORD 1/5 to 5/5 (wrong vs right, IPA, syllables, meaning, picture scene with Fury, example sentence), end card "How many did you get right? 👇" + site link. Build with shorts/gen.py (s_hook, v_word, end card pattern of T4 / CN) and set a sunburst cover from shorts/cover.py as the YouTube thumbnail. 5 words on one useful theme each day, never repeated.
 - 19:30 daily: topic video. YouTube Shorts + TikTok + Instagram get the topic Short (rigged animation skits from anim/rig_spec.py: everyday mistakes, real situations, and the website feature episodes); YouTube also keeps the long podcast at 19:30 (Mon to Fri podcast, Sat/Sun weekend special) so the podcast playlists keep growing.
 - Podcast chapter clips (podcast/clips.py) are paused; the evening TikTok/Instagram slot now carries the topic Short.
-- 12:30 Tue/Thu/Sat carousels on Instagram and TikTok photo mode stay.
+- 12:30 Tue/Thu/Sat carousels on Instagram and TikTok photo mode stay until 02/12. From 03/12 the 12:30 slot is DAILY and follows CURRICULUM.md (Mon/Thu Spot the words scene, Tue/Fri grammar pack, Wed picture grid, Sat situation card, Sun weekly recap quiz). Every week has ONE theme from the 12 week cycle in CURRICULUM.md and all slots follow it without repeating words.
 - The 11:30 "Leo's trip" series already scheduled 23/11 to 02/12 runs as is; after that, website feature episodes go into the 19:30 topic rotation (no 11:30 slot).
 
 1. `FV_TTS_KEY=... ./setup.sh`
