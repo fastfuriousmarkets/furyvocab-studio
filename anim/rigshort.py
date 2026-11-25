@@ -1,12 +1,14 @@
 # Rigged-character animated Short (1080x1920, 30fps), lip-synced from TTS.
 # usage: python3 rigshort.py r01_bored [--preview t1,t2,...]
 import os, sys, json, hashlib, subprocess, urllib.parse
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'podcast'))
+from tts_free import fetch
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rig_spec import SHORTS
 from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
-KEY = open("/home/claude/fv/pod/.ttskey").read().strip()
+KEY = open("/home/claude/fv/pod/.ttskey").read().strip() if os.path.exists("/home/claude/fv/pod/.ttskey") else ""
 FPS = 30
 VOICE = {"F": "helena", "L": "orion"}
 NAME = {"F": ("Fury", "#FF5CB8"), "L": ("Leo", "#2F7DE1")}
@@ -15,7 +17,7 @@ def tts(v, t):
     f = "/home/claude/fv/pod/ah/" + hashlib.md5(f"{v}|{t}".encode()).hexdigest()[:12] + ".mp3"
     for _ in range(3):
         if os.path.exists(f) and os.path.getsize(f) > 2000: break
-        subprocess.run(["curl", "-sS", "-m", "90", "-H", "X-Key: " + KEY, "-o", f, "https://fv-tts.summerbabie2004.workers.dev/?" + urllib.parse.urlencode({"v": v, "t": t})])
+        fetch(v, t, f)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
     hop = 16000 // FPS

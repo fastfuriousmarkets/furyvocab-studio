@@ -1,5 +1,7 @@
 # Vertical Shorts builder (1080x1920) reusing podcast scenes. usage: python3 shorts2.py [name ...]
 import os, sys, json, html, hashlib, subprocess, urllib.parse, importlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tts_free import fetch
 os.environ.setdefault("EP", "ep3")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render as R
@@ -11,7 +13,7 @@ for ep in ["ep4", "ep5", "ep6", "ep7", "ep8", "ep9", "scenes_w48"]:
         b = {"OFFICE": R.OFFICE, "ROOM": R.ROOM, "CAFE": R.CAFE}.get(bg) if isinstance(bg, str) else wall(bg[0], bg[1]) + floor(bg[2], 100)
         SC[k] = R.mini(b, items, pose, sign(sg, max(330, 860 - len(sg) * 30), 345, 44, "#FF5CB8") if sg else "")
 from shorts_spec import SHORTS
-KEY = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ttskey")).read().strip()
+KEY = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ttskey")).read().strip() if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ttskey")) else ""
 VO = {"F": "helena", "L": "orion"}
 FONTS = "/home/claude/fv/fonts"
 CSS = f"""@font-face{{font-family:Nunito;src:url(file://{FONTS}/nunito-latin-900-normal.woff2);font-weight:900}}
@@ -58,7 +60,7 @@ def tts(v, t):
     f = "/home/claude/fv/pod/ah/" + hashlib.md5(f"{v}|{t}".encode()).hexdigest()[:12] + ".mp3"
     for _ in range(3):
         if os.path.exists(f) and os.path.getsize(f) > 2000: break
-        subprocess.run(["curl", "-sS", "-m", "90", "-H", "X-Key: " + KEY, "-o", f, "https://fv-tts.summerbabie2004.workers.dev/?" + urllib.parse.urlencode({"v": v, "t": t})])
+        fetch(v, t, f)
     return f
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 def run(a): subprocess.run(a, check=True)

@@ -1,9 +1,11 @@
 # Animated Fury comic Shorts (1080x1920, 30fps). Each comic = list of beats with voice lines.
 # usage: python3 comic.py name   (specs in comics_spec.py)
 import os, sys, json, html, hashlib, subprocess, urllib.parse, asyncio
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'podcast'))
+from tts_free import fetch
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comics_spec import COMICS
-KEY = open("/home/claude/fv/pod/.ttskey").read().strip()
+KEY = open("/home/claude/fv/pod/.ttskey").read().strip() if os.path.exists("/home/claude/fv/pod/.ttskey") else ""
 F = "/home/claude/fv/fonts"
 FPS = 30
 
@@ -11,7 +13,7 @@ def tts(v, t, tempo=1.0):
     f = "/home/claude/fv/pod/ah/" + hashlib.md5(f"{v}|{t}".encode()).hexdigest()[:12] + ".mp3"
     for _ in range(3):
         if os.path.exists(f) and os.path.getsize(f) > 2000: break
-        subprocess.run(["curl", "-sS", "-m", "90", "-H", "X-Key: " + KEY, "-o", f, "https://fv-tts.summerbabie2004.workers.dev/?" + urllib.parse.urlencode({"v": v, "t": t})])
+        fetch(v, t, f)
     if tempo != 1.0:
         g = f.replace(".mp3", f"_x{tempo}.wav")
         if not os.path.exists(g):

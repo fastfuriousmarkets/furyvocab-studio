@@ -1,8 +1,10 @@
 import os, sys, json, hashlib, subprocess, urllib.parse, importlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tts_free import fetch
 from concurrent.futures import ThreadPoolExecutor
 EP = os.environ.get("EP", "ep3")
 m = importlib.import_module(EP)
-KEY = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ttskey")).read().strip()
+KEY = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ttskey")).read().strip() if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ttskey")) else ""
 VOICE = {"Fury": "helena", "Leo": "orion"}
 os.makedirs("ah", exist_ok=True)
 lines = []
@@ -15,8 +17,7 @@ def get(l):
     f = "ah/" + hashlib.md5(f"{v}|{t}".encode()).hexdigest()[:12] + ".mp3"
     for _ in range(3):
         if os.path.exists(f) and os.path.getsize(f) > 2000: break
-        u = "https://fv-tts.summerbabie2004.workers.dev/?" + urllib.parse.urlencode({"v": v, "t": t})
-        subprocess.run(["curl", "-sS", "-m", "90", "-H", "X-Key: " + KEY, "-o", f, u])
+        fetch(v, t, f)
     d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip())
     return f, d
 

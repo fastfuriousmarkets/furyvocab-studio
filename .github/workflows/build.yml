@@ -28,7 +28,7 @@ jobs:
           exec > >(tee -a /tmp/build.log) 2>&1
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-cjk >/dev/null
-          pip install -q playwright pillow numpy
+          pip install -q playwright pillow numpy edge-tts
           python -m playwright install --with-deps chromium >/dev/null
           sudo mkdir -p /home/claude && sudo chown -R "$USER" /home/claude
       - name: Layout

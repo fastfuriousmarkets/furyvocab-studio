@@ -7,7 +7,7 @@ No secrets are stored in this repo. Put them in environment variables:
 
 | Variable | What it is |
 |---|---|
-| `FV_TTS_KEY` | key for the `fv-tts` Cloudflare worker (X-Key header) |
+| `FV_TTS_KEY` | key for the old paid `fv-tts` worker, only used as a last resort fallback |
 | `CF_API_TOKEN` | narrow Cloudflare token: Workers Scripts + R2 edit only |
 | `CF_ACCOUNT_ID` | Cloudflare account id |
 
@@ -24,7 +24,8 @@ No secrets are stored in this repo. Put them in environment variables:
   - `render.py` TTS + 1920x1080 frames (`EP=ep2 python3 render.py`)
   - `enc.py` per-scene encode, concat, chapters json (`EP=ep2 python3 enc.py`)
   - `thumb*.html` 1280x720 thumbnails
-  - `tts_worker.js` the `fv-tts` worker (Workers AI, Deepgram Aura 2, voices helena / orion)
+  - `tts_free.py` FREE voiceover (edge-tts: helena = Fury, en-US-AvaNeural; orion = Leo, en-US-AndrewNeural). Used by ptts.py, shorts2.py, anim/rigshort.py, anim/comic.py since 25/11/2026
+  - `tts_worker.js` the old `fv-tts` worker (Workers AI, Deepgram Aura 2). PAID per use above 10k neurons a day: do not call it directly
 - `web/` website YouTube box
   - `yt_worker.js` + `yt_meta.json` worker `fastfurious-english-yt` on route `english.fastfuriousmarkets.com/*`, injects `patch_fv.js` on the home page only
   - To remove the YouTube box: delete that route. The main site worker is never touched.
