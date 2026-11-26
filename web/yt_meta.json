@@ -1,1 +1,1 @@
-{"main_module":"yt_worker.js","compatibility_date":"2026-10-28","bindings":[{"type":"service","name":"SITE","service":"fastfurious-english"}]}
+{"main_module": "worker.js", "compatibility_date": "2026-10-28", "bindings": [{"type": "service", "name": "SITE", "service": "fastfurious-english"}, {"type": "kv_namespace", "name": "HTML", "namespace_id": "9ccb5a89661f40ae9b2d1e5431bed604"}]}
