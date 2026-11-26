@@ -1,0 +1,6 @@
+{"note":"One entry per Monday. status: specs (pushed, rendering), drafted (vidIQ drafts made, waiting for Joy), approved (scheduled). The weekly batch builds the first Monday that is missing here, until the target end date.",
+ "target_end":"2027-01-07",
+ "weeks":{
+  "2026-11-30":{"status":"approved","theme":"mixed"},
+  "2026-12-07":{"status":"approved","theme":"Food","files":"drafts_w50.txt","r2":"week/2026-11-26/"}
+ }}
