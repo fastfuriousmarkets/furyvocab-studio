@@ -76,3 +76,10 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
 - Everyday phrases (12:30 Sat): "Say it like a native" card, 5 natural phrases with IPA for one real situation. Odd weeks: daily life (shop, café, neighbor, phone call, doctor). Even weeks: WORK (meeting, email, asking for help, small talk with a boss, saying no politely, job interview).
 - Work English in video: every week at least 2 of the 7 evening skits and 1 weekday podcast are work situations (meetings, emails, deadlines, colleagues, interviews, calling in sick, asking for a raise), even when the week's theme is not Work. TikTok data shows work and interview topics get the most plays.
 - Sunday recap quiz covers that week's objects, phrases and grammar point.
+
+## Cover ALL themes (Joy 26/11, replaces "one theme per week" from the week of 14/12)
+- The 12 themes (Home, Food, Shopping and money, City and transport, Travel, Work, Health and body, School and study, People and feelings, Nature and weather, Tech, Free time) are now rotated DAY BY DAY, so every theme is covered at least once every 2 weeks (Food was fully covered 07 to 13/12, so start from the other 11).
+- 06:30 stays "5 new words" every morning (Joy's rule): each day a different theme from the rotation, 5 brand new words with IPA, never repeated (check podcast/fivewords_spec.py).
+- 12:30 and 19:30 on the same day use a DIFFERENT theme from the 06:30 Short (no shared words or sentences), still following "Joy's core content every week" (grammar Tue/Fri, visual objects Mon/Wed/Thu, phrases Sat, recap Sun, work English every week).
+- Keep a log in this file of which theme each slot used per day, so the next batch continues the rotation and no theme is left out for more than 14 days.
+- Until 07/01 (4 weeks, 28 mornings) every theme gets 2 or 3 morning Shorts.
