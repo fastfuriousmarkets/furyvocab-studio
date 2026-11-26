@@ -1,2 +1,25 @@
-# Week 07 to 13 Dec 2026 (FOOD). Specs pushed, media rendered by the "Build week" workflow into R2 week/<date>/.
-# vidIQ drafts are created after the render finishes and Joy approves the plan (see the session summary).
+# Week 07 to 13 Dec 2026 (FOOD). Media in R2 week/2026-11-26/. vidIQ DRAFTS created 26/11, waiting for Joy's "duyệt hết".
+# postId  revision  slot  item
+3eb28098-2789-4ac1-a1a9-5e8a562f3c0d 21d93958-77d103f2-7ac4e5a0 07/12 06:30 f07_kitchen
+9563c310-ad22-474b-92c0-f249edf10726 4f66e114-548702db-8669a4af 08/12 06:30 f08_fruit
+7da9559c-8111-4048-b658-be940d082f59 407b86e7-736cdd1e-9ba6b971 09/12 06:30 f09_veggies
+a489c6d9-fa85-40d5-9906-48d7f4486b87 0665f2af-40fb7b7d-98c68d24 10/12 06:30 f10_drinks
+3e6ee12d-12a2-4fb5-8ef9-77f0e53d17d2 239f8a00-c6d600ea-d6a310b9 11/12 06:30 f11_spices
+aba85e5a-2323-48aa-b1d7-c015b22a8d85 573a2f71-6d497238-cd985595 12/12 06:30 f12_bakery
+ba2ea3c9-0306-410e-9acc-e7c06cca541f 32c775fb-69bdc595-c4bb6c83 13/12 06:30 f13_taste
+404d5b25-4af6-4f5e-a8c7-e8aa87b86ca2 0806b25e-3017f3b5-95daa315 07/12 19:30 r25_allergy
+d77648bc-4c0b-4f2d-9638-ff88cb642c48 1539d89d-b387067f-e7e1dafe 08/12 19:30 r26_togo
+d8b1443e-4a39-43a0-aa43-68e54572db1f 168b2900-8c43427f-f09c1e33 09/12 19:30 r27_stuffed
+7fdb94f8-bf5d-46ae-bfa6-7e0fb370a600 966fc292-edebf5d4-f6c6678e 10/12 19:30 r28_menu
+7f01fa9b-b137-475f-b488-cf30c51a03b4 1c3d29d4-5df2a8e2-90b3d0b1 11/12 19:30 r29_lunch
+d0bf9c1a-6f94-4c73-9100-b58b7cf130a2 29aa30c7-4c282e07-afb929fe 12/12 19:30 r30_delivery
+112b7ab2-885c-4930-b8f6-47b63cc577d8 117c8d3b-38f3b53d-eff11b52 13/12 19:30 r31_compliment
+8845d146-3afc-4a15-87dd-f49a56d6c239 1b6d6ddb 07/12 19:30 ep24 (YouTube)
+0768fe83-9e1d-4618-adfd-84eb0ae2d861 23624927 08/12 19:30 ep25
+9658ab0e-f872-43d4-ae6f-8e1db4c9df9a e869df25 09/12 19:30 ep26
+2afbef67-be6c-4a43-b059-3f2f3e535c27 344ff2a3 10/12 19:30 ep27
+72696db2-89ee-4e2c-b1b3-9ac20b7c4011 07edea48 11/12 19:30 ep28
+a174269c-042e-4427-af6d-cdec66b789bf 221bf25a 12/12 19:30 ep29
+d019fd19-0738-47de-946d-0f9fc3f68fab fc09feef 13/12 19:30 ep30
+fec9b954-cc7a-400c-bd0e-2d6d19b65c2f 2c2dfbff-6d3bce76 12/12 12:30 p12 fix the mistake
+7fd5c7ca-8d53-4e44-b28f-35f1cd550026 05dab0e2-075e89cf 13/12 12:30 p13 recap quiz
