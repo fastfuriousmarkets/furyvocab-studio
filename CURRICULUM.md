@@ -68,3 +68,11 @@ Design rules for all photo posts: 1080x1350, max 12 items per slide, IPA under e
   - 19:30 skits: r25 food allergy, r26 for here or to go, r27 stuffed when full, r28 read a menu with Scan and translate (website), r29 someone ate my lunch, r30 late delivery, r31 compliment the cook.
   - Podcasts: Ep24 food you love and hate, Ep25 cooking verbs, Ep26 describe a dish from your country, Ep27 eating habits, Ep28 book a table, Ep29 Guess the Food quiz (weekend), Ep30 story: best meal of my life (weekend).
 - Week 3 SHOPPING AND MONEY starts 14/12 (supermarket, pharmacy; containers; returning an item).
+
+## Joy's core content every week (26/11, applies from the week of 14/12 on, whatever the theme)
+Joy asked again for: grammar, visual pictures of everyday objects, common phrases for daily life, and English for work. Every week must have ALL of these:
+- Grammar (12:30 Tue + Fri): 2 grammar posts per week with the fixed colour code, following the grammar ladder. Fix the mistake, irregular verbs with pictures and prepositions with Fury and a box count as grammar posts and go in these slots.
+- Visual objects (12:30 Mon + Thu + Wed): 2 Spot the words scenes plus 1 picture grid / parts of a thing / opposites / what's inside, all labeled with IPA, Fury in every picture.
+- Everyday phrases (12:30 Sat): "Say it like a native" card, 5 natural phrases with IPA for one real situation. Odd weeks: daily life (shop, café, neighbor, phone call, doctor). Even weeks: WORK (meeting, email, asking for help, small talk with a boss, saying no politely, job interview).
+- Work English in video: every week at least 2 of the 7 evening skits and 1 weekday podcast are work situations (meetings, emails, deadlines, colleagues, interviews, calling in sick, asking for a raise), even when the week's theme is not Work. TikTok data shows work and interview topics get the most plays.
+- Sunday recap quiz covers that week's objects, phrases and grammar point.
