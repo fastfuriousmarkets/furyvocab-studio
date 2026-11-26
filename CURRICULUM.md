@@ -59,3 +59,12 @@ Grammar made easy (Tue/Fri):
 - Every 3rd grammar post: a 4 panel Fury comic that uses the grammar point 4 times, last panel asks the reader to finish the sentence.
 Saturday rotation: situation card / Fix the mistake (3 wrong sentences, slide 2 answers with the reason) / irregular verbs with pictures (10 verbs, base, past, past participle, one picture each) / prepositions of place with Fury and a box (in, on, under, behind, next to, between, in front of).
 Design rules for all photo posts: 1080x1350, max 12 items per slide, IPA under every new word, one small task in the caption, Fury on every slide, site footer and FuryVocab badge, no dashes, English on screen.
+
+## Used list (never repeat; add every week)
+- Week 1 HOME (30/11 to 06/12): Spot the words living room (03/12), present perfect pack (04/12), in/on/at time (05/12).
+- Week 2 FOOD (07/12 to 13/12):
+  - 06:30 five words: kitchen (knife, oven, spatula, colander, ladle), fruit (raspberry, pear, avocado, apricot, pomegranate), vegetables (potato, onion, broccoli, cauliflower, mushroom), drinks (espresso, beverage, smoothie, matcha, juice), flavors (herb, cinnamon, vinegar, oregano, Worcestershire), bakery (croissant, bagel, cereal, biscuit, dough), taste (sour, savory, tough, edible, crumb).
+  - 12:30 photo: 07/12 to 11/12 taken by moved carousels (sorry, texting, travel, make/do, food idioms). Sat 12/12 Fix the mistake (very delicious, one more pasta, I have hungry). Sun 13/12 recap quiz (10 words above + odd one out pear/raspberry/apricot/broccoli). Situation card "ordering food" skipped: r13_order and r24_bill are within 30 days.
+  - 19:30 skits: r25 food allergy, r26 for here or to go, r27 stuffed when full, r28 read a menu with Scan and translate (website), r29 someone ate my lunch, r30 late delivery, r31 compliment the cook.
+  - Podcasts: Ep24 food you love and hate, Ep25 cooking verbs, Ep26 describe a dish from your country, Ep27 eating habits, Ep28 book a table, Ep29 Guess the Food quiz (weekend), Ep30 story: best meal of my life (weekend).
+- Week 3 SHOPPING AND MONEY starts 14/12 (supermarket, pharmacy; containers; returning an item).

@@ -1,0 +1,310 @@
+{
+ "f07_kitchen": {
+  "bg": "pink",
+  "a": "CAN YOU SAY",
+  "b": "OVEN? 🍳",
+  "sub": "5 kitchen words",
+  "pose": "think",
+  "size": 135,
+  "props": [
+   [
+    "🍳",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🔪",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f08_fruit": {
+  "bg": "green",
+  "a": "RASPBERRY",
+  "b": "SILENT P?!",
+  "sub": "5 fruit words 🍓",
+  "pose": "oops",
+  "size": 130,
+  "props": [
+   [
+    "🍓",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍐",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f09_veggies": {
+  "bg": "green",
+  "a": "YOU SAY THESE",
+  "b": "WRONG 🥦",
+  "sub": "5 vegetable words",
+  "pose": "warn",
+  "size": 120,
+  "props": [
+   [
+    "🥔",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🥦",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f10_drinks": {
+  "bg": "blue",
+  "a": "STOP SAYING",
+  "b": "EXPRESSO!",
+  "sub": "5 drink words ☕",
+  "pose": "warn",
+  "size": 130,
+  "props": [
+   [
+    "☕",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍹",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f11_spices": {
+  "bg": "orange",
+  "a": "SAY THIS",
+  "b": "SAUCE? 🤯",
+  "sub": "Worcestershire + 4 more",
+  "pose": "oops",
+  "size": 145,
+  "props": [
+   [
+    "🍶",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🌿",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f12_bakery": {
+  "bg": "yellow",
+  "a": "BAKERS HEAR",
+  "b": "THIS WRONG",
+  "sub": "5 bakery words 🥐",
+  "pose": "point",
+  "size": 125,
+  "props": [
+   [
+    "🥐",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🥯",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "f13_taste": {
+  "bg": "pink",
+  "a": "TOUGH? SOUR?",
+  "b": "CRUMB? 😋",
+  "sub": "5 taste words",
+  "pose": "think",
+  "size": 125,
+  "props": [
+   [
+    "🍋",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍞",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r25_allergy": {
+  "bg": "yellow",
+  "a": "DON'T SAY",
+  "b": "NO NUTS! 🥜",
+  "sub": "Food allergy English",
+  "pose": "warn",
+  "size": 135,
+  "props": [
+   [
+    "🥜",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍜",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r26_togo": {
+  "bg": "blue",
+  "a": "FOR HERE",
+  "b": "OR TO GO? ☕",
+  "sub": "Don't freeze!",
+  "pose": "think",
+  "size": 135,
+  "props": [
+   [
+    "🥪",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🛍️",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r27_stuffed": {
+  "bg": "green",
+  "a": "STUFFED?",
+  "b": "SAY THIS 🍝",
+  "sub": "when you're full",
+  "pose": "yay",
+  "size": 145,
+  "props": [
+   [
+    "🍝",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍨",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r28_menu": {
+  "bg": "orange",
+  "a": "CAN'T READ",
+  "b": "THE MENU? 🧾",
+  "sub": "Try this website trick",
+  "pose": "oops",
+  "size": 130,
+  "props": [
+   [
+    "🧾",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🦑",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r29_lunch": {
+  "bg": "pink",
+  "a": "SOMEONE ATE",
+  "b": "MY LUNCH! 🥪",
+  "sub": "Work English",
+  "pose": "oops",
+  "size": 125,
+  "props": [
+   [
+    "🥪",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🧊",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r30_delivery": {
+  "bg": "yellow",
+  "a": "FOOD",
+  "b": "SO LATE? 🛵",
+  "sub": "Don't shout, say this",
+  "pose": "warn",
+  "size": 150,
+  "props": [
+   [
+    "🛵",
+    90,
+    1150,
+    170
+   ],
+   [
+    "🍕",
+    820,
+    1180,
+    150
+   ]
+  ]
+ },
+ "r31_compliment": {
+  "bg": "green",
+  "a": "NOT BAD?",
+  "b": "OUCH! 👨‍🍳",
+  "sub": "Say this to the cook",
+  "pose": "warn",
+  "size": 145,
+  "props": [
+   [
+    "🍲",
+    90,
+    1150,
+    170
+   ],
+   [
+    "💗",
+    820,
+    1180,
+    150
+   ]
+  ]
+ }
+}

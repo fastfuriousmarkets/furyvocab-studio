@@ -155,3 +155,81 @@ FIVE.update({
    ("sub · tle (B spoken)", "subtle", "/ˈsʌtəl/", "silent B: SUT · ul", "small and not easy to notice", "There's a *subtle* difference.", ROOMC, [("🔍", 470, 110, 140), ("🤏", 700, 150, 110)], "warn", "Word five. Subtle. Subtle. The B is silent. There's a subtle difference."),
   ]),
 })
+# Week 07 to 13 Dec 2026, theme 2 FOOD (CURRICULUM.md). Seven food angles, no word used before.
+BAKE = ("#FFF1E0", "#FFF9F2", "#E8C9A8")
+GREEN = ("#E9F9E4", "#F6FFF3", "#CFE3C2")
+DRINK = ("#E6F4FF", "#F6FBFF", "#D6CFC4")
+SPICE = ("#FFEBDD", "#FFF7F1", "#E2C2A2")
+TASTE = ("#FCE9FF", "#FEF7FF", "#E3CDB8")
+FIVE.update({
+"f07_kitchen": dict(chip="Kitchen words 🍳",
+  hook="Can you say oven? Five kitchen words almost everyone says wrong. Test yourself!",
+  end="How many did you get right? Comment your score. Practice every English sound with IPA and real audio on our website.",
+  words=[
+   ("k · nife (K spoken)", "knife", "/naɪf/", "silent K: NIFE", "a tool with a blade for cutting", "Can you pass me the bread *knife*?", KIT, [("🔪", 470, 110, 140), ("🍞", 700, 150, 120)], "warn", "Word one. Knife. Knife. The K is silent. Can you pass me the bread knife?"),
+   ("OH · ven", "oven", "/ˈʌvən/", "2 parts: UH · vun", "the hot box where you bake food", "Preheat the *oven* first.", KIT, [("🔥", 470, 110, 140), ("🧤", 700, 150, 110)], "point", "Word two. Oven. Oven. It starts like up, not oh. Preheat the oven first."),
+   ("spa · TU · la", "spatula", "/ˈspætʃələ/", "stress on 1: SPACH · uh · luh", "a flat tool for flipping food", "Flip the pancake with a *spatula*.", KIT, [("🥞", 470, 110, 140), ("🍳", 700, 150, 120)], "yay", "Word three. Spatula. Spatula. Stress the first part. Flip the pancake with a spatula."),
+   ("co · LAN · der", "colander", "/ˈkʌləndɚ/", "stress on 1: KUL · un · der", "a bowl with holes for draining water", "Drain the pasta in the *colander*.", KIT, [("🍝", 470, 110, 140), ("💧", 700, 150, 100)], "think", "Word four. Colander. Colander. Stress the first part. Drain the pasta in the colander."),
+   ("lad · dle (like ladder)", "ladle", "/ˈleɪdəl/", "2 parts: LAY · dul", "a big deep spoon for soup", "Use the *ladle* to serve the soup.", KIT, [("🥣", 470, 110, 140), ("🍲", 700, 150, 120)], "speak", "Word five. Ladle. Ladle. It sounds like lay dull. Use the ladle to serve the soup."),
+  ]),
+"f08_fruit": dict(chip="Fruit words 🍓",
+  hook="Raspberry has a silent letter! Five fruit words, can you get five out of five?",
+  end="How many did you get right? Tell me in the comments. Hear every sound with IPA on our website.",
+  words=[
+   ("rasp · berry (P spoken)", "raspberry", "/ˈræzberi/", "silent P: RAZ · bair · ee", "a small soft red berry", "I love *raspberry* jam on toast.", GREEN, [("🍓", 470, 110, 140), ("🫙", 700, 150, 110)], "oops", "Word one. Raspberry. Raspberry. The P is silent. I love raspberry jam on toast."),
+   ("pear (like PEER)", "pear", "/per/", "sounds like PAIR", "a sweet fruit, wide at the bottom", "This *pear* is so juicy.", GREEN, [("🍐", 470, 110, 150), ("✨", 700, 150, 100)], "point", "Word two. Pear. Pear. It sounds like pair. This pear is so juicy."),
+   ("A · vo · ca · do", "avocado", "/ˌævəˈkɑːdoʊ/", "stress on 3: av · uh · KAH · doh", "a green fruit with a big seed", "Mash the *avocado* with a fork.", GREEN, [("🥑", 470, 110, 150), ("🍴", 700, 150, 110)], "yay", "Word three. Avocado. Avocado. Stress the third part. Mash the avocado with a fork."),
+   ("a · PRI · cot", "apricot", "/ˈæprɪkɑːt/", "stress on 1: AP · rih · kot", "a small soft orange fruit", "Dried *apricots* make a great snack.", GREEN, [("🍑", 470, 110, 140), ("🎒", 700, 150, 110)], "think", "Word four. Apricot. Apricot. Stress the first part. Dried apricots make a great snack."),
+   ("POME · gra · nate", "pomegranate", "/ˈpɑːməɡrænɪt/", "4 parts: POM · uh · gran · it", "a red fruit full of tiny seeds", "Open the *pomegranate* over a bowl.", GREEN, [("🔴", 470, 120, 130), ("🥣", 700, 150, 110)], "warn", "Word five. Pomegranate. Pomegranate. Four parts. Open the pomegranate over a bowl."),
+  ]),
+"f09_veggies": dict(chip="Vegetable words 🥦",
+  hook="You've said these five vegetable words wrong your whole life. Can you get five out of five?",
+  end="How many did you get right? Comment your score. Train your pronunciation every day on our website.",
+  words=[
+   ("PO · ta · to", "potato", "/pəˈteɪtoʊ/", "stress on 2: puh · TAY · toh", "a round vegetable that grows underground", "One baked *potato* with butter.", GREEN, [("🥔", 470, 110, 150), ("🧈", 700, 150, 110)], "point", "Word one. Potato. Potato. Stress the middle part. One baked potato with butter."),
+   ("OH · ni · on", "onion", "/ˈʌnjən/", "2 parts: UN · yun", "a round vegetable that makes you cry", "Chopping an *onion* makes me cry.", GREEN, [("🧅", 470, 110, 150), ("😭", 700, 150, 110)], "oops", "Word two. Onion. Onion. It starts like up. Chopping an onion makes me cry."),
+   ("broc · CO · li", "broccoli", "/ˈbrɑːkəli/", "stress on 1: BRAH · kuh · lee", "a green vegetable like a small tree", "Steam the *broccoli* for five minutes.", GREEN, [("🥦", 470, 110, 150), ("♨️", 700, 150, 100)], "yay", "Word three. Broccoli. Broccoli. Stress the first part. Steam the broccoli for five minutes."),
+   ("cau · li · FLOW · er", "cauliflower", "/ˈkɑːliflaʊɚ/", "stress on 1: KAH · lee · flow · er", "a white vegetable like broccoli", "*Cauliflower* rice is easy to make.", GREEN, [("🥬", 470, 110, 140), ("🍚", 700, 150, 110)], "think", "Word four. Cauliflower. Cauliflower. Stress the first part. Cauliflower rice is easy to make."),
+   ("mush · ROOM", "mushroom", "/ˈmʌʃruːm/", "stress on 1: MUSH · room", "a small soft plant with a cap", "Add *mushrooms* to the pizza.", GREEN, [("🍄", 470, 110, 150), ("🍕", 700, 150, 120)], "speak", "Word five. Mushroom. Mushroom. Stress the first part. Add mushrooms to the pizza."),
+  ]),
+"f10_drinks": dict(chip="Drink words ☕",
+  hook="Stop saying expresso! Five drink words people say wrong. How many can you get?",
+  end="How many did you get right? Comment below. Practice ordering out loud with our speaking games on the website.",
+  words=[
+   ("ex · PRES · so", "espresso", "/eˈspresoʊ/", "no X: eh · SPRESS · oh", "a small strong coffee", "One double *espresso*, please.", DRINK, [("☕", 470, 110, 140), ("⚡", 700, 150, 100)], "warn", "Word one. Espresso. Espresso. There's no X sound. One double espresso, please."),
+   ("bev · ER · age", "beverage", "/ˈbevərɪdʒ/", "stress on 1: BEV · er · ij", "any drink", "Snacks and *beverages* are on the table.", DRINK, [("🥤", 470, 110, 140), ("🧃", 700, 150, 110)], "point", "Word two. Beverage. Beverage. Stress the first part. Snacks and beverages are on the table."),
+   ("smoo · thie (T sound)", "smoothie", "/ˈsmuːði/", "soft TH: SMOO · thee", "a thick cold drink of blended fruit", "I make a *smoothie* every morning.", DRINK, [("🍹", 470, 110, 140), ("🍌", 700, 150, 110)], "yay", "Word three. Smoothie. Smoothie. Use a soft T H. I make a smoothie every morning."),
+   ("MAH · cha", "matcha", "/ˈmætʃə/", "like MATCH: MATCH · uh", "a bright green tea powder", "An iced *matcha*, no sugar.", DRINK, [("🍵", 470, 110, 140), ("🧊", 700, 150, 100)], "think", "Word four. Matcha. Matcha. It starts like match. An iced matcha, no sugar."),
+   ("ju · ice (2 parts)", "juice", "/dʒuːs/", "1 part: JOOS", "the liquid from fruit", "Fresh orange *juice*, no ice.", DRINK, [("🍊", 470, 110, 140), ("🧊", 700, 150, 100)], "speak", "Word five. Juice. Juice. Just one part. Fresh orange juice, no ice."),
+  ]),
+"f11_spices": dict(chip="Flavor words 🌿",
+  hook="Can you say Worcestershire? Five flavor words that even chefs get wrong. Try it!",
+  end="How many did you get right? Comment your score. Practice every hard sound with real audio on our website.",
+  words=[
+   ("Herb (H spoken, US)", "herb", "/ɝːb/", "US silent H: URB", "a plant leaf used for flavor", "Add a fresh *herb* at the end.", SPICE, [("🌿", 470, 110, 150), ("🥘", 700, 150, 120)], "oops", "Word one. Herb. Herb. In American English, the H is silent. Add a fresh herb at the end."),
+   ("cin · NA · mon", "cinnamon", "/ˈsɪnəmən/", "stress on 1: SIN · uh · mun", "a sweet brown spice", "A little *cinnamon* on my oatmeal.", SPICE, [("🟤", 470, 120, 120), ("🥣", 700, 150, 120)], "point", "Word two. Cinnamon. Cinnamon. Stress the first part. A little cinnamon on my oatmeal."),
+   ("vi · NE · gar", "vinegar", "/ˈvɪnɪɡɚ/", "stress on 1: VIN · ih · ger", "a sour liquid for salads and pickles", "Mix oil and *vinegar* for the salad.", SPICE, [("🫙", 470, 110, 140), ("🥗", 700, 150, 120)], "think", "Word three. Vinegar. Vinegar. Stress the first part. Mix oil and vinegar for the salad."),
+   ("o · re · GA · no", "oregano", "/əˈreɡənoʊ/", "US stress on 2: uh · REG · uh · noh", "a herb used on pizza", "Sprinkle *oregano* on top.", SPICE, [("🍕", 470, 110, 140), ("🌿", 700, 150, 110)], "yay", "Word four. Oregano. Oregano. In American English, stress the second part. Sprinkle oregano on top."),
+   ("wor · ces · ter · shire", "Worcestershire", "/ˈwʊstɚʃɚ/", "3 parts: WUSS · ter · sher", "a dark sauce from England", "A splash of *Worcestershire* sauce.", SPICE, [("🍶", 470, 110, 140), ("🤯", 700, 150, 110)], "warn", "Word five. Worcestershire. Worcestershire. Only three parts. A splash of Worcestershire sauce."),
+  ]),
+"f12_bakery": dict(chip="Bakery words 🥐",
+  hook="Bakers hear these five words wrong every morning. Can you say croissant?",
+  end="How many did you get right? Comment your score. Practice speaking for real life on our website.",
+  words=[
+   ("crois · sant (KWAH sahn)", "croissant", "/krəˈsɑːnt/", "US: kruh · SAHNT", "a soft curved buttery bread", "A warm *croissant* and a coffee.", BAKE, [("🥐", 470, 110, 150), ("☕", 700, 150, 110)], "yay", "Word one. Croissant. Croissant. In American English, kruh sahnt. A warm croissant and a coffee."),
+   ("ba · GEL", "bagel", "/ˈbeɪɡəl/", "stress on 1: BAY · gul", "a round bread with a hole", "A toasted *bagel* with butter, please.", BAKE, [("🥯", 470, 110, 150), ("🧀", 700, 150, 110)], "point", "Word two. Bagel. Bagel. It starts with bay. A toasted bagel with butter, please."),
+   ("ce · re · AL", "cereal", "/ˈsɪriəl/", "sounds like SERIAL: SEER · ee · ul", "dry grains you eat with milk", "Kids love *cereal* with fruit on top.", BAKE, [("🥣", 470, 110, 140), ("🥛", 700, 150, 120)], "think", "Word three. Cereal. Cereal. It sounds like serial. Kids love cereal with fruit on top."),
+   ("bis · cu · it (3 parts)", "biscuit", "/ˈbɪskɪt/", "silent U: BIS · kit", "a small baked bread or cookie", "Grandma's *biscuits* are the best.", BAKE, [("🍪", 470, 110, 140), ("🍵", 700, 150, 110)], "oops", "Word four. Biscuit. Biscuit. The U is silent. Grandma's biscuits are the best."),
+   ("dough (DOW, like cow)", "dough", "/doʊ/", "silent GH: DOH", "the soft mix before you bake bread", "Let the *dough* rest for an hour.", BAKE, [("🫓", 470, 110, 140), ("⏳", 700, 150, 110)], "warn", "Word five. Dough. Dough. The G H is silent. Let the dough rest for an hour."),
+  ]),
+"f13_taste": dict(chip="Taste words 😋",
+  hook="Tough, sour, crumb. Five taste words that trick everyone. Ready for the test?",
+  end="How many did you get right? Comment below. Practice silent letters with IPA and real audio on our website.",
+  words=[
+   ("so · ur (SOOR)", "sour", "/ˈsaʊɚ/", "sounds like SOW · er", "the taste of lemon", "These candies are really *sour*.", TASTE, [("🍋", 470, 110, 150), ("😖", 700, 150, 110)], "oops", "Word one. Sour. Sour. It sounds like power. These candies are really sour."),
+   ("sa · VOR · y", "savory", "/ˈseɪvəri/", "stress on 1: SAY · vuh · ree", "salty or spicy, not sweet", "I prefer *savory* snacks.", TASTE, [("🥨", 470, 110, 140), ("🧂", 700, 150, 110)], "point", "Word two. Savory. Savory. Stress the first part. I prefer savory snacks."),
+   ("to · ugh (TOOG)", "tough", "/tʌf/", "GH = F: TUFF", "hard to cut or chew", "This steak is too *tough*.", TASTE, [("🥩", 470, 110, 140), ("😬", 700, 150, 110)], "think", "Word three. Tough. Tough. The G H sounds like F. This steak is too tough."),
+   ("E · di · BLE (BULL)", "edible", "/ˈedəbəl/", "3 parts: ED · uh · bul", "safe to eat", "Is this flower *edible*?", TASTE, [("🌸", 470, 110, 140), ("🤔", 700, 150, 110)], "yay", "Word four. Edible. Edible. Three parts. Is this flower edible?"),
+   ("crumb (B spoken)", "crumb", "/krʌm/", "silent B: KRUM", "a tiny piece of bread", "There are *crumbs* all over the sofa!", TASTE, [("🍞", 470, 110, 140), ("🛋️", 700, 150, 120)], "warn", "Word five. Crumb. Crumb. The B is silent. There are crumbs all over the sofa!"),
+  ]),
+})

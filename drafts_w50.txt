@@ -1,0 +1,2 @@
+# Week 07 to 13 Dec 2026 (FOOD). Specs pushed, media rendered by the "Build week" workflow into R2 week/<date>/.
+# vidIQ drafts are created after the render finishes and Joy approves the plan (see the session summary).

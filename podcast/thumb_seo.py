@@ -1,6 +1,6 @@
 import sys, subprocess
 from PIL import Image
-BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA"),"17":("#7FD4FF","#BDEBFF"),"18":("#B9A8FF","#E3DCFF"),"19":("#FFD23F","#FFF0A8"),"20":("#FF9ED4","#FFD6EE"),"21":("#8EE3A8","#CFF5DA"),"22":("#FFB36B","#FFE3C2"),"23":("#7FD4FF","#BDEBFF")}
+BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA"),"17":("#7FD4FF","#BDEBFF"),"18":("#B9A8FF","#E3DCFF"),"19":("#FFD23F","#FFF0A8"),"20":("#FF9ED4","#FFD6EE"),"21":("#8EE3A8","#CFF5DA"),"22":("#FFB36B","#FFE3C2"),"23":("#7FD4FF","#BDEBFF"),"24":("#FFB36B","#FFE3C2"),"25":("#FFD23F","#FFF0A8"),"26":("#7FD4FF","#BDEBFF"),"27":("#8EE3A8","#CFF5DA"),"28":("#B9A8FF","#E3DCFF"),"29":("#FF9ED4","#FFD6EE"),"30":("#FFB36B","#FFE3C2")}
 EPS = {
  "1": ("TRAVEL", "ENGLISH", "✈️", "Airport to hotel 🧳", "Where is gate 12?", "point"),
  "2": ("15 MIN", "A DAY", "⏱️", "The habit that works 🔥", "Just 15 minutes!", "yay"),
@@ -25,6 +25,13 @@ EPS = {
  "21": ("MY GOALS", "NEXT YEAR", "🎯", "Plans, resolutions, progress 📈", "I'm going to do it!", "yay"),
  "22": ("30 DAY", "CHALLENGE", "🔥", "5 minutes a day 🎙️", "Done is better than perfect!", "yay"),
  "23": ("WINTER", "SHADOWING", "❄️", "3 stories · 3 levels 🗣️", "Repeat after me!", "listen"),
+ "24": ("FOOD I", "LOVE", "😋", "Love it, hate it, taste it 🍜", "I'm crazy about sushi!", "yay"),
+ "25": ("KITCHEN", "ENGLISH", "🍳", "Chop, simmer, stir 🔪", "Turn down the heat!", "warn"),
+ "26": ("FOOD FROM", "HOME", "🍲", "Describe your dish 🌏", "You have to try it!", "point"),
+ "27": ("EATING", "HABITS", "🥡", "Breakfast to midnight snack 🌙", "I'm starving!", "oops"),
+ "28": ("BOOK A", "TABLE", "📞", "Restaurant English 🍽️", "Table for two, please!", "speak"),
+ "29": ("GUESS", "THE FOOD", "❓", "20 question quiz game 🎮", "Is it a pineapple?", "think"),
+ "30": ("BEST MEAL", "OF MY LIFE", "📖", "Tell a story in English 🍜", "To this day…", "listen"),
 }
 import sys
 ONLY = sys.argv[1:] or list(EPS)
