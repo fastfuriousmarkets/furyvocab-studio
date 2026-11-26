@@ -1,0 +1,131 @@
+{
+ "note": "YouTube destinations Joy already approved, waiting only for vidIQ's free limit of 3 YouTube uploads per day (resets 08:00 UTC = 15:00 GMT+7). Publish the first 3 with status pending, oldest air date first, using vidiq_social_post_draft_get for the current revision and publicationIds=[yt_publication]. Mark done with the date.",
+ "queue": [
+  {
+   "item": "r25_allergy",
+   "air": "2026-12-07 19:30",
+   "postId": "404d5b25-4af6-4f5e-a8c7-e8aa87b86ca2",
+   "yt_publication": "8fcaae11-a695-422c-b5a8-bf5a3b79d271",
+   "status": "pending"
+  },
+  {
+   "item": "ep24",
+   "air": "2026-12-07 19:30",
+   "postId": "8845d146-3afc-4a15-87dd-f49a56d6c239",
+   "yt_publication": "db91d3bd-aa4a-448a-9f27-2e15304723a2",
+   "status": "pending"
+  },
+  {
+   "item": "r26_togo",
+   "air": "2026-12-08 19:30",
+   "postId": "d77648bc-4c0b-4f2d-9638-ff88cb642c48",
+   "yt_publication": "6d62b15c-8934-4736-a1ea-1df62af5a11b",
+   "status": "pending"
+  },
+  {
+   "item": "ep25",
+   "air": "2026-12-08 19:30",
+   "postId": "0768fe83-9e1d-4618-adfd-84eb0ae2d861",
+   "yt_publication": "d49fab55-3ea5-4236-bfed-8b96939b5926",
+   "status": "pending"
+  },
+  {
+   "item": "r27_stuffed",
+   "air": "2026-12-09 19:30",
+   "postId": "d8b1443e-4a39-43a0-aa43-68e54572db1f",
+   "yt_publication": "53267dfa-fafa-430d-b7c9-1543f181518b",
+   "status": "pending"
+  },
+  {
+   "item": "ep26",
+   "air": "2026-12-09 19:30",
+   "postId": "9658ab0e-f872-43d4-ae6f-8e1db4c9df9a",
+   "yt_publication": "f8a943da-131c-497a-841b-a564281404d7",
+   "status": "pending"
+  },
+  {
+   "item": "f10_drinks",
+   "air": "2026-12-10 06:30",
+   "postId": "a489c6d9-fa85-40d5-9906-48d7f4486b87",
+   "yt_publication": "be296533-c9cd-4b19-99ff-f25ce49a67e6",
+   "status": "pending"
+  },
+  {
+   "item": "r28_menu",
+   "air": "2026-12-10 19:30",
+   "postId": "7fdb94f8-bf5d-46ae-bfa6-7e0fb370a600",
+   "yt_publication": "f896d31e-1b40-4c9c-a173-ad3918544882",
+   "status": "pending"
+  },
+  {
+   "item": "ep27",
+   "air": "2026-12-10 19:30",
+   "postId": "2afbef67-be6c-4a43-b059-3f2f3e535c27",
+   "yt_publication": "73563e2b-1b0b-4e30-8acc-12cc241f02ad",
+   "status": "pending"
+  },
+  {
+   "item": "f11_spices",
+   "air": "2026-12-11 06:30",
+   "postId": "3e6ee12d-12a2-4fb5-8ef9-77f0e53d17d2",
+   "yt_publication": "fc99dd47-afcc-48f1-9902-6aecd8e7d301",
+   "status": "pending"
+  },
+  {
+   "item": "r29_lunch",
+   "air": "2026-12-11 19:30",
+   "postId": "7f01fa9b-b137-475f-b488-cf30c51a03b4",
+   "yt_publication": "e8d2c0e6-b00e-4a46-8f56-6b33378f4219",
+   "status": "pending"
+  },
+  {
+   "item": "ep28",
+   "air": "2026-12-11 19:30",
+   "postId": "72696db2-89ee-4e2c-b1b3-9ac20b7c4011",
+   "yt_publication": "8866340c-326c-433e-a24e-33b04d787175",
+   "status": "pending"
+  },
+  {
+   "item": "f12_bakery",
+   "air": "2026-12-12 06:30",
+   "postId": "aba85e5a-2323-48aa-b1d7-c015b22a8d85",
+   "yt_publication": "ccb79323-7c31-41be-a0ed-d073dc36af3a",
+   "status": "pending"
+  },
+  {
+   "item": "r30_delivery",
+   "air": "2026-12-12 19:30",
+   "postId": "d0bf9c1a-6f94-4c73-9100-b58b7cf130a2",
+   "yt_publication": "7e2cc8eb-5a38-4c7e-ae91-3fd29c4e7237",
+   "status": "pending"
+  },
+  {
+   "item": "ep29",
+   "air": "2026-12-12 19:30",
+   "postId": "a174269c-042e-4427-af6d-cdec66b789bf",
+   "yt_publication": "d5b6f255-95dd-4f3c-aec3-0913ef8b74e1",
+   "status": "pending"
+  },
+  {
+   "item": "f13_taste",
+   "air": "2026-12-13 06:30",
+   "postId": "ba2ea3c9-0306-410e-9acc-e7c06cca541f",
+   "yt_publication": "8ee0d750-90ad-4067-9c19-21d6aa40ee97",
+   "status": "pending"
+  },
+  {
+   "item": "r31_compliment",
+   "air": "2026-12-13 19:30",
+   "postId": "112b7ab2-885c-4930-b8f6-47b63cc577d8",
+   "yt_publication": "36bd5a92-8cca-41c9-aecf-21f0b47a57ed",
+   "status": "pending"
+  },
+  {
+   "item": "ep30",
+   "air": "2026-12-13 19:30",
+   "postId": "d019fd19-0738-47de-946d-0f9fc3f68fab",
+   "yt_publication": "e647eb17-cdd3-4308-9a78-dc4914a3cef4",
+   "status": "pending"
+  }
+ ]
+}

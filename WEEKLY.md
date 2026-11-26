@@ -62,3 +62,8 @@ Pairs queue (never repeat, never copy their exact pair lists): say/tell, borrow/
 - Before drafting, run vidiq_social_post_list for the week (both FuryVocab accounts) and check: no same topic, phrase list or word on the same day; no pair/topic repeated within 30 days across Shorts, carousels and VS cards.
 - 20/11 fixes: carousels that sat 1 hour after the 11:30 PR episode moved into the 12:30 photo slot: 06/12 Email English, 07/12 Stop saying sorry, 08/12 Texting, 09/12 Travel 6 phrases (IG, was same day as the travel Short on 21/11), 10/12 Make or do, 11/12 Food idioms. Spot the words living room back to 03/12 12:30. 31/12 VS make/do replaced by END vs FINISH (draft, waiting for Joy) because make/do carousel runs 10/12.
 - So the 12:30 slot is full 03/12 to 11/12; CURRICULUM.md photo formats start 12/12. Already used, do not repeat: in/on/at time (05/12), present perfect (04/12), living room scene (03/12), make/do, much/many, since/for.
+
+## YouTube upload limit (found 26/11)
+The free vidIQ plan allows only 3 YouTube uploads per day (resets 08:00 UTC, 15:00 GMT+7). A week has 21 YouTube uploads (7 morning Shorts, 7 evening Shorts, 7 podcasts), exactly 3 per day.
+- When Joy says "duyệt hết": publish TikTok and Instagram destinations at once (publicationIds), and publish YouTube destinations only up to the remaining daily limit.
+- Append every YouTube destination not yet sent to yt_queue.json (oldest air date first). The scheduled task "FuryVocab YouTube queue" runs daily at 15:13 GMT+7 and sends the next 3. Build each week at least 7 days ahead so the queue always finishes before air dates.
