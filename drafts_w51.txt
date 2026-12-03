@@ -1,4 +1,4 @@
-# Week 14 to 20 Dec 2026 (rotating themes). Media in R2 week/2026-12-03/. vidIQ DRAFTS created 03/12, waiting for Joy's "duyệt hết".
+# Week 14 to 20 Dec 2026 (rotating themes). Media in R2 week/2026-12-03/. vidIQ DRAFTS created 03/12, Joy approved 03/12: TikTok and Instagram scheduled, YouTube in yt_queue.json.
 # postId  revision  slot  item
 fcbe77bf-ac8d-4ae7-904f-258c4f5202d8 0b367fcd-0caa33c2-5f6b0e7e 14/12 06:30 f14_school
 89475fc7-a613-44a8-8000-75c497535cb1 894cb247-b2c25a0f-edf5dd13 15/12 06:30 f15_shopping
