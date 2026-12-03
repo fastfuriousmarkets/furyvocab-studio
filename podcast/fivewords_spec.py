@@ -233,3 +233,69 @@ FIVE.update({
    ("crumb (B spoken)", "crumb", "/krʌm/", "silent B: KRUM", "a tiny piece of bread", "There are *crumbs* all over the sofa!", TASTE, [("🍞", 470, 110, 140), ("🛋️", 700, 150, 120)], "warn", "Word five. Crumb. Crumb. The B is silent. There are crumbs all over the sofa!"),
   ]),
 })
+
+# Week 14 to 20 Dec 2026 (themes rotate day by day)
+def _w(n, wrong, word, ipa, parts, mean, ex, bg, items, pose, say):
+    num = ["one", "two", "three", "four", "five"][n - 1]
+    return (wrong, word, ipa, parts, mean, ex, bg, items, pose, f"Word {num}. {word.capitalize()}. {word.capitalize()}. {say}")
+def _five(chip, hook, end, bg, rows):
+    return dict(chip=chip, hook=hook, end=end, words=[_w(i + 1, r[0], r[1], r[2], r[3], r[4], r[5], bg, [(r[6], 470, 110, 150), (r[7], 700, 155, 115)], r[8], r[9]) for i, r in enumerate(rows)])
+SCH = ("#E9F4FF", "#F7FBFF", "#E2C9A8")
+FIVE.update({
+"f14_school": _five("School words ✏️", "Teachers hear these five school words wrong all the time. Can you get five out of five?",
+  "How many did you get right? Comment your score. Practice every English sound with real audio on our website.", SCH, [
+  ("SKIS · sors (C spoken)", "scissors", "/ˈsɪzərz/", "silent C: SIZ · erz", "a tool that cuts paper", "Can I borrow your *scissors*?", "✂️", "📄", "point", "The C is silent. Can I borrow your scissors?"),
+  ("pro · NOUN · ciation", "pronunciation", "/prəˌnʌnsiˈeɪʃən/", "say NUN: pruh · nun · see · AY · shun", "the way you say a word", "Your *pronunciation* is getting better.", "🗣️", "👂", "speak", "Say nun, not noun. Your pronunciation is getting better."),
+  ("PU · sycology (P spoken)", "psychology", "/saɪˈkɑːlədʒi/", "silent P: sai · KAH · luh · jee", "the study of the mind", "She studies *psychology* at college.", "🧠", "📚", "think", "The P is silent. She studies psychology at college."),
+  ("as · SIG · nment", "assignment", "/əˈsaɪnmənt/", "silent G: uh · SINE · ment", "work your teacher gives you", "The *assignment* is due on Monday.", "📝", "📅", "warn", "The G is silent. The assignment is due on Monday."),
+  ("the · SIS (like this)", "thesis", "/ˈθiːsɪs/", "2 parts: THEE · sis", "a long research paper", "I'm writing my final *thesis*.", "📄", "🎓", "yay", "The first part sounds like thee. I'm writing my final thesis."),
+]),
+"f15_shopping": _five("Shopping words 🛒", "Stop saying these five shopping words wrong. Can you pass the checkout test?",
+  "How many did you get right? Tell me in the comments. Hear every word with real audio on our website.", ("#FFF4D6", "#FFFBEF", "#E8D3BE"), [
+  ("re · CEIPT (P spoken)", "receipt", "/rɪˈsiːt/", "silent P: rih · SEET", "paper that shows what you paid", "Keep the *receipt*, just in case.", "🧾", "🛍️", "point", "The P is silent. Keep the receipt, just in case."),
+  ("coo · PONG", "coupon", "/ˈkuːpɑːn/", "stress on 1: KOO · pahn", "a ticket that gives a discount", "I have a *coupon* for ten percent off.", "🎟️", "💲", "yay", "Stress the first part. I have a coupon for ten percent off."),
+  ("AY · sle (S spoken)", "aisle", "/aɪl/", "silent S: sounds like I'LL", "a walking space between shelves", "Rice is in *aisle* three.", "🛒", "🥫", "point", "The S is silent. Rice is in aisle three."),
+  ("bar · GAIN (like again)", "bargain", "/ˈbɑːrɡən/", "2 parts: BAR · gun", "something cheaper than usual", "Five dollars? What a *bargain*!", "🏷️", "🤑", "yay", "The end sounds like gun. Five dollars? What a bargain!"),
+  ("CASH · er", "cashier", "/kæˈʃɪr/", "stress on 2: ka · SHEER", "the person who takes your money", "Please pay the *cashier* over there.", "💵", "🏪", "speak", "Stress the second part. Please pay the cashier over there."),
+]),
+"f16_transport": _five("City transport words 🚲", "These five transport words trick almost every learner. Are you ready?",
+  "How many did you get right? Write your score. Train your ear with real audio on our website.", ("#E2F3FF", "#F5FBFF", "#CFD8E3"), [
+  ("ve · HI · cle (loud H)", "vehicle", "/ˈviːəkəl/", "quiet H: VEE · uh · kul", "anything that carries people on roads", "No *vehicles* beyond this point.", "🚚", "🚗", "warn", "Keep the H quiet. No vehicles beyond this point."),
+  ("BAI · sai · kel", "bicycle", "/ˈbaɪsɪkəl/", "ends in SICK: BAI · sih · kul", "two wheels and pedals", "I ride my *bicycle* to the market.", "🚲", "🧺", "yay", "Cycle changes inside bicycle. I ride my bicycle to the market."),
+  ("ROU · te (2 parts)", "route", "/ruːt/", "1 part: ROOT (also ROWT)", "the way from one place to another", "Which *route* is the fastest?", "🗺️", "📍", "think", "It is just one part. Which route is the fastest?"),
+  ("IN · ter · sec · tion", "intersection", "/ˌɪntərˈsekʃən/", "stress on SEC: in · ter · SEK · shun", "where two roads cross", "Turn left at the next *intersection*.", "🚦", "↩️", "point", "Stress the sec part. Turn left at the next intersection."),
+  ("mo · tor · SICK · le", "motorcycle", "/ˈmoʊtərˌsaɪkəl/", "SIGH again: MOH · ter · sai · kul", "a two wheeled bike with an engine", "He wears a helmet on his *motorcycle*.", "🏍️", "⛑️", "speak", "Here cycle sounds normal. He wears a helmet on his motorcycle."),
+]),
+"f17_freetime": _five("Free time words ⛵", "Can you say yacht? Five free time words that fool almost everyone.",
+  "How many did you get right? Comment your score. Practice speaking every day on our website.", ("#E6FFF4", "#F6FFFB", "#CFE7DC"), [
+  ("YACH · t (CH spoken)", "yacht", "/jɑːt/", "silent CH: YAHT", "a boat for fun", "They spent the day on a *yacht*.", "⛵", "🌊", "yay", "The C H is silent. They spent the day on a yacht."),
+  ("BAL · let (T spoken)", "ballet", "/bæˈleɪ/", "silent T: ba · LAY", "dance that tells a story", "My sister takes *ballet* classes.", "🩰", "🎶", "speak", "The T is silent. My sister takes ballet classes."),
+  ("u · KU · le · le", "ukulele", "/ˌjuːkəˈleɪli/", "4 parts: yoo · kuh · LAY · lee", "a small guitar", "I'm learning to play the *ukulele*.", "🎸", "🌺", "yay", "Stress lay. I'm learning to play the ukulele."),
+  ("LAY · sure", "leisure", "/ˈliːʒər/", "US: LEE · zher (UK: LEZH · er)", "time when you are free", "What do you do in your *leisure* time?", "🛋️", "📖", "think", "In American English it starts with lee. What do you do in your leisure time?"),
+  ("BOW (like cow) · ling", "bowling", "/ˈboʊlɪŋ/", "OH sound: BOH · ling", "a game with a ball and ten pins", "Let's go *bowling* this weekend.", "🎳", "👟", "point", "It rhymes with rolling. Let's go bowling this weekend."),
+]),
+"f18_travel": _five("Travel words 🧳", "You say these five travel words wrong at the airport. Let's check!",
+  "How many did you get right? Comment below. Practice real travel English on our website.", ("#FFEFE0", "#FFF9F2", "#E8C9A8"), [
+  ("lug · GAYJ", "luggage", "/ˈlʌɡɪdʒ/", "2 parts: LUG · ij", "the bags you travel with", "My *luggage* is too heavy.", "🧳", "⚖️", "oops", "The end sounds like ij. My luggage is too heavy."),
+  ("i · ti · NER · ary", "itinerary", "/aɪˈtɪnəreri/", "stress on TIN: ai · TIN · uh · rair · ee", "the plan for your trip", "I'll send you our *itinerary*.", "🗓️", "✈️", "point", "Stress the tin part. I'll send you our itinerary."),
+  ("pas · SEN · ger", "passenger", "/ˈpæsəndʒər/", "stress on 1: PAS · un · jer", "a person who rides, not drives", "Every *passenger* needs a ticket.", "🚌", "🎫", "speak", "Stress the first part. Every passenger needs a ticket."),
+  ("SOU · ve · nir", "souvenir", "/ˌsuːvəˈnɪr/", "stress at the end: soo · vuh · NEER", "a small gift to remember a place", "I bought a *souvenir* for my mom.", "🗽", "🎁", "yay", "Stress the end. I bought a souvenir for my mom."),
+  ("CRU · ise (2 parts)", "cruise", "/kruːz/", "1 part: KROOZ", "a holiday on a big ship", "Their dream is a long *cruise*.", "🚢", "🌅", "think", "It rhymes with shoes. Their dream is a long cruise."),
+]),
+"f19_health": _five("Health words 🌡️", "Can you tell a doctor these five words correctly? Take the test.",
+  "How many did you get right? Write your score. Practice every English sound on our website.", ("#E6FFF4", "#F6FFFB", "#CFE7DC"), [
+  ("ATCH (like catch)", "ache", "/eɪk/", "CH sounds like K: AYK", "a dull pain that stays", "I have an *ache* in my back.", "🤕", "🔙", "oops", "The C H sounds like K. I have an ache in my back."),
+  ("BRU · ise (2 parts)", "bruise", "/bruːz/", "1 part: BROOZ", "a blue mark after a bump", "How did you get that *bruise*?", "🦵", "🔵", "think", "It is just one part. How did you get that bruise?"),
+  ("FEH · ver", "fever", "/ˈfiːvər/", "long E: FEE · ver", "a body that is too hot", "The baby has a slight *fever*.", "🌡️", "🥵", "warn", "The first E is long. The baby has a slight fever."),
+  ("PUH · neumonia (P spoken)", "pneumonia", "/nuːˈmoʊnjə/", "silent P: noo · MOH · nyuh", "a serious lung infection", "He is recovering from *pneumonia*.", "🫁", "🏥", "listen", "The P is silent. He is recovering from pneumonia."),
+  ("VIT · amin (UK style only)", "vitamin", "/ˈvaɪtəmɪn/", "US: VAI · tuh · min", "something healthy your body needs", "Oranges are full of *vitamin* C.", "🍊", "💊", "yay", "In American English it starts with vie. Oranges are full of vitamin C."),
+]),
+"f20_people": _five("People words 💗", "Five people and feeling words that learners get wrong. How about you?",
+  "How many did you get right? Tell me in the comments. Practice speaking every day on our website.", ("#FFE9F4", "#FFF7FB", "#E8D3BE"), [
+  ("ex · HAUS · ted (loud H)", "exhausted", "/ɪɡˈzɔːstɪd/", "silent H: ig · ZAW · stid", "very, very tired", "I'm completely *exhausted* today.", "😩", "🛏️", "oops", "The H is silent. I'm completely exhausted today."),
+  ("NEP · hew", "nephew", "/ˈnefjuː/", "PH sounds like F: NEF · yoo", "the son of your brother or sister", "My *nephew* just started to walk.", "👦", "🧸", "yay", "P H sounds like F. My nephew just started to walk."),
+  ("NAI · ece", "niece", "/niːs/", "1 part: NEECE", "the daughter of your brother or sister", "My *niece* loves drawing foxes.", "👧", "🖍️", "point", "It rhymes with piece. My niece loves drawing foxes."),
+  ("ac · QUA · intance", "acquaintance", "/əˈkweɪntəns/", "3 parts: uh · KWAYN · tunss", "someone you know a little", "He is just an *acquaintance*, not a close friend.", "🤝", "🙂", "speak", "Stress the middle. He is just an acquaintance, not a close friend."),
+  ("en · thu · SI · as · tic", "enthusiastic", "/ɪnˌθuːziˈæstɪk/", "stress on AS: in · thoo · zee · AS · tik", "very excited and interested", "The whole team is *enthusiastic* about it.", "🤩", "🎉", "yay", "Stress the as part. The whole team is enthusiastic about it."),
+]),
+})

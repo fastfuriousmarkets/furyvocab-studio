@@ -1,6 +1,6 @@
 import sys, subprocess
 from PIL import Image
-BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA"),"17":("#7FD4FF","#BDEBFF"),"18":("#B9A8FF","#E3DCFF"),"19":("#FFD23F","#FFF0A8"),"20":("#FF9ED4","#FFD6EE"),"21":("#8EE3A8","#CFF5DA"),"22":("#FFB36B","#FFE3C2"),"23":("#7FD4FF","#BDEBFF"),"24":("#FFB36B","#FFE3C2"),"25":("#FFD23F","#FFF0A8"),"26":("#7FD4FF","#BDEBFF"),"27":("#8EE3A8","#CFF5DA"),"28":("#B9A8FF","#E3DCFF"),"29":("#FF9ED4","#FFD6EE"),"30":("#FFB36B","#FFE3C2")}
+BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA"),"17":("#7FD4FF","#BDEBFF"),"18":("#B9A8FF","#E3DCFF"),"19":("#FFD23F","#FFF0A8"),"20":("#FF9ED4","#FFD6EE"),"21":("#8EE3A8","#CFF5DA"),"22":("#FFB36B","#FFE3C2"),"23":("#7FD4FF","#BDEBFF"),"24":("#FFB36B","#FFE3C2"),"25":("#FFD23F","#FFF0A8"),"26":("#7FD4FF","#BDEBFF"),"27":("#8EE3A8","#CFF5DA"),"28":("#B9A8FF","#E3DCFF"),"29":("#FF9ED4","#FFD6EE"),"30":("#FFB36B","#FFE3C2"),"31":("#FFD23F","#FFF0A8"),"32":("#7FD4FF","#BDEBFF"),"33":("#8EE3A8","#CFF5DA"),"34":("#FF9ED4","#FFD6EE"),"35":("#B9A8FF","#E3DCFF"),"36":("#FF9ED4","#FFD6EE"),"37":("#7FD4FF","#BDEBFF")}
 EPS = {
  "1": ("TRAVEL", "ENGLISH", "✈️", "Airport to hotel 🧳", "Where is gate 12?", "point"),
  "2": ("15 MIN", "A DAY", "⏱️", "The habit that works 🔥", "Just 15 minutes!", "yay"),
@@ -32,6 +32,13 @@ EPS = {
  "28": ("BOOK A", "TABLE", "📞", "Restaurant English 🍽️", "Table for two, please!", "speak"),
  "29": ("GUESS", "THE FOOD", "❓", "20 question quiz game 🎮", "Is it a pineapple?", "think"),
  "30": ("BEST MEAL", "OF MY LIFE", "📖", "Tell a story in English 🍜", "To this day…", "listen"),
+ "31": ("MY", "HOME", "🏠", "Rooms, furniture, favorites 🛋️", "It's small but cozy!", "wave"),
+ "32": ("MEETING", "ENGLISH", "📅", "Update, interrupt, disagree 💬", "Sorry to interrupt!", "point"),
+ "33": ("WEATHER", "TALK", "☔", "Seasons and small talk 🌦️", "It's pouring!", "oops"),
+ "34": ("SAY", "SORRY", "💐", "Apologize the right way 🙇", "It was my fault.", "speak"),
+ "35": ("STUDY", "ENGLISH", "📚", "School, exams, habits 🎓", "I'm stuck!", "think"),
+ "36": ("SHOP", "ROLEPLAY", "🎁", "Speak as the customer 🛍️", "I'm just looking!", "yay"),
+ "37": ("SHADOW", "WITH ME 3", "🎧", "3 everyday stories 🗣️", "Repeat after me!", "listen"),
 }
 import sys
 ONLY = sys.argv[1:] or list(EPS)

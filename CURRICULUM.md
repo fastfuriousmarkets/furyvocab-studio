@@ -83,3 +83,15 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
 - 12:30 and 19:30 on the same day use a DIFFERENT theme from the 06:30 Short (no shared words or sentences), still following "Joy's core content every week" (grammar Tue/Fri, visual objects Mon/Wed/Thu, phrases Sat, recap Sun, work English every week).
 - Keep a log in this file of which theme each slot used per day, so the next batch continues the rotation and no theme is left out for more than 14 days.
 - Until 07/01 (4 weeks, 28 mornings) every theme gets 2 or 3 morning Shorts.
+- Week 14/12 to 20/12 (themes rotate day by day). Words: see podcast/fivewords_spec.py f14 to f20.
+  | Day | 06:30 five words | 12:30 photo | 19:30 skit | Podcast |
+  |---|---|---|---|---|
+  | Mon 14 | School and study | Spot the words supermarket (Shopping) | r32 asking for a raise (Work) | Ep31 your home (Home) |
+  | Tue 15 | Shopping and money | Grammar present simple (Work) | r33 wrong bus (City) | Ep32 meetings (Work) |
+  | Wed 16 | City and transport | Parts of a laptop (Tech) | r34 deadline (Work) | Ep33 weather (Nature) |
+  | Thu 17 | Free time | Spot the words bathroom (Home) | r35 wifi (Tech) | Ep34 apologizing (People) |
+  | Fri 18 | Travel | Grammar present continuous (Home) | r36 gym (Free time) | Ep35 studying (School) |
+  | Sat 19 | Health and body | Say it like a native: new neighbor (daily life) | r37 pet a dog (Nature) | Ep36 gift shop roleplay (Shopping) |
+  | Sun 20 | People and feelings | Recap quiz + odd one out | r38 broken heater (Home) | Ep37 Shadow With Me 3 |
+- Grammar ladder done: present perfect (5), present simple (1), present continuous (2). Next: 3 past simple, 4 past continuous.
+- Next "Say it like a native" (even week, week of 21/12): WORK situation.

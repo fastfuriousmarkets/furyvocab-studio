@@ -1,0 +1,16 @@
+{
+"f14_school":{"bg":"blue","a":"SCISSORS","b":"SILENT C?","sub":"5 school words ✏️","pose":"think","size":140,"props":[["✂️",90,1150,170],["📚",820,1180,150]]},
+"f15_shopping":{"bg":"yellow","a":"CAN YOU SAY","b":"RECEIPT? 🧾","sub":"5 shopping words","pose":"point","size":128,"props":[["🛒",90,1150,170],["🏷️",820,1180,150]]},
+"f16_transport":{"bg":"green","a":"YOU SAY IT","b":"WRONG! 🚲","sub":"5 transport words","pose":"oops","size":140,"props":[["🚲",90,1150,170],["🚦",820,1180,150]]},
+"f17_freetime":{"bg":"blue","a":"HOW TO SAY","b":"YACHT? ⛵","sub":"5 free time words","pose":"think","size":130,"props":[["⛵",90,1150,170],["🎳",820,1180,150]]},
+"f18_travel":{"bg":"orange","a":"AIRPORT","b":"TEST! 🧳","sub":"5 travel words","pose":"point","size":150,"props":[["🧳",90,1150,170],["✈️",820,1180,150]]},
+"f19_health":{"bg":"pink","a":"SILENT P?!","b":"TRY IT 🌡️","sub":"5 health words","pose":"oops","size":140,"props":[["🌡️",90,1150,170],["💊",820,1180,150]]},
+"f20_people":{"bg":"yellow","a":"STOP SAYING","b":"IT WRONG 💗","sub":"5 people words","pose":"warn","size":128,"props":[["🤝",90,1150,170],["😩",820,1180,150]]},
+"r32_raise":{"bg":"yellow","a":"WANT A","b":"RAISE? 💼","sub":"Don't say this","pose":"point","size":150,"props":[["💰",90,1150,170],["📈",820,1180,150]]},
+"r33_bus":{"bg":"blue","a":"WRONG BUS","b":"AGAIN? 🚌","sub":"Ask before you ride","pose":"oops","size":135,"props":[["🚌",90,1150,170],["🚏",820,1180,150]]},
+"r34_deadline":{"bg":"orange","a":"MISSED THE","b":"DEADLINE? ⏰","sub":"Say it like this","pose":"warn","size":120,"props":[["📄",90,1150,170],["⏰",820,1180,150]]},
+"r35_wifi":{"bg":"green","a":"WIFI IS","b":"DEAD? 📶","sub":"Don't say IS DIE","pose":"oops","size":150,"props":[["📡",90,1150,170],["💻",820,1180,150]]},
+"r36_gym":{"bg":"pink","a":"STOP ASKING","b":"FINISH? 🏋️","sub":"Gym English","pose":"warn","size":125,"props":[["🏋️",90,1150,170],["💪",820,1180,150]]},
+"r37_dog":{"bg":"yellow","a":"CUTE DOG!","b":"WAIT! 🐶","sub":"Ask like this","pose":"point","size":145,"props":[["🐕",90,1150,170],["🐾",820,1180,150]]},
+"r38_heater":{"bg":"blue","a":"HEATER","b":"BROKEN? 🥶","sub":"Call your landlord","pose":"oops","size":140,"props":[["🔥",90,1150,170],["📞",820,1180,150]]}
+}
