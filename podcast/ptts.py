@@ -1,4 +1,4 @@
-import os, sys, json, hashlib, subprocess, urllib.parse, importlib
+import os, sys, time, json, hashlib, subprocess, urllib.parse, importlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tts_free import fetch
 from concurrent.futures import ThreadPoolExecutor
@@ -15,13 +15,17 @@ for pk, title, sc, ls in m.PARTS:
 def get(l):
     v = VOICE[l[1]]; t = l[2]
     f = "ah/" + hashlib.md5(f"{v}|{t}".encode()).hexdigest()[:12] + ".mp3"
-    for _ in range(3):
+    for i in range(5):
         if os.path.exists(f) and os.path.getsize(f) > 2000: break
-        fetch(v, t, f)
+        try:
+            fetch(v, t, f)
+        except RuntimeError:  # edge-tts rate limit: back off and try again
+            if i == 4: raise
+            time.sleep(20 * (i + 1))
     d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip())
     return f, d
 
-with ThreadPoolExecutor(6) as ex:
+with ThreadPoolExecutor(2) as ex:
     res = list(ex.map(get, lines))
 json.dump({"lines": lines, "files": [r[0] for r in res], "dur": [r[1] for r in res]}, open(f"{EP}_audio.json", "w"))
 print(len(lines), "lines", round(sum(r[1] for r in res) / 60, 1), "min speech")
