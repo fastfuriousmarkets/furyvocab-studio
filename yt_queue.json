@@ -30,21 +30,24 @@
    "air": "2026-12-08 19:30",
    "postId": "0768fe83-9e1d-4618-adfd-84eb0ae2d861",
    "yt_publication": "d49fab55-3ea5-4236-bfed-8b96939b5926",
-   "status": "pending"
+   "status": "done",
+   "sent": "2026-12-03"
   },
   {
    "item": "r27_stuffed",
    "air": "2026-12-09 19:30",
    "postId": "d8b1443e-4a39-43a0-aa43-68e54572db1f",
    "yt_publication": "53267dfa-fafa-430d-b7c9-1543f181518b",
-   "status": "pending"
+   "status": "done",
+   "sent": "2026-12-03"
   },
   {
    "item": "ep26",
    "air": "2026-12-09 19:30",
    "postId": "9658ab0e-f872-43d4-ae6f-8e1db4c9df9a",
    "yt_publication": "f8a943da-131c-497a-841b-a564281404d7",
-   "status": "pending"
+   "status": "done",
+   "sent": "2026-12-03"
   },
   {
    "item": "f10_drinks",
