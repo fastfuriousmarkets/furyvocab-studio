@@ -1,284 +1,286 @@
 {
- "note": "YouTube destinations Joy already approved, waiting only for vidIQ's free limit of 3 YouTube uploads per day (resets 08:00 UTC = 15:00 GMT+7). Publish the first 3 with status pending, oldest air date first, using vidiq_social_post_draft_get for the current revision and publicationIds=[yt_publication]. Mark done with the date.",
- "queue": [
-  {
-   "item": "r25_allergy",
-   "air": "2026-12-07 19:30",
-   "postId": "404d5b25-4af6-4f5e-a8c7-e8aa87b86ca2",
-   "yt_publication": "8fcaae11-a695-422c-b5a8-bf5a3b79d271",
-   "status": "done",
-   "sent": "2026-11-26"
-  },
-  {
-   "item": "ep24",
-   "air": "2026-12-07 19:30",
-   "postId": "8845d146-3afc-4a15-87dd-f49a56d6c239",
-   "yt_publication": "db91d3bd-aa4a-448a-9f27-2e15304723a2",
-   "status": "done",
-   "sent": "2026-11-26"
-  },
-  {
-   "item": "r26_togo",
-   "air": "2026-12-08 19:30",
-   "postId": "d77648bc-4c0b-4f2d-9638-ff88cb642c48",
-   "yt_publication": "6d62b15c-8934-4736-a1ea-1df62af5a11b",
-   "status": "done",
-   "sent": "2026-11-26"
-  },
-  {
-   "item": "ep25",
-   "air": "2026-12-08 19:30",
-   "postId": "0768fe83-9e1d-4618-adfd-84eb0ae2d861",
-   "yt_publication": "d49fab55-3ea5-4236-bfed-8b96939b5926",
-   "status": "done",
-   "sent": "2026-12-03"
-  },
-  {
-   "item": "r27_stuffed",
-   "air": "2026-12-09 19:30",
-   "postId": "d8b1443e-4a39-43a0-aa43-68e54572db1f",
-   "yt_publication": "53267dfa-fafa-430d-b7c9-1543f181518b",
-   "status": "done",
-   "sent": "2026-12-03"
-  },
-  {
-   "item": "ep26",
-   "air": "2026-12-09 19:30",
-   "postId": "9658ab0e-f872-43d4-ae6f-8e1db4c9df9a",
-   "yt_publication": "f8a943da-131c-497a-841b-a564281404d7",
-   "status": "done",
-   "sent": "2026-12-03"
-  },
-  {
-   "item": "f10_drinks",
-   "air": "2026-12-10 06:30",
-   "postId": "a489c6d9-fa85-40d5-9906-48d7f4486b87",
-   "yt_publication": "be296533-c9cd-4b19-99ff-f25ce49a67e6",
-   "status": "pending"
-  },
-  {
-   "item": "r28_menu",
-   "air": "2026-12-10 19:30",
-   "postId": "7fdb94f8-bf5d-46ae-bfa6-7e0fb370a600",
-   "yt_publication": "f896d31e-1b40-4c9c-a173-ad3918544882",
-   "status": "pending"
-  },
-  {
-   "item": "ep27",
-   "air": "2026-12-10 19:30",
-   "postId": "2afbef67-be6c-4a43-b059-3f2f3e535c27",
-   "yt_publication": "73563e2b-1b0b-4e30-8acc-12cc241f02ad",
-   "status": "pending"
-  },
-  {
-   "item": "f11_spices",
-   "air": "2026-12-11 06:30",
-   "postId": "3e6ee12d-12a2-4fb5-8ef9-77f0e53d17d2",
-   "yt_publication": "fc99dd47-afcc-48f1-9902-6aecd8e7d301",
-   "status": "pending"
-  },
-  {
-   "item": "r29_lunch",
-   "air": "2026-12-11 19:30",
-   "postId": "7f01fa9b-b137-475f-b488-cf30c51a03b4",
-   "yt_publication": "e8d2c0e6-b00e-4a46-8f56-6b33378f4219",
-   "status": "pending"
-  },
-  {
-   "item": "ep28",
-   "air": "2026-12-11 19:30",
-   "postId": "72696db2-89ee-4e2c-b1b3-9ac20b7c4011",
-   "yt_publication": "8866340c-326c-433e-a24e-33b04d787175",
-   "status": "pending"
-  },
-  {
-   "item": "f12_bakery",
-   "air": "2026-12-12 06:30",
-   "postId": "aba85e5a-2323-48aa-b1d7-c015b22a8d85",
-   "yt_publication": "ccb79323-7c31-41be-a0ed-d073dc36af3a",
-   "status": "pending"
-  },
-  {
-   "item": "r30_delivery",
-   "air": "2026-12-12 19:30",
-   "postId": "d0bf9c1a-6f94-4c73-9100-b58b7cf130a2",
-   "yt_publication": "7e2cc8eb-5a38-4c7e-ae91-3fd29c4e7237",
-   "status": "pending"
-  },
-  {
-   "item": "ep29",
-   "air": "2026-12-12 19:30",
-   "postId": "a174269c-042e-4427-af6d-cdec66b789bf",
-   "yt_publication": "d5b6f255-95dd-4f3c-aec3-0913ef8b74e1",
-   "status": "pending"
-  },
-  {
-   "item": "f13_taste",
-   "air": "2026-12-13 06:30",
-   "postId": "ba2ea3c9-0306-410e-9acc-e7c06cca541f",
-   "yt_publication": "8ee0d750-90ad-4067-9c19-21d6aa40ee97",
-   "status": "pending"
-  },
-  {
-   "item": "r31_compliment",
-   "air": "2026-12-13 19:30",
-   "postId": "112b7ab2-885c-4930-b8f6-47b63cc577d8",
-   "yt_publication": "36bd5a92-8cca-41c9-aecf-21f0b47a57ed",
-   "status": "pending"
-  },
-  {
-   "item": "ep30",
-   "air": "2026-12-13 19:30",
-   "postId": "d019fd19-0738-47de-946d-0f9fc3f68fab",
-   "yt_publication": "e647eb17-cdd3-4308-9a78-dc4914a3cef4",
-   "status": "pending"
-  },
-  {
-   "item": "f14_school",
-   "air": "2026-12-14 06:30",
-   "postId": "fcbe77bf-ac8d-4ae7-904f-258c4f5202d8",
-   "yt_publication": "588f0548-45ce-4735-8839-e25dd2b2f142",
-   "status": "pending"
-  },
-  {
-   "item": "r32_raise",
-   "air": "2026-12-14 19:30",
-   "postId": "d110e3dc-81cf-4187-bbc4-a2ecffe8abb0",
-   "yt_publication": "f50f4da7-6e50-4d87-8561-7c1b58b3c94e",
-   "status": "pending"
-  },
-  {
-   "item": "ep31",
-   "air": "2026-12-14 19:30",
-   "postId": "5ae4e36d-c62b-4c85-b97d-5a55c33e729e",
-   "yt_publication": "64b35955-15e4-4b45-8e9a-1be0f3418966",
-   "status": "pending"
-  },
-  {
-   "item": "f15_shopping",
-   "air": "2026-12-15 06:30",
-   "postId": "89475fc7-a613-44a8-8000-75c497535cb1",
-   "yt_publication": "6ad625ed-8905-4204-838f-35680d77de4a",
-   "status": "pending"
-  },
-  {
-   "item": "r33_bus",
-   "air": "2026-12-15 19:30",
-   "postId": "e123e013-888c-483b-a9b1-add764d93ff2",
-   "yt_publication": "de6b3aea-e0b1-4a84-9ad1-9976c0dfa1e2",
-   "status": "pending"
-  },
-  {
-   "item": "ep32",
-   "air": "2026-12-15 19:30",
-   "postId": "6d729f64-deb9-4ebb-87c7-3b207291c036",
-   "yt_publication": "140c6a7a-2d9b-4c19-a4df-0d3dcc77d8cd",
-   "status": "pending"
-  },
-  {
-   "item": "f16_transport",
-   "air": "2026-12-16 06:30",
-   "postId": "f0679c58-8291-4706-a827-27a2f033b6e9",
-   "yt_publication": "a1c59a0b-cbaf-4d38-85e1-d76271bf5e6e",
-   "status": "pending"
-  },
-  {
-   "item": "r34_deadline",
-   "air": "2026-12-16 19:30",
-   "postId": "53e3bea0-fd8f-45c4-9451-cd90d3a78379",
-   "yt_publication": "4398ab02-61d5-457f-af10-0053db3f869c",
-   "status": "pending"
-  },
-  {
-   "item": "ep33",
-   "air": "2026-12-16 19:30",
-   "postId": "896e5fa6-2521-42ba-a2f4-56d06d808930",
-   "yt_publication": "4fad4b2e-2c62-4059-8a22-a2510dc7ee88",
-   "status": "pending"
-  },
-  {
-   "item": "f17_freetime",
-   "air": "2026-12-17 06:30",
-   "postId": "8a728336-b7be-4233-b11f-b48177abe365",
-   "yt_publication": "2c200d44-f791-4889-8b71-963198dfb464",
-   "status": "pending"
-  },
-  {
-   "item": "r35_wifi",
-   "air": "2026-12-17 19:30",
-   "postId": "919aaba4-6160-4d23-94d1-26c3ba0a50e1",
-   "yt_publication": "aa1c9904-f09a-445a-9965-f44b2bbc1904",
-   "status": "pending"
-  },
-  {
-   "item": "ep34",
-   "air": "2026-12-17 19:30",
-   "postId": "88d58bc4-2139-49f5-92f4-6af53c03aa36",
-   "yt_publication": "b37d3160-5f68-41ef-a1f6-2a731e25c684",
-   "status": "pending"
-  },
-  {
-   "item": "f18_travel",
-   "air": "2026-12-18 06:30",
-   "postId": "125c392f-69a5-403c-be75-beac78416e84",
-   "yt_publication": "88a78ef7-e092-4b9d-97c0-bfc9a7da089d",
-   "status": "pending"
-  },
-  {
-   "item": "r36_gym",
-   "air": "2026-12-18 19:30",
-   "postId": "d7b77705-2bb8-4244-8a97-7249af07d61a",
-   "yt_publication": "c5bd13b9-6fb0-42ad-8e82-ebff9dbfc558",
-   "status": "pending"
-  },
-  {
-   "item": "ep35",
-   "air": "2026-12-18 19:30",
-   "postId": "0c444842-5ad8-4475-b454-89f75497dec5",
-   "yt_publication": "993a77e8-b14a-4a62-a3b2-4112744a5d72",
-   "status": "pending"
-  },
-  {
-   "item": "f19_health",
-   "air": "2026-12-19 06:30",
-   "postId": "3aca1968-f2fc-4266-b588-8a30a673056a",
-   "yt_publication": "777c2c79-d80b-4a17-919a-83328126bcfd",
-   "status": "pending"
-  },
-  {
-   "item": "r37_dog",
-   "air": "2026-12-19 19:30",
-   "postId": "20eeb2a5-a4c5-439a-816c-0fb672b8086e",
-   "yt_publication": "13865e2d-6a7f-4dba-90d5-0aa4033c2e79",
-   "status": "pending"
-  },
-  {
-   "item": "ep36",
-   "air": "2026-12-19 19:30",
-   "postId": "bbe87782-52b0-495a-8d04-75c2c608a4b8",
-   "yt_publication": "5ad5b631-fc76-4b0d-a55d-f6e9a3fc88a6",
-   "status": "pending"
-  },
-  {
-   "item": "f20_people",
-   "air": "2026-12-20 06:30",
-   "postId": "ad932f7b-db26-477f-8fd7-720d9c3fe297",
-   "yt_publication": "3ce6dd40-393b-478e-b48e-3cd10fe885b5",
-   "status": "pending"
-  },
-  {
-   "item": "r38_heater",
-   "air": "2026-12-20 19:30",
-   "postId": "3c0fee4f-d7e3-4d30-b94d-816a3ab21dfa",
-   "yt_publication": "d2019de8-a516-4cc5-8a9b-74ca7fe6c042",
-   "status": "pending"
-  },
-  {
-   "item": "ep37",
-   "air": "2026-12-20 19:30",
-   "postId": "98e0c997-3aca-4593-aee6-b82f747bd086",
-   "yt_publication": "87b5d3ce-eb8d-463a-88e4-e0ab34a7c795",
-   "status": "pending"
-  }
- ]
+  "note": "YouTube destinations Joy already approved, waiting only for vidIQ's free limit of 3 YouTube uploads per day (resets 08:00 UTC = 15:00 GMT+7). Publish the first 3 with status pending, oldest air date first, using vidiq_social_post_draft_get for the current revision and publicationIds=[yt_publication]. Mark done with the date.",
+  "queue": [
+    {
+      "item": "r25_allergy",
+      "air": "2026-12-07 19:30",
+      "postId": "404d5b25-4af6-4f5e-a8c7-e8aa87b86ca2",
+      "yt_publication": "8fcaae11-a695-422c-b5a8-bf5a3b79d271",
+      "status": "done",
+      "sent": "2026-11-26"
+    },
+    {
+      "item": "ep24",
+      "air": "2026-12-07 19:30",
+      "postId": "8845d146-3afc-4a15-87dd-f49a56d6c239",
+      "yt_publication": "db91d3bd-aa4a-448a-9f27-2e15304723a2",
+      "status": "done",
+      "sent": "2026-11-26"
+    },
+    {
+      "item": "r26_togo",
+      "air": "2026-12-08 19:30",
+      "postId": "d77648bc-4c0b-4f2d-9638-ff88cb642c48",
+      "yt_publication": "6d62b15c-8934-4736-a1ea-1df62af5a11b",
+      "status": "done",
+      "sent": "2026-11-26"
+    },
+    {
+      "item": "ep25",
+      "air": "2026-12-08 19:30",
+      "postId": "0768fe83-9e1d-4618-adfd-84eb0ae2d861",
+      "yt_publication": "d49fab55-3ea5-4236-bfed-8b96939b5926",
+      "status": "done",
+      "sent": "2026-12-03"
+    },
+    {
+      "item": "r27_stuffed",
+      "air": "2026-12-09 19:30",
+      "postId": "d8b1443e-4a39-43a0-aa43-68e54572db1f",
+      "yt_publication": "53267dfa-fafa-430d-b7c9-1543f181518b",
+      "status": "done",
+      "sent": "2026-12-03"
+    },
+    {
+      "item": "ep26",
+      "air": "2026-12-09 19:30",
+      "postId": "9658ab0e-f872-43d4-ae6f-8e1db4c9df9a",
+      "yt_publication": "f8a943da-131c-497a-841b-a564281404d7",
+      "status": "done",
+      "sent": "2026-12-03"
+    },
+    {
+      "item": "f10_drinks",
+      "air": "2026-12-10 06:30",
+      "postId": "a489c6d9-fa85-40d5-9906-48d7f4486b87",
+      "yt_publication": "be296533-c9cd-4b19-99ff-f25ce49a67e6",
+      "status": "pending"
+    },
+    {
+      "item": "r28_menu",
+      "air": "2026-12-10 19:30",
+      "postId": "7fdb94f8-bf5d-46ae-bfa6-7e0fb370a600",
+      "yt_publication": "f896d31e-1b40-4c9c-a173-ad3918544882",
+      "status": "done",
+      "sent": "2026-12-10"
+    },
+    {
+      "item": "ep27",
+      "air": "2026-12-10 19:30",
+      "postId": "2afbef67-be6c-4a43-b059-3f2f3e535c27",
+      "yt_publication": "73563e2b-1b0b-4e30-8acc-12cc241f02ad",
+      "status": "done",
+      "sent": "2026-12-10"
+    },
+    {
+      "item": "f11_spices",
+      "air": "2026-12-11 06:30",
+      "postId": "3e6ee12d-12a2-4fb5-8ef9-77f0e53d17d2",
+      "yt_publication": "fc99dd47-afcc-48f1-9902-6aecd8e7d301",
+      "status": "pending"
+    },
+    {
+      "item": "r29_lunch",
+      "air": "2026-12-11 19:30",
+      "postId": "7f01fa9b-b137-475f-b488-cf30c51a03b4",
+      "yt_publication": "e8d2c0e6-b00e-4a46-8f56-6b33378f4219",
+      "status": "pending"
+    },
+    {
+      "item": "ep28",
+      "air": "2026-12-11 19:30",
+      "postId": "72696db2-89ee-4e2c-b1b3-9ac20b7c4011",
+      "yt_publication": "8866340c-326c-433e-a24e-33b04d787175",
+      "status": "pending"
+    },
+    {
+      "item": "f12_bakery",
+      "air": "2026-12-12 06:30",
+      "postId": "aba85e5a-2323-48aa-b1d7-c015b22a8d85",
+      "yt_publication": "ccb79323-7c31-41be-a0ed-d073dc36af3a",
+      "status": "pending"
+    },
+    {
+      "item": "r30_delivery",
+      "air": "2026-12-12 19:30",
+      "postId": "d0bf9c1a-6f94-4c73-9100-b58b7cf130a2",
+      "yt_publication": "7e2cc8eb-5a38-4c7e-ae91-3fd29c4e7237",
+      "status": "pending"
+    },
+    {
+      "item": "ep29",
+      "air": "2026-12-12 19:30",
+      "postId": "a174269c-042e-4427-af6d-cdec66b789bf",
+      "yt_publication": "d5b6f255-95dd-4f3c-aec3-0913ef8b74e1",
+      "status": "pending"
+    },
+    {
+      "item": "f13_taste",
+      "air": "2026-12-13 06:30",
+      "postId": "ba2ea3c9-0306-410e-9acc-e7c06cca541f",
+      "yt_publication": "8ee0d750-90ad-4067-9c19-21d6aa40ee97",
+      "status": "pending"
+    },
+    {
+      "item": "r31_compliment",
+      "air": "2026-12-13 19:30",
+      "postId": "112b7ab2-885c-4930-b8f6-47b63cc577d8",
+      "yt_publication": "36bd5a92-8cca-41c9-aecf-21f0b47a57ed",
+      "status": "pending"
+    },
+    {
+      "item": "ep30",
+      "air": "2026-12-13 19:30",
+      "postId": "d019fd19-0738-47de-946d-0f9fc3f68fab",
+      "yt_publication": "e647eb17-cdd3-4308-9a78-dc4914a3cef4",
+      "status": "pending"
+    },
+    {
+      "item": "f14_school",
+      "air": "2026-12-14 06:30",
+      "postId": "fcbe77bf-ac8d-4ae7-904f-258c4f5202d8",
+      "yt_publication": "588f0548-45ce-4735-8839-e25dd2b2f142",
+      "status": "pending"
+    },
+    {
+      "item": "r32_raise",
+      "air": "2026-12-14 19:30",
+      "postId": "d110e3dc-81cf-4187-bbc4-a2ecffe8abb0",
+      "yt_publication": "f50f4da7-6e50-4d87-8561-7c1b58b3c94e",
+      "status": "pending"
+    },
+    {
+      "item": "ep31",
+      "air": "2026-12-14 19:30",
+      "postId": "5ae4e36d-c62b-4c85-b97d-5a55c33e729e",
+      "yt_publication": "64b35955-15e4-4b45-8e9a-1be0f3418966",
+      "status": "pending"
+    },
+    {
+      "item": "f15_shopping",
+      "air": "2026-12-15 06:30",
+      "postId": "89475fc7-a613-44a8-8000-75c497535cb1",
+      "yt_publication": "6ad625ed-8905-4204-838f-35680d77de4a",
+      "status": "pending"
+    },
+    {
+      "item": "r33_bus",
+      "air": "2026-12-15 19:30",
+      "postId": "e123e013-888c-483b-a9b1-add764d93ff2",
+      "yt_publication": "de6b3aea-e0b1-4a84-9ad1-9976c0dfa1e2",
+      "status": "pending"
+    },
+    {
+      "item": "ep32",
+      "air": "2026-12-15 19:30",
+      "postId": "6d729f64-deb9-4ebb-87c7-3b207291c036",
+      "yt_publication": "140c6a7a-2d9b-4c19-a4df-0d3dcc77d8cd",
+      "status": "pending"
+    },
+    {
+      "item": "f16_transport",
+      "air": "2026-12-16 06:30",
+      "postId": "f0679c58-8291-4706-a827-27a2f033b6e9",
+      "yt_publication": "a1c59a0b-cbaf-4d38-85e1-d76271bf5e6e",
+      "status": "pending"
+    },
+    {
+      "item": "r34_deadline",
+      "air": "2026-12-16 19:30",
+      "postId": "53e3bea0-fd8f-45c4-9451-cd90d3a78379",
+      "yt_publication": "4398ab02-61d5-457f-af10-0053db3f869c",
+      "status": "pending"
+    },
+    {
+      "item": "ep33",
+      "air": "2026-12-16 19:30",
+      "postId": "896e5fa6-2521-42ba-a2f4-56d06d808930",
+      "yt_publication": "4fad4b2e-2c62-4059-8a22-a2510dc7ee88",
+      "status": "pending"
+    },
+    {
+      "item": "f17_freetime",
+      "air": "2026-12-17 06:30",
+      "postId": "8a728336-b7be-4233-b11f-b48177abe365",
+      "yt_publication": "2c200d44-f791-4889-8b71-963198dfb464",
+      "status": "pending"
+    },
+    {
+      "item": "r35_wifi",
+      "air": "2026-12-17 19:30",
+      "postId": "919aaba4-6160-4d23-94d1-26c3ba0a50e1",
+      "yt_publication": "aa1c9904-f09a-445a-9965-f44b2bbc1904",
+      "status": "pending"
+    },
+    {
+      "item": "ep34",
+      "air": "2026-12-17 19:30",
+      "postId": "88d58bc4-2139-49f5-92f4-6af53c03aa36",
+      "yt_publication": "b37d3160-5f68-41ef-a1f6-2a731e25c684",
+      "status": "pending"
+    },
+    {
+      "item": "f18_travel",
+      "air": "2026-12-18 06:30",
+      "postId": "125c392f-69a5-403c-be75-beac78416e84",
+      "yt_publication": "88a78ef7-e092-4b9d-97c0-bfc9a7da089d",
+      "status": "pending"
+    },
+    {
+      "item": "r36_gym",
+      "air": "2026-12-18 19:30",
+      "postId": "d7b77705-2bb8-4244-8a97-7249af07d61a",
+      "yt_publication": "c5bd13b9-6fb0-42ad-8e82-ebff9dbfc558",
+      "status": "pending"
+    },
+    {
+      "item": "ep35",
+      "air": "2026-12-18 19:30",
+      "postId": "0c444842-5ad8-4475-b454-89f75497dec5",
+      "yt_publication": "993a77e8-b14a-4a62-a3b2-4112744a5d72",
+      "status": "pending"
+    },
+    {
+      "item": "f19_health",
+      "air": "2026-12-19 06:30",
+      "postId": "3aca1968-f2fc-4266-b588-8a30a673056a",
+      "yt_publication": "777c2c79-d80b-4a17-919a-83328126bcfd",
+      "status": "pending"
+    },
+    {
+      "item": "r37_dog",
+      "air": "2026-12-19 19:30",
+      "postId": "20eeb2a5-a4c5-439a-816c-0fb672b8086e",
+      "yt_publication": "13865e2d-6a7f-4dba-90d5-0aa4033c2e79",
+      "status": "pending"
+    },
+    {
+      "item": "ep36",
+      "air": "2026-12-19 19:30",
+      "postId": "bbe87782-52b0-495a-8d04-75c2c608a4b8",
+      "yt_publication": "5ad5b631-fc76-4b0d-a55d-f6e9a3fc88a6",
+      "status": "pending"
+    },
+    {
+      "item": "f20_people",
+      "air": "2026-12-20 06:30",
+      "postId": "ad932f7b-db26-477f-8fd7-720d9c3fe297",
+      "yt_publication": "3ce6dd40-393b-478e-b48e-3cd10fe885b5",
+      "status": "pending"
+    },
+    {
+      "item": "r38_heater",
+      "air": "2026-12-20 19:30",
+      "postId": "3c0fee4f-d7e3-4d30-b94d-816a3ab21dfa",
+      "yt_publication": "d2019de8-a516-4cc5-8a9b-74ca7fe6c042",
+      "status": "pending"
+    },
+    {
+      "item": "ep37",
+      "air": "2026-12-20 19:30",
+      "postId": "98e0c997-3aca-4593-aee6-b82f747bd086",
+      "yt_publication": "87b5d3ce-eb8d-463a-88e4-e0ab34a7c795",
+      "status": "pending"
+    }
+  ]
 }
