@@ -1,6 +1,6 @@
 import sys, subprocess
 from PIL import Image
-BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA"),"17":("#7FD4FF","#BDEBFF"),"18":("#B9A8FF","#E3DCFF"),"19":("#FFD23F","#FFF0A8"),"20":("#FF9ED4","#FFD6EE"),"21":("#8EE3A8","#CFF5DA"),"22":("#FFB36B","#FFE3C2"),"23":("#7FD4FF","#BDEBFF"),"24":("#FFB36B","#FFE3C2"),"25":("#FFD23F","#FFF0A8"),"26":("#7FD4FF","#BDEBFF"),"27":("#8EE3A8","#CFF5DA"),"28":("#B9A8FF","#E3DCFF"),"29":("#FF9ED4","#FFD6EE"),"30":("#FFB36B","#FFE3C2"),"31":("#FFD23F","#FFF0A8"),"32":("#7FD4FF","#BDEBFF"),"33":("#8EE3A8","#CFF5DA"),"34":("#FF9ED4","#FFD6EE"),"35":("#B9A8FF","#E3DCFF"),"36":("#FF9ED4","#FFD6EE"),"37":("#7FD4FF","#BDEBFF")}
+BG={"1":("#7FD4FF","#BDEBFF"),"2":("#FFD23F","#FFF0A8"),"3":("#FFB36B","#FFE3C2"),"4":("#8EE3A8","#CFF5DA"),"5":("#B9A8FF","#E3DCFF"),"6":("#FF9ED4","#FFD6EE"),"7":("#7FD4FF","#BDEBFF"),"8":("#8EE3A8","#CFF5DA"),"9":("#FFB36B","#FFE3C2"),"10":("#FFD23F","#FFF0A8"),"11":("#B9A8FF","#E3DCFF"),"12":("#8EE3A8","#CFF5DA"),"13":("#FF9ED4","#FFD6EE"),"14":("#7FD4FF","#BDEBFF"),"15":("#FFB36B","#FFE3C2"),"16":("#8EE3A8","#CFF5DA"),"17":("#7FD4FF","#BDEBFF"),"18":("#B9A8FF","#E3DCFF"),"19":("#FFD23F","#FFF0A8"),"20":("#FF9ED4","#FFD6EE"),"21":("#8EE3A8","#CFF5DA"),"22":("#FFB36B","#FFE3C2"),"23":("#7FD4FF","#BDEBFF"),"24":("#FFB36B","#FFE3C2"),"25":("#FFD23F","#FFF0A8"),"26":("#7FD4FF","#BDEBFF"),"27":("#8EE3A8","#CFF5DA"),"28":("#B9A8FF","#E3DCFF"),"29":("#FF9ED4","#FFD6EE"),"30":("#FFB36B","#FFE3C2"),"31":("#FFD23F","#FFF0A8"),"32":("#7FD4FF","#BDEBFF"),"33":("#8EE3A8","#CFF5DA"),"34":("#FF9ED4","#FFD6EE"),"35":("#B9A8FF","#E3DCFF"),"36":("#FF9ED4","#FFD6EE"),"37":("#7FD4FF","#BDEBFF"),"38":("#FF9ED4","#FFD6EE"),"39":("#FFD23F","#FFF0A8"),"40":("#8EE3A8","#CFF5DA"),"41":("#B9A8FF","#E3DCFF"),"42":("#7FD4FF","#BDEBFF"),"43":("#FFB36B","#FFE3C2"),"44":("#FF9ED4","#FFD6EE")}
 EPS = {
  "1": ("TRAVEL", "ENGLISH", "✈️", "Airport to hotel 🧳", "Where is gate 12?", "point"),
  "2": ("15 MIN", "A DAY", "⏱️", "The habit that works 🔥", "Just 15 minutes!", "yay"),
@@ -39,6 +39,13 @@ EPS = {
  "35": ("STUDY", "ENGLISH", "📚", "School, exams, habits 🎓", "I'm stuck!", "think"),
  "36": ("SHOP", "ROLEPLAY", "🎁", "Speak as the customer 🛍️", "I'm just looking!", "yay"),
  "37": ("SHADOW", "WITH ME 3", "🎧", "3 everyday stories 🗣️", "Repeat after me!", "listen"),
+ "38": ("HOLIDAY", "ENGLISH", "🎉", "Plans, food, good wishes 💌", "Same to you!", "yay"),
+ "39": ("FIRST DAY", "AT WORK", "💼", "Meet the team, ask for help 🤝", "Welcome aboard!", "wave"),
+ "40": ("TALK ABOUT", "PETS", "🐾", "Care, habits, the vet 🐶", "She's so playful!", "speak"),
+ "41": ("MUSIC", "TALK", "🎵", "Taste, habits, concerts 🎤", "It's so catchy!", "listen"),
+ "42": ("SLEEP", "ENGLISH", "😴", "Bedtime, mornings, rest 🌙", "I overslept!", "oops"),
+ "43": ("CITY", "SURVIVAL 2", "🗺️", "6 new stops · speaking game 🎮", "Any tickets left?", "point"),
+ "44": ("YOUR YEAR", "IN ENGLISH", "📖", "Tell your story, then shadow 🎧", "What a year!", "think"),
 }
 import sys
 ONLY = sys.argv[1:] or list(EPS)

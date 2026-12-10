@@ -95,3 +95,16 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
   | Sun 20 | People and feelings | Recap quiz + odd one out | r38 broken heater (Home) | Ep37 Shadow With Me 3 |
 - Grammar ladder done: present perfect (5), present simple (1), present continuous (2). Next: 3 past simple, 4 past continuous.
 - Next "Say it like a native" (even week, week of 21/12): WORK situation.
+- Week 21/12 to 27/12 (themes rotate day by day). Words: see podcast/fivewords_spec.py w1221 to w1227.
+  | Day | 06:30 five words | 12:30 photo | 19:30 skit | Podcast |
+  |---|---|---|---|---|
+  | Mon 21 | Work | Spot the words pharmacy (Health) | r39 exchange a gift (Shopping) | Ep38 holidays and celebrations (People) |
+  | Tue 22 | Nature and weather | Grammar past simple (Free time) | r40 calling in sick (Work) | Ep39 first day at a new job (Work) |
+  | Wed 23 | Tech (phone) | Opposites in pictures (Home) | r41 a gift you don't love (People) | Ep40 pets (Home) |
+  | Thu 24 | Home | Spot the words winter park (Nature) | r42 work party small talk (Work) | Ep41 music (Free time) |
+  | Fri 25 | Food | Grammar past continuous (Free time) | r43 someone fell on ice (Health) | Ep42 sleep and rest (Health) |
+  | Sat 26 | Shopping and money | Say it like a native: asking for help at work | r44 ask for a photo (Travel) | Ep43 City Survival 2 (City) |
+  | Sun 27 | Celebrations (People) | Recap quiz + odd one out | r45 running late (Free time) | Ep44 look back on your year (People) |
+- Grammar ladder done: past simple (3), past continuous (4). Next: 6 will vs going to, 7 can / could (5 is done).
+- Photo formats used: Wed laptop parts (16/12), opposites (23/12). Next Wed: what's inside. Next "Say it like a native" (odd week, week of 28/12): daily life.
+- Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park.

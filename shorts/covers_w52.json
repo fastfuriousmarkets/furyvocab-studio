@@ -1,0 +1,16 @@
+{
+"w1221_work":{"bg":"pink","a":"SAY IT AT","b":"WORK? 💼","sub":"5 work words","pose":"think","size":140,"props":[["🤝",90,1150,170],["📄",820,1180,150]]},
+"w1222_nature":{"bg":"blue","a":"WINTER","b":"TEST! 🌨️","sub":"5 weather words","pose":"point","size":150,"props":[["❄️",90,1150,170],["🐺",820,1180,150]]},
+"w1223_tech":{"bg":"green","a":"YOU SAY IT","b":"WRONG! 📱","sub":"5 phone words","pose":"oops","size":140,"props":[["📱",90,1150,170],["🔒",820,1180,150]]},
+"w1224_home":{"bg":"orange","a":"CAN YOU SAY","b":"IRON? 🏠","sub":"5 home words","pose":"think","size":130,"props":[["🛋️",90,1150,170],["🕯️",820,1180,150]]},
+"w1225_food":{"bg":"yellow","a":"SILENT G?!","b":"TRY IT 🍫","sub":"5 sweet and party foods","pose":"oops","size":140,"props":[["🍫",90,1150,170],["🍨",820,1180,150]]},
+"w1226_money":{"bg":"green","a":"MONEY","b":"TEST! 💰","sub":"5 money words","pose":"point","size":150,"props":[["💰",90,1150,170],["💱",820,1180,150]]},
+"w1227_party":{"bg":"pink","a":"PARTY","b":"WORDS 🥂","sub":"Say all 5 right","pose":"yay","size":150,"props":[["🎊",90,1150,170],["💐",820,1180,150]]},
+"r39_gift_return":{"bg":"yellow","a":"WRONG SIZE","b":"GIFT? 🎁","sub":"Return it politely","pose":"point","size":130,"props":[["🎁",90,1150,170],["🛍️",820,1180,150]]},
+"r40_sick":{"bg":"blue","a":"TOO SICK","b":"FOR WORK? 🤒","sub":"Say it like this","pose":"warn","size":125,"props":[["🤒",90,1150,170],["🏢",820,1180,150]]},
+"r41_present":{"bg":"pink","a":"DON'T LIKE","b":"THE GIFT? 😬","sub":"Be kind, be honest","pose":"think","size":125,"props":[["🎁",90,1150,170],["🧣",820,1180,150]]},
+"r42_workparty":{"bg":"orange","a":"WORK PARTY","b":"SILENCE? 🥳","sub":"Small talk that works","pose":"oops","size":125,"props":[["🥳",90,1150,170],["🥤",820,1180,150]]},
+"r43_slip":{"bg":"blue","a":"SOMEONE","b":"FELL! 🧊","sub":"Don't just laugh","pose":"warn","size":145,"props":[["🧊",90,1150,170],["🩹",820,1180,150]]},
+"r44_photo":{"bg":"green","a":"NEED A","b":"PHOTO? 📸","sub":"Ask a stranger politely","pose":"point","size":150,"props":[["📸",90,1150,170],["🎄",820,1180,150]]},
+"r45_running":{"bg":"yellow","a":"I COME","b":"LATE? ⌚","sub":"Say this instead","pose":"oops","size":150,"props":[["⌚",90,1150,170],["🚶",820,1180,150]]}
+}

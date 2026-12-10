@@ -299,3 +299,63 @@ FIVE.update({
   ("en · thu · SI · as · tic", "enthusiastic", "/ɪnˌθuːziˈæstɪk/", "stress on AS: in · thoo · zee · AS · tik", "very excited and interested", "The whole team is *enthusiastic* about it.", "🤩", "🎉", "yay", "Stress the as part. The whole team is enthusiastic about it."),
 ]),
 })
+
+# Week 21 to 27 Dec 2026 (themes rotate day by day)
+FIVE.update({
+"w1221_work": _five("Work words 💼", "Your new colleagues hear these five work words wrong. Can you get five out of five?",
+  "How many did you get right? Comment your score. Practice work English with real audio on our website.", ("#F1E8FF", "#FBF7FF", "#E2C9A8"), [
+  ("col · LEAGUE", "colleague", "/ˈkɑːliːɡ/", "stress on 1: KAH · leeg", "a person you work with", "My *colleague* sits next to me.", "🤝", "🖥️", "point", "Stress the first part. My colleague sits next to me."),
+  ("CA · rrier", "career", "/kəˈrɪr/", "stress on 2: kuh · REER", "your working life over many years", "She wants a *career* in design.", "🎨", "📈", "speak", "Stress the end. She wants a career in design."),
+  ("en · TRE · preneur", "entrepreneur", "/ˌɑːntrəprəˈnɝː/", "AHN · truh · pruh · NUR", "a person who starts a business", "My uncle is an *entrepreneur*.", "🚀", "💡", "yay", "It starts with ahn. My uncle is an entrepreneur."),
+  ("re · SUME (start again)", "résumé", "/ˈrezəmeɪ/", "3 parts: REZ · uh · may", "a paper about your work history", "Please send me your *résumé*.", "📄", "📬", "warn", "It ends like the month May. Please send me your résumé."),
+  ("HEER · archy", "hierarchy", "/ˈhaɪərɑːrki/", "starts like HIGH: HAI · er · ar · kee", "the order of levels in a company", "Our *hierarchy* is very simple.", "🪜", "🏢", "think", "It starts like high. Our hierarchy is very simple."),
+]),
+"w1222_nature": _five("Weather and nature 🌨️", "You say these five nature words wrong. Can you pass the winter test?",
+  "How many did you get right? Write your score. Practice every English sound on our website.", ("#E2F3FF", "#F5FBFF", "#CFD8E3"), [
+  ("DROT", "drought", "/draʊt/", "silent GH: DROUT", "a long time with no rain", "The *drought* hurt the farmers.", "☀️", "🌾", "oops", "It rhymes with out. The drought hurt the farmers."),
+  ("tem · per · A · ture", "temperature", "/ˈtemprətʃər/", "3 parts: TEM · pruh · cher", "how hot or cold it is", "The *temperature* is dropping tonight.", "🌡️", "🌙", "point", "Most people say three parts. The temperature is dropping tonight."),
+  ("MEE · dow", "meadow", "/ˈmedoʊ/", "short E: MEH · doh", "a field of grass and flowers", "Sheep sleep in the *meadow*.", "🌼", "🐑", "yay", "The E is short. Sheep sleep in the meadow."),
+  ("WOOL · fuh", "wolf", "/wʊlf/", "1 part: WOOLF", "a wild animal like a big dog", "We heard a *wolf* last night.", "🐺", "🌕", "listen", "Keep it to one part. We heard a wolf last night."),
+  ("hu · RRI · cane", "hurricane", "/ˈhɝːəkeɪn/", "stress on 1: HUR · uh · kayn", "a very strong storm", "The *hurricane* is moving north.", "🌀", "🌊", "warn", "Stress the first part. The hurricane is moving north."),
+]),
+"w1223_tech": _five("Phone words 📱", "You use your phone daily but can you say these five words?",
+  "How many did you get right? Tell me in the comments. Hear every word with real audio on our website.", ("#E9F4FF", "#F7FBFF", "#CFD8E3"), [
+  ("i · MAGE (like page)", "image", "/ˈɪmɪdʒ/", "2 parts: IM · ij", "a picture", "Can you send me that *image*?", "🖼️", "📤", "point", "The end sounds like ij. Can you send me that image?"),
+  ("DE · vice", "device", "/dɪˈvaɪs/", "stress on 2: dih · VAIS", "a phone, tablet or other machine", "Please charge your *device*.", "📱", "🔋", "speak", "Stress the end. Please charge your device."),
+  ("MEH · meh", "meme", "/miːm/", "1 part: MEEM", "a funny picture people share", "He sent me a cat *meme*.", "🐱", "😂", "yay", "It rhymes with team. He sent me a cat meme."),
+  ("mo · BILE (like smile)", "mobile", "/ˈmoʊbəl/", "US: MOH · bul (UK: MOH · bile)", "a phone you can carry", "My *mobile* data is gone.", "📶", "😱", "oops", "In American English it ends like bull. My mobile data is gone."),
+  ("PRI · vacy (like sit)", "privacy", "/ˈpraɪvəsi/", "US: PRAI · vuh · see (UK also PRIV)", "keeping your information safe", "Check your *privacy* settings.", "🔒", "⚙️", "warn", "In American English it starts with pry. Check your privacy settings."),
+]),
+"w1224_home": _five("Cozy home words 🏠", "Five words from your own home that sound strange in English. Ready?",
+  "How many did you get right? Comment your score. Practice every English sound on our website.", ("#FFE9F4", "#FFF7FB", "#E8D3BE"), [
+  ("AI · ron", "iron", "/ˈaɪərn/", "say it like I · urn", "a hot tool that makes clothes flat", "Careful, the *iron* is still hot.", "👔", "🔥", "warn", "The R comes after the vowel. Careful, the iron is still hot."),
+  ("va · cu · um (3 slow parts)", "vacuum", "/ˈvækjuːm/", "2 parts: VAK · yoom", "a machine that cleans the floor", "I need to *vacuum* the carpet.", "🧹", "✨", "point", "Just two parts. I need to vacuum the carpet."),
+  ("fur · NI · ture", "furniture", "/ˈfɝːnɪtʃər/", "stress on 1: FUR · nih · cher", "tables, chairs and beds", "We bought new *furniture*.", "🛋️", "🪑", "yay", "Stress the first part. We bought new furniture."),
+  ("SHIM · ney", "chimney", "/ˈtʃɪmni/", "CH like cheese: CHIM · nee", "the pipe that takes smoke out", "Smoke is rising from the *chimney*.", "🏡", "💨", "think", "It starts like cheese. Smoke is rising from the chimney."),
+  ("ma · TRESS", "mattress", "/ˈmætrəs/", "stress on 1: MAT · rus", "the soft part of a bed", "This *mattress* is so comfortable.", "🛏️", "😴", "speak", "Stress the first part. This mattress is so comfortable."),
+]),
+"w1225_food": _five("Sweet and party food 🍫", "Five tasty words people say wrong at the table. How many can you say?",
+  "How many did you get right? Write your score. Practice every English sound with real audio on our website.", ("#FFF4D6", "#FFFBEF", "#E8D3BE"), [
+  ("CHO · co · late (3 parts)", "chocolate", "/ˈtʃɔːklət/", "2 parts: CHAWK · lut", "a sweet brown food", "Hot *chocolate* is perfect tonight.", "🍫", "☕", "yay", "Most people say two parts. Hot chocolate is perfect tonight."),
+  ("GUH · notchy", "gnocchi", "/ˈnjoʊki/", "silent G: NYOH · kee", "small soft pasta made with potato", "I'll have the *gnocchi*, please.", "🍝", "🥔", "speak", "The G is silent. I'll have the gnocchi, please."),
+  ("kwi · NO · a", "quinoa", "/ˈkiːnwɑː/", "2 parts: KEEN · wah", "a small healthy seed you cook", "This salad has *quinoa* in it.", "🥗", "🌱", "point", "Say keen wah. This salad has quinoa in it."),
+  ("pis · TA · kee · o", "pistachio", "/pɪˈstæʃioʊ/", "SH sound: pih · STASH · ee · oh", "a small green nut", "One scoop of *pistachio*, please.", "🍨", "🥜", "think", "It has a sh sound. One scoop of pistachio, please."),
+  ("ca · RA · mel", "caramel", "/ˈkærəməl/", "stress on 1: KAIR · uh · mul", "cooked sugar, soft and golden", "I love *caramel* on popcorn.", "🍮", "🍿", "yay", "Stress the first part. I love caramel on popcorn."),
+]),
+"w1226_money": _five("Money words 💰", "Before you talk about money, check these five words. Can you score five?",
+  "How many did you get right? Comment below. Practice every English sound on our website.", ("#E6FFF4", "#F6FFFB", "#CFE7DC"), [
+  ("BU · get", "budget", "/ˈbʌdʒɪt/", "2 parts: BUJ · it", "a plan for your money", "We have a small *budget*.", "📋", "🪙", "point", "The middle sounds like J. We have a small budget."),
+  ("DEH · po · sit", "deposit", "/dɪˈpɑːzɪt/", "stress on 2: dih · PAH · zit", "money you pay first", "I paid a *deposit* for the room.", "🔑", "💵", "speak", "Stress the middle. I paid a deposit for the room."),
+  ("fi · NANS (like fin)", "finance", "/ˈfaɪnæns/", "starts like fine: FAI · nans", "the work of managing money", "My sister works in *finance*.", "🏦", "📊", "yay", "It starts like fine. My sister works in finance."),
+  ("E · co · NO · my", "economy", "/ɪˈkɑːnəmi/", "stress on CON: ih · KAH · nuh · mee", "the money system of a country", "The local *economy* is growing.", "🏭", "📈", "think", "Stress the con part. The local economy is growing."),
+  ("COO · rrency", "currency", "/ˈkɝːənsi/", "like fur: KUR · un · see", "the money a country uses", "What *currency* do they use there?", "💱", "🌍", "warn", "The first part rhymes with fur. What currency do they use there?"),
+]),
+"w1227_party": _five("Celebration words 🥂", "Going to a party? Say these five celebration words first.",
+  "How many did you get right? Tell me in the comments. Practice speaking every day on our website.", ("#FFE9F4", "#FFF7FB", "#E8D3BE"), [
+  ("CHAM · pag · ne", "champagne", "/ʃæmˈpeɪn/", "silent G: sham · PAYN", "a sparkling wine for big days", "They opened a bottle of *champagne*.", "🍾", "🥂", "yay", "It starts with sh. They opened a bottle of champagne."),
+  ("BOW · quet", "bouquet", "/boʊˈkeɪ/", "silent T: boh · KAY", "a bunch of flowers", "She held a lovely *bouquet*.", "💐", "🎀", "speak", "The T is silent. She held a lovely bouquet."),
+  ("ANNI · VER · sa · ry (4 stresses)", "anniversary", "/ˌænɪˈvɝːsəri/", "stress on VER: an · ih · VUR · suh · ree", "the same date each year", "Happy *anniversary* to you both!", "💍", "🎂", "point", "Stress the ver part. Happy anniversary to you both!"),
+  ("MIS · TLE · toe (T spoken)", "mistletoe", "/ˈmɪsəltoʊ/", "silent T: MIS · ul · toh", "a green plant hung in winter", "Look, there's *mistletoe* above you.", "🌿", "😳", "oops", "The first T is silent. Look, there's mistletoe above you."),
+  ("ce · RE · mony", "ceremony", "/ˈserəmoʊni/", "stress on 1: SAIR · uh · moh · nee", "a formal special event", "The *ceremony* starts at noon.", "🎊", "🕛", "think", "Stress the first part. The ceremony starts at noon."),
+]),
+})
