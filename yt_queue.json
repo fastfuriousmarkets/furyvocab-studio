@@ -1,5 +1,5 @@
 {
- "note": "YouTube destinations Joy already approved, waiting only for vidIQ's free limit of 3 YouTube uploads per day (resets 08:00 UTC = 15:00 GMT+7). Publish the first 3 with status pending, oldest air date first, using vidiq_social_post_draft_get for the current revision and publicationIds=[yt_publication]. Mark done with the date.",
+ "note": "Shared YouTube queue for all 3 channels (vidIQ free plan: 3 uploads per day). Each run sends the 3 pending items with the lowest prio number (1 podcast/long, 2 chart Global, 3 Global shorts and memes, 4 Shorts), earliest air first; items whose air time has passed become expired.",
  "queue": [
   {
    "item": "r25_allergy",
@@ -7,7 +7,8 @@
    "postId": "404d5b25-4af6-4f5e-a8c7-e8aa87b86ca2",
    "yt_publication": "8fcaae11-a695-422c-b5a8-bf5a3b79d271",
    "status": "done",
-   "sent": "2026-11-26"
+   "sent": "2026-11-26",
+   "channel": "FuryVocab"
   },
   {
    "item": "ep24",
@@ -15,7 +16,8 @@
    "postId": "8845d146-3afc-4a15-87dd-f49a56d6c239",
    "yt_publication": "db91d3bd-aa4a-448a-9f27-2e15304723a2",
    "status": "done",
-   "sent": "2026-11-26"
+   "sent": "2026-11-26",
+   "channel": "FuryVocab"
   },
   {
    "item": "r26_togo",
@@ -23,7 +25,8 @@
    "postId": "d77648bc-4c0b-4f2d-9638-ff88cb642c48",
    "yt_publication": "6d62b15c-8934-4736-a1ea-1df62af5a11b",
    "status": "done",
-   "sent": "2026-11-26"
+   "sent": "2026-11-26",
+   "channel": "FuryVocab"
   },
   {
    "item": "ep25",
@@ -31,7 +34,8 @@
    "postId": "0768fe83-9e1d-4618-adfd-84eb0ae2d861",
    "yt_publication": "d49fab55-3ea5-4236-bfed-8b96939b5926",
    "status": "done",
-   "sent": "2026-12-03"
+   "sent": "2026-12-03",
+   "channel": "FuryVocab"
   },
   {
    "item": "r27_stuffed",
@@ -39,7 +43,8 @@
    "postId": "d8b1443e-4a39-43a0-aa43-68e54572db1f",
    "yt_publication": "53267dfa-fafa-430d-b7c9-1543f181518b",
    "status": "done",
-   "sent": "2026-12-03"
+   "sent": "2026-12-03",
+   "channel": "FuryVocab"
   },
   {
    "item": "ep26",
@@ -47,14 +52,16 @@
    "postId": "9658ab0e-f872-43d4-ae6f-8e1db4c9df9a",
    "yt_publication": "f8a943da-131c-497a-841b-a564281404d7",
    "status": "done",
-   "sent": "2026-12-03"
+   "sent": "2026-12-03",
+   "channel": "FuryVocab"
   },
   {
    "item": "f10_drinks",
    "air": "2026-12-10 06:30",
    "postId": "a489c6d9-fa85-40d5-9906-48d7f4486b87",
    "yt_publication": "be296533-c9cd-4b19-99ff-f25ce49a67e6",
-   "status": "pending"
+   "status": "expired",
+   "channel": "FuryVocab"
   },
   {
    "item": "r28_menu",
@@ -62,7 +69,8 @@
    "postId": "7fdb94f8-bf5d-46ae-bfa6-7e0fb370a600",
    "yt_publication": "f896d31e-1b40-4c9c-a173-ad3918544882",
    "status": "done",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "channel": "FuryVocab"
   },
   {
    "item": "ep27",
@@ -70,14 +78,16 @@
    "postId": "2afbef67-be6c-4a43-b059-3f2f3e535c27",
    "yt_publication": "73563e2b-1b0b-4e30-8acc-12cc241f02ad",
    "status": "done",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "channel": "FuryVocab"
   },
   {
    "item": "f11_spices",
    "air": "2026-12-11 06:30",
    "postId": "3e6ee12d-12a2-4fb5-8ef9-77f0e53d17d2",
    "yt_publication": "fc99dd47-afcc-48f1-9902-6aecd8e7d301",
-   "status": "pending"
+   "status": "expired",
+   "channel": "FuryVocab"
   },
   {
    "item": "r29_lunch",
@@ -85,350 +95,798 @@
    "postId": "7f01fa9b-b137-475f-b488-cf30c51a03b4",
    "yt_publication": "e8d2c0e6-b00e-4a46-8f56-6b33378f4219",
    "status": "done",
-   "sent": "2026-12-11"
+   "sent": "2026-12-11",
+   "channel": "FuryVocab"
   },
   {
    "item": "ep28",
    "air": "2026-12-11 19:30",
    "postId": "72696db2-89ee-4e2c-b1b3-9ac20b7c4011",
    "yt_publication": "8866340c-326c-433e-a24e-33b04d787175",
-   "status": "pending"
+   "status": "expired",
+   "channel": "FuryVocab"
   },
   {
    "item": "f12_bakery",
    "air": "2026-12-12 06:30",
    "postId": "aba85e5a-2323-48aa-b1d7-c015b22a8d85",
    "yt_publication": "ccb79323-7c31-41be-a0ed-d073dc36af3a",
-   "status": "pending"
+   "status": "expired",
+   "channel": "FuryVocab"
   },
   {
    "item": "r30_delivery",
    "air": "2026-12-12 19:30",
    "postId": "d0bf9c1a-6f94-4c73-9100-b58b7cf130a2",
    "yt_publication": "7e2cc8eb-5a38-4c7e-ae91-3fd29c4e7237",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep29",
    "air": "2026-12-12 19:30",
    "postId": "a174269c-042e-4427-af6d-cdec66b789bf",
    "yt_publication": "d5b6f255-95dd-4f3c-aec3-0913ef8b74e1",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_toi-034",
+   "air": "2026-12-12 19:30",
+   "postId": "8ff9b9dd-3ee7-41eb-8ac0-487fcd44acfe",
+   "yt_publication": "91ea8934-2dd3-4de1-8166-35279d3efb58",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en-034",
+   "air": "2026-12-12 21:00",
+   "postId": "1cbb99a4-6aa9-4993-8ddb-2fd1d468a7f0",
+   "yt_publication": "f97659f6-ecd1-406c-801e-1cce9e6daeb1",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "f13_taste",
    "air": "2026-12-13 06:30",
    "postId": "ba2ea3c9-0306-410e-9acc-e7c06cca541f",
    "yt_publication": "8ee0d750-90ad-4067-9c19-21d6aa40ee97",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang-035",
+   "air": "2026-12-13 07:00",
+   "postId": "990468a5-2d7e-4997-bdc7-85201cf6b18c",
+   "yt_publication": "4d47b282-848d-4c90-a61a-10c531f5fb49",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r31_compliment",
    "air": "2026-12-13 19:30",
    "postId": "112b7ab2-885c-4930-b8f6-47b63cc577d8",
    "yt_publication": "36bd5a92-8cca-41c9-aecf-21f0b47a57ed",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep30",
    "air": "2026-12-13 19:30",
    "postId": "d019fd19-0738-47de-946d-0f9fc3f68fab",
    "yt_publication": "e647eb17-cdd3-4308-9a78-dc4914a3cef4",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_en-035",
+   "air": "2026-12-13 21:00",
+   "postId": "77864516-2a45-4bbe-8bbb-f2efa50f8a22",
+   "yt_publication": "69e1cd41-6146-4ca1-afe4-9441d2ac907d",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "f14_school",
    "air": "2026-12-14 06:30",
    "postId": "fcbe77bf-ac8d-4ae7-904f-258c4f5202d8",
    "yt_publication": "588f0548-45ce-4735-8839-e25dd2b2f142",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang036",
+   "air": "2026-12-14 07:00",
+   "postId": "50f25279-c1ad-4742-b418-66fa88a4e0e6",
+   "yt_publication": "03d15c61-29fe-40c1-a80e-7977857551da",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r32_raise",
    "air": "2026-12-14 19:30",
    "postId": "d110e3dc-81cf-4187-bbc4-a2ecffe8abb0",
    "yt_publication": "f50f4da7-6e50-4d87-8561-7c1b58b3c94e",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep31",
    "air": "2026-12-14 19:30",
    "postId": "5ae4e36d-c62b-4c85-b97d-5a55c33e729e",
    "yt_publication": "64b35955-15e4-4b45-8e9a-1be0f3418966",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_toi036",
+   "air": "2026-12-14 19:30",
+   "postId": "ac57f410-7d27-4c82-84c0-9e3154be10ca",
+   "yt_publication": "f40e239f-771d-49d5-971e-4221814ba977",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_pod08",
+   "air": "2026-12-14 20:00",
+   "postId": "3fa39598-5f32-4eec-95d4-74da2337a0be",
+   "yt_publication": "14bdc9e1-9051-4dca-8b62-39280381e5b5",
+   "status": "pending",
+   "prio": 1,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en036",
+   "air": "2026-12-14 21:00",
+   "postId": "9ace5155-17f2-4c6d-8b77-3e276bbb156a",
+   "yt_publication": "c7b9f7e0-e3ff-4e16-837e-2aea3c484fb4",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+  },
+  {
+   "item": "FM_pod08en",
+   "air": "2026-12-14 21:00",
+   "postId": "fbf991ab-b32e-4f17-988c-0321cd4a71e3",
+   "yt_publication": "65ab3752-f982-45a9-bf19-54fa10aca2e0",
+   "status": "pending",
+   "prio": 1,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "f15_shopping",
    "air": "2026-12-15 06:30",
    "postId": "89475fc7-a613-44a8-8000-75c497535cb1",
    "yt_publication": "6ad625ed-8905-4204-838f-35680d77de4a",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang037",
+   "air": "2026-12-15 07:00",
+   "postId": "a2b5b868-1ba1-4e88-ab6a-c9dc60f42551",
+   "yt_publication": "7d975920-6558-46fd-8586-93e297aea83f",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_meme04",
+   "air": "2026-12-15 12:00",
+   "postId": "744ab765-ca4b-4783-9986-ea6594d6cae6",
+   "yt_publication": "d3b8474e-34f1-49fd-8fcd-98300def7b0a",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r33_bus",
    "air": "2026-12-15 19:30",
    "postId": "e123e013-888c-483b-a9b1-add764d93ff2",
    "yt_publication": "de6b3aea-e0b1-4a84-9ad1-9976c0dfa1e2",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep32",
    "air": "2026-12-15 19:30",
    "postId": "6d729f64-deb9-4ebb-87c7-3b207291c036",
    "yt_publication": "140c6a7a-2d9b-4c19-a4df-0d3dcc77d8cd",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_toi037",
+   "air": "2026-12-15 19:30",
+   "postId": "7c41b1a3-2a37-4414-8c78-e79c351783a6",
+   "yt_publication": "e5b0dcfe-29f6-4301-8dc0-dc39a486b287",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en037",
+   "air": "2026-12-15 21:00",
+   "postId": "0de75883-74b2-4012-ba2f-21f70721cab2",
+   "yt_publication": "4d52ea6b-0d51-4f4e-942a-0abda63107c5",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+  },
+  {
+   "item": "FM_meme04en",
+   "air": "2026-12-16 01:00",
+   "postId": "62706ed8-41ec-48a5-9f49-a833b434c377",
+   "yt_publication": "72fd3397-84fd-436d-b011-ed6cb9b31d4f",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "f16_transport",
    "air": "2026-12-16 06:30",
    "postId": "f0679c58-8291-4706-a827-27a2f033b6e9",
    "yt_publication": "a1c59a0b-cbaf-4d38-85e1-d76271bf5e6e",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang038",
+   "air": "2026-12-16 07:00",
+   "postId": "e9a7715e-d0eb-47fa-a882-1def16db6e49",
+   "yt_publication": "d2590463-e838-46c4-9196-69045a96d58b",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r34_deadline",
    "air": "2026-12-16 19:30",
    "postId": "53e3bea0-fd8f-45c4-9451-cd90d3a78379",
    "yt_publication": "4398ab02-61d5-457f-af10-0053db3f869c",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep33",
    "air": "2026-12-16 19:30",
    "postId": "896e5fa6-2521-42ba-a2f4-56d06d808930",
    "yt_publication": "4fad4b2e-2c62-4059-8a22-a2510dc7ee88",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_toi038",
+   "air": "2026-12-16 19:30",
+   "postId": "d159eb06-b60e-41b8-ad40-c24fda5096a4",
+   "yt_publication": "360b9552-0eb3-47d7-a8f6-947768a066d4",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_pod09",
+   "air": "2026-12-16 20:00",
+   "postId": "6a0f0523-d62e-4af5-8c6c-1402c7c19e1d",
+   "yt_publication": "4f4949ad-3e58-49f6-afba-82abf7e102e1",
+   "status": "pending",
+   "prio": 1,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en038",
+   "air": "2026-12-16 21:00",
+   "postId": "addc85b8-f8fa-4c0e-a7ce-dbd8ed65f446",
+   "yt_publication": "d4204413-d585-4bc0-a79e-1e5df28f41c5",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "f17_freetime",
    "air": "2026-12-17 06:30",
    "postId": "8a728336-b7be-4233-b11f-b48177abe365",
    "yt_publication": "2c200d44-f791-4889-8b71-963198dfb464",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang039",
+   "air": "2026-12-17 07:00",
+   "postId": "a6b9e201-2934-4c1d-ad59-a98299925587",
+   "yt_publication": "879dc0d5-bfd6-4dd9-bc3b-d9be80d64e8e",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r35_wifi",
    "air": "2026-12-17 19:30",
    "postId": "919aaba4-6160-4d23-94d1-26c3ba0a50e1",
    "yt_publication": "aa1c9904-f09a-445a-9965-f44b2bbc1904",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep34",
    "air": "2026-12-17 19:30",
    "postId": "88d58bc4-2139-49f5-92f4-6af53c03aa36",
    "yt_publication": "b37d3160-5f68-41ef-a1f6-2a731e25c684",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_toi039",
+   "air": "2026-12-17 19:30",
+   "postId": "63a593a2-6122-4857-a434-dabab63e4359",
+   "yt_publication": "604a8fbd-04b6-489d-82a5-2a1f91e84fce",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en039",
+   "air": "2026-12-17 21:00",
+   "postId": "4108237c-9f13-4fcd-99ce-81d80c4bc26e",
+   "yt_publication": "f7eaf1e1-d083-4aac-a427-7bc951687c88",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "f18_travel",
    "air": "2026-12-18 06:30",
    "postId": "125c392f-69a5-403c-be75-beac78416e84",
    "yt_publication": "88a78ef7-e092-4b9d-97c0-bfc9a7da089d",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang040",
+   "air": "2026-12-18 07:00",
+   "postId": "616b442a-d00a-4aea-acd9-846c21d3ef84",
+   "yt_publication": "0d3f1b59-531a-4bfc-93a4-ac44b134bf52",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_meme05",
+   "air": "2026-12-18 12:00",
+   "postId": "3a035185-98c5-4ce5-b996-4841cd6bc9b4",
+   "yt_publication": "d9146a50-f479-4bbf-950e-d41919b8a548",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r36_gym",
    "air": "2026-12-18 19:30",
    "postId": "d7b77705-2bb8-4244-8a97-7249af07d61a",
    "yt_publication": "c5bd13b9-6fb0-42ad-8e82-ebff9dbfc558",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep35",
    "air": "2026-12-18 19:30",
    "postId": "0c444842-5ad8-4475-b454-89f75497dec5",
    "yt_publication": "993a77e8-b14a-4a62-a3b2-4112744a5d72",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_toi040",
+   "air": "2026-12-18 19:30",
+   "postId": "95034015-eccf-4df5-9228-6b56f2810125",
+   "yt_publication": "b52fd8d3-1a3b-4ae6-b2e9-2fc6dbecb572",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_pod10",
+   "air": "2026-12-18 20:00",
+   "postId": "56b59a44-c908-463e-a5b6-ebb04d5d7b62",
+   "yt_publication": "cddf6a4b-5def-4a52-b43d-70527cde11d6",
+   "status": "pending",
+   "prio": 1,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en040",
+   "air": "2026-12-18 21:00",
+   "postId": "ad269ec4-b3d7-4bc8-9e70-870af26d0621",
+   "yt_publication": "c1d1bcc7-dbb2-4576-bae5-84dfec0b6fff",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+  },
+  {
+   "item": "FM_meme05en",
+   "air": "2026-12-19 01:00",
+   "postId": "e5bb0787-5011-485f-b703-3180a4296c01",
+   "yt_publication": "6026abde-be21-465f-bfa9-e1d7084ac902",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+  },
+  {
+   "item": "chart_t02",
+   "air": "2026-12-19 03:00",
+   "postId": "efbc8b68-787c-41f8-a85f-ce071da99447",
+   "yt_publication": "10449125-6510-47e4-8f99-306ed7682d44",
+   "status": "pending",
+   "prio": 2,
+   "channel": "Fury Markets Global"
   },
   {
    "item": "f19_health",
    "air": "2026-12-19 06:30",
    "postId": "3aca1968-f2fc-4266-b588-8a30a673056a",
    "yt_publication": "777c2c79-d80b-4a17-919a-83328126bcfd",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang041",
+   "air": "2026-12-19 07:00",
+   "postId": "3330afa1-b359-49a8-9ed5-3799b311c9ae",
+   "yt_publication": "5a5d83f5-b294-45ff-9bcd-8d8f84d58693",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r37_dog",
    "air": "2026-12-19 19:30",
    "postId": "20eeb2a5-a4c5-439a-816c-0fb672b8086e",
    "yt_publication": "13865e2d-6a7f-4dba-90d5-0aa4033c2e79",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep36",
    "air": "2026-12-19 19:30",
    "postId": "bbe87782-52b0-495a-8d04-75c2c608a4b8",
    "yt_publication": "5ad5b631-fc76-4b0d-a55d-f6e9a3fc88a6",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_toi041",
+   "air": "2026-12-19 19:30",
+   "postId": "1f6e3a4a-d02a-4a2b-87a4-bd3f3e28e479",
+   "yt_publication": "de742af4-f737-4b97-8916-a1adf3e1d503",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en041",
+   "air": "2026-12-19 21:00",
+   "postId": "b2babf9c-6405-4589-a826-788177dbb680",
+   "yt_publication": "589568ee-eaaf-42e6-921f-97e20669883f",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "f20_people",
    "air": "2026-12-20 06:30",
    "postId": "ad932f7b-db26-477f-8fd7-720d9c3fe297",
    "yt_publication": "3ce6dd40-393b-478e-b48e-3cd10fe885b5",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
+  },
+  {
+   "item": "FM_sang042",
+   "air": "2026-12-20 07:00",
+   "postId": "609060c9-5727-429f-bd79-689a3507f5b8",
+   "yt_publication": "2026fdc1-29de-47eb-ae3f-025ecb1863e3",
+   "status": "pending",
+   "prio": 4,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
   {
    "item": "r38_heater",
    "air": "2026-12-20 19:30",
    "postId": "3c0fee4f-d7e3-4d30-b94d-816a3ab21dfa",
    "yt_publication": "d2019de8-a516-4cc5-8a9b-74ca7fe6c042",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep37",
    "air": "2026-12-20 19:30",
    "postId": "98e0c997-3aca-4593-aee6-b82f747bd086",
    "yt_publication": "87b5d3ce-eb8d-463a-88e4-e0ab34a7c795",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "FM_dai",
+   "air": "2026-12-20 19:30",
+   "postId": "fca94bbc-cac6-4b9b-9486-9de0f9e0eb6a",
+   "yt_publication": "2ead5c9c-f3c9-461a-b514-8776266bbb60",
+   "status": "pending",
+   "prio": 1,
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+  },
+  {
+   "item": "FM_en042",
+   "air": "2026-12-20 21:00",
+   "postId": "41e93514-4eb3-4bdf-a858-ddfb20b8fa07",
+   "yt_publication": "42ed0b69-f301-41a5-b775-efe787b1a176",
+   "status": "pending",
+   "prio": 3,
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
   {
    "item": "w1221_work",
    "air": "2026-12-21 06:30",
    "postId": "86a1f692-134b-41f5-ad13-d508c420bae5",
    "yt_publication": "9dac5e7e-7027-465b-a367-eeeb7e3a491d",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "r39_gift_return",
    "air": "2026-12-21 19:30",
    "postId": "90e824ab-9239-4950-923a-5ce7644a6e99",
    "yt_publication": "5424cc21-798d-4927-8309-4135ed3046b6",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep38",
    "air": "2026-12-21 19:30",
    "postId": "8afc17f2-2fd3-49cb-a25d-04c8e0e86552",
    "yt_publication": "7d1d7ee6-e08d-4d2d-91e1-55ac3ce0de13",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "chart_c11",
+   "air": "2026-12-22 03:00",
+   "postId": "0b727ec7-c666-4f15-80ba-5cabc8673738",
+   "yt_publication": "b6001122-ea0e-4f6f-a5bf-b6358e4b6ea1",
+   "status": "pending",
+   "prio": 2,
+   "channel": "Fury Markets Global"
   },
   {
    "item": "w1222_nature",
    "air": "2026-12-22 06:30",
    "postId": "97a9b50b-b4cd-4c3f-9594-4ce48f3bce7d",
    "yt_publication": "7f063d78-678f-4a31-a5d9-48e0ca248950",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "r40_sick",
    "air": "2026-12-22 19:30",
    "postId": "f48eaa54-d37c-4fe2-ab19-7786d0340e52",
    "yt_publication": "c4adacb5-e940-44f4-94bb-201edef674ba",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep39",
    "air": "2026-12-22 19:30",
    "postId": "0b5bd2f0-7621-44b3-8147-25732802ba61",
    "yt_publication": "de8a7e94-aec0-4f43-8665-4fd0d038013c",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
   },
   {
    "item": "w1223_tech",
    "air": "2026-12-23 06:30",
    "postId": "f72ad9ea-9177-4296-a931-962f8aab5b3d",
    "yt_publication": "d93fa356-3071-4069-984f-4a7e0a4bacc6",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "r41_present",
    "air": "2026-12-23 19:30",
    "postId": "0d9d67e6-6166-4391-a6a2-20617ae4f848",
    "yt_publication": "aab3434f-ed56-47e3-a3d6-599251b40a44",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep40",
    "air": "2026-12-23 19:30",
    "postId": "9fe6f67f-5591-4c96-85de-c4a440634ab0",
    "yt_publication": "e26b0655-5512-4272-87d5-28069bd45c7b",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "chart_c10",
+   "air": "2026-12-24 03:00",
+   "postId": "3b86719d-8d67-4b50-80b7-90328ac452fb",
+   "yt_publication": "6e89354d-87de-47c5-b54e-2db6cbbc3e9d",
+   "status": "pending",
+   "prio": 2,
+   "channel": "Fury Markets Global"
   },
   {
    "item": "w1224_home",
    "air": "2026-12-24 06:30",
    "postId": "4a662143-db28-4dd3-b2df-361241dbd04a",
    "yt_publication": "f88e8146-8aa7-43b3-b537-6e3af6672147",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "r42_workparty",
    "air": "2026-12-24 19:30",
    "postId": "d44256c7-c0d8-41a2-a499-f6abe4235066",
    "yt_publication": "82ad5d46-a79b-47b7-83b5-98778f4346b9",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep41",
    "air": "2026-12-24 19:30",
    "postId": "7a305ced-12e8-41c2-991f-31afd7c1cbe5",
    "yt_publication": "194b6e70-d1c6-480f-9399-82a494f71f44",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
   },
   {
    "item": "w1225_food",
    "air": "2026-12-25 06:30",
    "postId": "191e83fc-05f9-49f9-8dcb-a275849788b8",
    "yt_publication": "2e8acc04-ef79-414e-95b1-25a2f2455839",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "r43_slip",
    "air": "2026-12-25 19:30",
    "postId": "fce0e58a-acce-44df-a156-8990e439ebed",
    "yt_publication": "613163fd-0554-4eae-a613-b9fb230a6e11",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep42",
    "air": "2026-12-25 19:30",
    "postId": "80edc210-8beb-4359-a57a-5f3bd9b8dd5f",
    "yt_publication": "55b47c61-9452-4c7f-b17e-bbcc83a47881",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "chart_c03",
+   "air": "2026-12-26 03:00",
+   "postId": "b68de72d-5cfb-48cd-bbaf-67081af2cab3",
+   "yt_publication": "8e4bb365-1fc0-4132-a40a-6067d7e4e381",
+   "status": "pending",
+   "prio": 2,
+   "channel": "Fury Markets Global"
   },
   {
    "item": "w1226_money",
    "air": "2026-12-26 06:30",
    "postId": "a644dbde-a5b0-489b-9368-eee33c51c4b3",
    "yt_publication": "8f006ef9-2cd2-4db0-be57-55cde072eb0e",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "r44_photo",
    "air": "2026-12-26 19:30",
    "postId": "65d0c884-acf4-4011-9693-e3a1683650c6",
    "yt_publication": "93c27d1b-3a77-4cc4-904c-edf433e2e67e",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep43",
    "air": "2026-12-26 19:30",
    "postId": "75e31a28-bc45-4753-8c4b-f61d24116dd2",
    "yt_publication": "982ecbfc-0a50-4076-a919-1eeb1c7c8d15",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
   },
   {
    "item": "w1227_party",
    "air": "2026-12-27 06:30",
    "postId": "d3ac79ea-a9a3-449d-9cb8-107e31cd912a",
    "yt_publication": "8a3f0e52-3d90-4deb-b10d-2d826de61ce3",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "r45_running",
    "air": "2026-12-27 19:30",
    "postId": "9992f63d-7ef6-4eec-b140-b561b62aa557",
    "yt_publication": "a12ef68b-586b-4fcd-8a79-5b2088d09f11",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 4
   },
   {
    "item": "ep44",
    "air": "2026-12-27 19:30",
    "postId": "2b8e4c68-b4e1-40bd-96d3-86765517469d",
    "yt_publication": "96807cea-16de-4b46-8c74-d3147065985f",
-   "status": "pending"
+   "status": "pending",
+   "channel": "FuryVocab",
+   "prio": 1
+  },
+  {
+   "item": "chart_c06",
+   "air": "2026-12-29 03:00",
+   "postId": "b21c47b5-5377-4309-a07a-cb59a879f5ec",
+   "yt_publication": "32e0f00a-7760-4b4b-b626-5d3da6b31ff9",
+   "status": "pending",
+   "prio": 2,
+   "channel": "Fury Markets Global"
+  },
+  {
+   "item": "chart_c09",
+   "air": "2026-12-31 03:00",
+   "postId": "66067bc5-7624-47d3-8153-8ae2bca8a04f",
+   "yt_publication": "1a287bdf-ec03-4b00-8bc1-09bc3ebe0ee9",
+   "status": "pending",
+   "prio": 2,
+   "channel": "Fury Markets Global"
   }
  ]
 }
