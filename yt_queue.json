@@ -128,7 +128,8 @@
    "air": "2026-12-12 19:30",
    "postId": "a174269c-042e-4427-af6d-cdec66b789bf",
    "yt_publication": "d5b6f255-95dd-4f3c-aec3-0913ef8b74e1",
-   "status": "pending",
+   "status": "done",
+   "sent": "2026-12-12",
    "channel": "FuryVocab",
    "prio": 1
   },
@@ -182,7 +183,8 @@
    "air": "2026-12-13 19:30",
    "postId": "d019fd19-0738-47de-946d-0f9fc3f68fab",
    "yt_publication": "e647eb17-cdd3-4308-9a78-dc4914a3cef4",
-   "status": "pending",
+   "status": "done",
+   "sent": "2026-12-12",
    "channel": "FuryVocab",
    "prio": 1
   },
@@ -227,7 +229,8 @@
    "air": "2026-12-14 19:30",
    "postId": "5ae4e36d-c62b-4c85-b97d-5a55c33e729e",
    "yt_publication": "64b35955-15e4-4b45-8e9a-1be0f3418966",
-   "status": "pending",
+   "status": "done",
+   "sent": "2026-12-12",
    "channel": "FuryVocab",
    "prio": 1
   },
