@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Upload one video from R2 to YouTube with the owner's own API project (free).
+
+Reads one job (JSON) from the env var JOB or the file given as argument:
+  {"r2_key": "week/.../x.mp4", "cover_key": "week/.../x_cover.jpg" (optional),
+   "title": "...", "description": "...", "tags": [...], "categoryId": "27",
+   "privacy": "public" | "private" | "unlisted", "publishAt": "2026-12-20T23:30:00Z" (optional)}
+publishAt needs privacy "private"; YouTube makes it public at that time.
+
+After upload it reads the video back and prints its real status, so a lock to
+private by YouTube is visible at once (line "RESULT ...").
+
+env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, CLOUDFLARE_API_TOKEN, R2 (objects base URL)
+"""
+import json, os, sys, time, urllib.parse, urllib.request
+
+
+def token():
+    body = urllib.parse.urlencode(dict(client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+                                       refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token")).encode()
+    return json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", body))["access_token"]
+
+
+def r2(key):
+    req = urllib.request.Request(os.environ["R2"] + "/" + urllib.parse.quote(key),
+                                 headers={"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"]})
+    return urllib.request.urlopen(req).read()
+
+
+def main():
+    job = json.loads(os.environ["JOB"]) if os.environ.get("JOB") else json.load(open(sys.argv[1]))
+    tok = token()
+    data = r2(job["r2_key"])
+    print("video bytes:", len(data))
+    status = {"privacyStatus": job.get("privacy", "public"), "selfDeclaredMadeForKids": False}
+    if job.get("publishAt"):
+        status.update(privacyStatus="private", publishAt=job["publishAt"])
+    meta = {"snippet": {"title": job["title"][:100], "description": job.get("description", "")[:5000],
+                        "tags": job.get("tags", []), "categoryId": str(job.get("categoryId", "27"))},
+            "status": status}
+    init = urllib.request.Request(
+        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        data=json.dumps(meta).encode(), method="POST",
+        headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(data))})
+    loc = urllib.request.urlopen(init).headers["Location"]
+    up = urllib.request.Request(loc, data=data, method="PUT",
+                                headers={"Authorization": "Bearer " + tok, "Content-Type": "video/mp4"})
+    vid = json.load(urllib.request.urlopen(up))["id"]
+    print("uploaded:", vid, "https://youtu.be/" + vid)
+
+    if job.get("cover_key"):
+        try:
+            img = r2(job["cover_key"])
+            t = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                                       data=img, method="POST",
+                                       headers={"Authorization": "Bearer " + tok, "Content-Type": "image/jpeg"})
+            urllib.request.urlopen(t)
+            print("thumbnail: set")
+        except Exception as e:
+            print("thumbnail: not set:", e)
+
+    for _ in range(6):
+        time.sleep(30)
+        r = urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(dict(part="status,processingDetails", id=vid)),
+            headers={"Authorization": "Bearer " + tok})
+        items = json.load(urllib.request.urlopen(r)).get("items", [])
+        if not items:
+            continue
+        st = items[0]["status"]
+        print("status:", json.dumps(st))
+        if st.get("uploadStatus") in ("processed", "rejected", "failed"):
+            break
+    print("RESULT", json.dumps({"id": vid, "asked": status["privacyStatus"], "now": st.get("privacyStatus"),
+                                "upload": st.get("uploadStatus"), "reason": st.get("rejectionReason") or st.get("failureReason")}))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,28 @@
+name: YouTube upload (API)
+# Uploads one video from R2 to a channel with Joy's own Google Cloud project (free).
+# Started by hand or by Claude: gh workflow run yt-upload.yml -f channel=FuryVocab -f job='{...}'
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "FuryVocab, Fury Markets or Fury Markets Global"
+        required: true
+        default: FuryVocab
+      job:
+        description: "JSON job (see scripts/yt_upload.py)"
+        required: true
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ inputs.channel == 'Fury Markets' && secrets.YT_REFRESH_TOKEN_FM || inputs.channel == 'Fury Markets Global' && secrets.YT_REFRESH_TOKEN_FMG || secrets.YT_REFRESH_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          R2: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/r2/buckets/furyvocab-media/objects
+          JOB: ${{ inputs.job }}
+        run: python3 scripts/yt_upload.py
