@@ -194,7 +194,7 @@
    "air": "2026-12-13 21:00",
    "postId": "77864516-2a45-4bbe-8bbb-f2efa50f8a22",
    "yt_publication": "69e1cd41-6146-4ca1-afe4-9441d2ac907d",
-   "status": "pending",
+   "status": "expired",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
@@ -213,7 +213,7 @@
    "air": "2026-12-14 07:00",
    "postId": "50f25279-c1ad-4742-b418-66fa88a4e0e6",
    "yt_publication": "03d15c61-29fe-40c1-a80e-7977857551da",
-   "status": "pending",
+   "status": "expired",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -222,7 +222,7 @@
    "air": "2026-12-14 19:30",
    "postId": "d110e3dc-81cf-4187-bbc4-a2ecffe8abb0",
    "yt_publication": "f50f4da7-6e50-4d87-8561-7c1b58b3c94e",
-   "status": "pending",
+   "status": "expired",
    "channel": "FuryVocab",
    "prio": 4
   },
@@ -241,7 +241,7 @@
    "air": "2026-12-14 19:30",
    "postId": "ac57f410-7d27-4c82-84c0-9e3154be10ca",
    "yt_publication": "f40e239f-771d-49d5-971e-4221814ba977",
-   "status": "pending",
+   "status": "expired",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -260,7 +260,7 @@
    "air": "2026-12-14 21:00",
    "postId": "9ace5155-17f2-4c6d-8b77-3e276bbb156a",
    "yt_publication": "c7b9f7e0-e3ff-4e16-837e-2aea3c484fb4",
-   "status": "pending",
+   "status": "expired",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
@@ -269,7 +269,7 @@
    "air": "2026-12-14 21:00",
    "postId": "fbf991ab-b32e-4f17-988c-0321cd4a71e3",
    "yt_publication": "65ab3752-f982-45a9-bf19-54fa10aca2e0",
-   "status": "pending",
+   "status": "expired",
    "prio": 1,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
@@ -289,7 +289,7 @@
    "air": "2026-12-15 07:00",
    "postId": "a2b5b868-1ba1-4e88-ab6a-c9dc60f42551",
    "yt_publication": "7d975920-6558-46fd-8586-93e297aea83f",
-   "status": "pending",
+   "status": "expired",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -298,7 +298,7 @@
    "air": "2026-12-15 12:00",
    "postId": "744ab765-ca4b-4783-9986-ea6594d6cae6",
    "yt_publication": "d3b8474e-34f1-49fd-8fcd-98300def7b0a",
-   "status": "pending",
+   "status": "expired",
    "prio": 3,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -307,7 +307,7 @@
    "air": "2026-12-15 19:30",
    "postId": "e123e013-888c-483b-a9b1-add764d93ff2",
    "yt_publication": "de6b3aea-e0b1-4a84-9ad1-9976c0dfa1e2",
-   "status": "pending",
+   "status": "expired",
    "channel": "FuryVocab",
    "prio": 4
   },
@@ -316,7 +316,7 @@
    "air": "2026-12-15 19:30",
    "postId": "6d729f64-deb9-4ebb-87c7-3b207291c036",
    "yt_publication": "140c6a7a-2d9b-4c19-a4df-0d3dcc77d8cd",
-   "status": "pending",
+   "status": "expired",
    "channel": "FuryVocab",
    "prio": 1
   },
@@ -325,7 +325,7 @@
    "air": "2026-12-15 19:30",
    "postId": "7c41b1a3-2a37-4414-8c78-e79c351783a6",
    "yt_publication": "e5b0dcfe-29f6-4301-8dc0-dc39a486b287",
-   "status": "pending",
+   "status": "expired",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -334,7 +334,7 @@
    "air": "2026-12-15 21:00",
    "postId": "0de75883-74b2-4012-ba2f-21f70721cab2",
    "yt_publication": "4d52ea6b-0d51-4f4e-942a-0abda63107c5",
-   "status": "pending",
+   "status": "expired",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
@@ -343,7 +343,7 @@
    "air": "2026-12-16 01:00",
    "postId": "62706ed8-41ec-48a5-9f49-a833b434c377",
    "yt_publication": "72fd3397-84fd-436d-b011-ed6cb9b31d4f",
-   "status": "pending",
+   "status": "expired",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
@@ -363,7 +363,7 @@
    "air": "2026-12-16 07:00",
    "postId": "e9a7715e-d0eb-47fa-a882-1def16db6e49",
    "yt_publication": "d2590463-e838-46c4-9196-69045a96d58b",
-   "status": "pending",
+   "status": "expired",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -372,7 +372,7 @@
    "air": "2026-12-16 19:30",
    "postId": "53e3bea0-fd8f-45c4-9451-cd90d3a78379",
    "yt_publication": "4398ab02-61d5-457f-af10-0053db3f869c",
-   "status": "pending",
+   "status": "expired",
    "channel": "FuryVocab",
    "prio": 4
   },
@@ -381,7 +381,7 @@
    "air": "2026-12-16 19:30",
    "postId": "896e5fa6-2521-42ba-a2f4-56d06d808930",
    "yt_publication": "4fad4b2e-2c62-4059-8a22-a2510dc7ee88",
-   "status": "pending",
+   "status": "expired",
    "channel": "FuryVocab",
    "prio": 1
   },
@@ -390,7 +390,7 @@
    "air": "2026-12-16 19:30",
    "postId": "d159eb06-b60e-41b8-ad40-c24fda5096a4",
    "yt_publication": "360b9552-0eb3-47d7-a8f6-947768a066d4",
-   "status": "pending",
+   "status": "expired",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -399,7 +399,7 @@
    "air": "2026-12-16 20:00",
    "postId": "6a0f0523-d62e-4af5-8c6c-1402c7c19e1d",
    "yt_publication": "4f4949ad-3e58-49f6-afba-82abf7e102e1",
-   "status": "pending",
+   "status": "expired",
    "prio": 1,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
@@ -408,7 +408,7 @@
    "air": "2026-12-16 21:00",
    "postId": "addc85b8-f8fa-4c0e-a7ce-dbd8ed65f446",
    "yt_publication": "d4204413-d585-4bc0-a79e-1e5df28f41c5",
-   "status": "pending",
+   "status": "expired",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog"
   },
@@ -428,7 +428,7 @@
    "air": "2026-12-17 07:00",
    "postId": "a6b9e201-2934-4c1d-ad59-a98299925587",
    "yt_publication": "879dc0d5-bfd6-4dd9-bc3b-d9be80d64e8e",
-   "status": "pending",
+   "status": "expired",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
   },
