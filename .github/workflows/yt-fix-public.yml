@@ -1,0 +1,21 @@
+name: YouTube publish check (safety net)
+# Shortly after each posting slot (GMT+7 07:10, 10:10, 12:10, 15:10, 19:40, 20:10, 21:10, 23:10, 03:10):
+# sets public any API upload whose air time passed but YouTube left private. About 1 minute per run.
+on:
+  schedule:
+    - cron: "10 0,3,5,8,13,14,16,20 * * *"
+    - cron: "40 12 * * *"
+  workflow_dispatch:
+jobs:
+  fix:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_FV: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_FM: ${{ secrets.YT_REFRESH_TOKEN_FM }}
+          YT_REFRESH_TOKEN_FMG: ${{ secrets.YT_REFRESH_TOKEN_FMG }}
+        run: python3 scripts/yt_fix_public.py
