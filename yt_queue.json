@@ -440,7 +440,7 @@
    "air": "2026-12-17 19:30",
    "postId": "919aaba4-6160-4d23-94d1-26c3ba0a50e1",
    "yt_publication": "aa1c9904-f09a-445a-9965-f44b2bbc1904",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 4,
    "api": {
@@ -459,14 +459,17 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "whDaCqOVRuY"
   },
   {
    "item": "ep34",
    "air": "2026-12-17 19:30",
    "postId": "88d58bc4-2139-49f5-92f4-6af53c03aa36",
    "yt_publication": "b37d3160-5f68-41ef-a1f6-2a731e25c684",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 1,
    "api": {
@@ -483,7 +486,10 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "CeICw6DjKlQ"
   },
   {
    "item": "FM_toi039",
@@ -535,7 +541,7 @@
    "air": "2026-12-18 19:30",
    "postId": "d7b77705-2bb8-4244-8a97-7249af07d61a",
    "yt_publication": "c5bd13b9-6fb0-42ad-8e82-ebff9dbfc558",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 4,
    "api": {
@@ -554,14 +560,17 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "xM0do8blChE"
   },
   {
    "item": "ep35",
    "air": "2026-12-18 19:30",
    "postId": "0c444842-5ad8-4475-b454-89f75497dec5",
    "yt_publication": "993a77e8-b14a-4a62-a3b2-4112744a5d72",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 1,
    "api": {
@@ -578,7 +587,10 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "9gMycWuDByY"
   },
   {
    "item": "FM_toi040",
@@ -630,7 +642,7 @@
    "air": "2026-12-19 06:30",
    "postId": "3aca1968-f2fc-4266-b588-8a30a673056a",
    "yt_publication": "777c2c79-d80b-4a17-919a-83328126bcfd",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 4,
    "api": {
@@ -649,7 +661,10 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "2sqje6Vuj2c"
   },
   {
    "item": "FM_sang041",
