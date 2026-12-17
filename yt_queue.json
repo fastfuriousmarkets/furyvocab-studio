@@ -170,7 +170,7 @@
    "air": "2026-12-17 17:54",
    "postId": "1cbb99a4-6aa9-4993-8ddb-2fd1d468a7f0",
    "yt_publication": "f97659f6-ecd1-406c-801e-1cce9e6daeb1",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -188,7 +188,10 @@
     "categoryId": "27",
     "cover_key": "fm/cover-FuryEN034.jpg"
    },
-   "orig_air": "2026-12-12 21:00"
+   "orig_air": "2026-12-12 21:00",
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "RLHmt9q2TDw"
   },
   {
    "item": "f13_taste",
@@ -252,7 +255,7 @@
    "air": "2026-12-18 15:00",
    "postId": "77864516-2a45-4bbe-8bbb-f2efa50f8a22",
    "yt_publication": "69e1cd41-6146-4ca1-afe4-9441d2ac907d",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -270,7 +273,10 @@
     "categoryId": "27",
     "cover_key": "fm/cover-FuryEN035.jpg"
    },
-   "orig_air": "2026-12-13 21:00"
+   "orig_air": "2026-12-13 21:00",
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "Mncy39v3o-o"
   },
   {
    "item": "f14_school",
@@ -368,7 +374,7 @@
    "air": "2026-12-19 15:00",
    "postId": "9ace5155-17f2-4c6d-8b77-3e276bbb156a",
    "yt_publication": "c7b9f7e0-e3ff-4e16-837e-2aea3c484fb4",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -385,7 +391,10 @@
     "categoryId": "27",
     "cover_key": "fm/cover-FuryEN036.jpg"
    },
-   "orig_air": "2026-12-14 21:00"
+   "orig_air": "2026-12-14 21:00",
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "zIqGOmAwAtk"
   },
   {
    "item": "FM_pod08en",
@@ -816,7 +825,7 @@
    "air": "2026-12-17 21:00",
    "postId": "4108237c-9f13-4fcd-99ce-81d80c4bc26e",
    "yt_publication": "f7eaf1e1-d083-4aac-a427-7bc951687c88",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -832,7 +841,10 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-FuryEN039.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "jbO8-2J5Ef0"
   },
   {
    "item": "f18_travel",
@@ -1012,7 +1024,7 @@
    "air": "2026-12-18 21:00",
    "postId": "ad269ec4-b3d7-4bc8-9e70-870af26d0621",
    "yt_publication": "c1d1bcc7-dbb2-4576-bae5-84dfec0b6fff",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -1028,14 +1040,17 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-FuryEN040.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "scWVDn5-ivY"
   },
   {
    "item": "FM_meme05en",
    "air": "2026-12-19 01:00",
    "postId": "e5bb0787-5011-485f-b703-3180a4296c01",
    "yt_publication": "6026abde-be21-465f-bfa9-e1d7084ac902",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -1051,14 +1066,17 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-Fury-meme-05-en.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "NMEQ4fC22xQ"
   },
   {
    "item": "chart_t02",
    "air": "2026-12-19 03:00",
    "postId": "efbc8b68-787c-41f8-a85f-ce071da99447",
    "yt_publication": "10449125-6510-47e4-8f99-306ed7682d44",
-   "status": "pending",
+   "status": "done",
    "prio": 2,
    "channel": "Fury Markets Global",
    "api": {
@@ -1072,7 +1090,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "SJrPHJhVbYI"
   },
   {
    "item": "f19_health",
