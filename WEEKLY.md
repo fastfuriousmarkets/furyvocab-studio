@@ -63,7 +63,12 @@ Pairs queue (never repeat, never copy their exact pair lists): say/tell, borrow/
 - 20/11 fixes: carousels that sat 1 hour after the 11:30 PR episode moved into the 12:30 photo slot: 06/12 Email English, 07/12 Stop saying sorry, 08/12 Texting, 09/12 Travel 6 phrases (IG, was same day as the travel Short on 21/11), 10/12 Make or do, 11/12 Food idioms. Spot the words living room back to 03/12 12:30. 31/12 VS make/do replaced by END vs FINISH (draft, waiting for Joy) because make/do carousel runs 10/12.
 - So the 12:30 slot is full 03/12 to 11/12; CURRICULUM.md photo formats start 12/12. Already used, do not repeat: in/on/at time (05/12), present perfect (04/12), living room scene (03/12), make/do, much/many, since/for.
 
-## YouTube upload limit (found 26/11)
-The free vidIQ plan allows only 3 YouTube uploads per day (resets 08:00 UTC, 15:00 GMT+7). A week has 21 YouTube uploads (7 morning Shorts, 7 evening Shorts, 7 podcasts), exactly 3 per day.
-- When Joy says "duyệt hết": publish TikTok and Instagram destinations at once (publicationIds), and publish YouTube destinations only up to the remaining daily limit.
-- Append every YouTube destination not yet sent to yt_queue.json (oldest air date first). The scheduled task "FuryVocab YouTube queue" runs daily at 15:13 GMT+7 and sends the next 3. Build each week at least 7 days ahead so the queue always finishes before air dates.
+## YouTube uploads go through GitHub (from 17/12/2026)
+Tested 17/12: uploads with Joy's own Google Cloud project stay public (f10_drinks, youtu.be/RxnQFE4dXhE). So YouTube no longer goes through vidIQ and has no daily cap of 3.
+- When Joy says "duyệt hết": publish only the TikTok and Instagram destinations in vidIQ. Do NOT publish YouTube destinations in vidIQ.
+- Append every YouTube item to yt_queue.json with an "api" job (all fields filled, English only, no dashes):
+  {"item", "air": "YYYY-MM-DD HH:MM" (GMT+7), "channel": "FuryVocab" | "Fury Markets" | "Fury Markets Global", "status": "pending", "prio",
+   "api": {"r2_key": "week/<run date>/<item>.mp4", "cover_key": "week/<run date>/<item>_cover.jpg", "title" (max 100, Shorts end with #shorts),
+           "description", "tags": [...], "categoryId": "27"}}
+- The GitHub workflow "YouTube queue (API, free)" runs daily at 16:00 GMT+7 and uploads the next 48 hours, scheduled for each air time. Playlists (auto) then sorts them. No Claude run is needed.
+- Items without "api" (added before 17/12) are still sent by the scheduled task "YouTube queue 3 kênh" through vidIQ until they run out.

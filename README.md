@@ -71,5 +71,5 @@ Repository secrets (Settings > Secrets and variables > Actions), added once:
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` | Google Cloud OAuth client (type Web app, redirect `https://developers.google.com/oauthplayground`), YouTube Data API v3 enabled, consent screen set to In production |
 | `YT_REFRESH_TOKEN` | from OAuth Playground: gear icon > use your own credentials, scope `https://www.googleapis.com/auth/youtube`, sign in as the @FuryVocab account, exchange code, copy the refresh token |
 
-Uploading videos stays on vidIQ: the YouTube API keeps uploads from unaudited
-projects private, but adding to playlists works normally.
+Uploading videos: scripts/yt_upload.py and the workflow "YouTube queue (API, free)" upload from R2 with the
+same secrets (tested public on 17/12/2026); playlists are sorted by "Playlists (auto)".

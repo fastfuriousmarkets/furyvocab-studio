@@ -27,9 +27,7 @@ def r2(key):
     return urllib.request.urlopen(req).read()
 
 
-def main():
-    job = json.loads(os.environ["JOB"]) if os.environ.get("JOB") else json.load(open(sys.argv[1]))
-    tok = token()
+def upload(job, tok):
     data = r2(job["r2_key"])
     print("video bytes:", len(data))
     status = {"privacyStatus": job.get("privacy", "public"), "selfDeclaredMadeForKids": False}
@@ -60,7 +58,8 @@ def main():
         except Exception as e:
             print("thumbnail: not set:", e)
 
-    for _ in range(6):
+    st = {}
+    for _ in range(int(os.environ.get("YT_WAIT_ROUNDS", "6"))):
         time.sleep(30)
         r = urllib.request.Request(
             "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(dict(part="status,processingDetails", id=vid)),
@@ -74,6 +73,12 @@ def main():
             break
     print("RESULT", json.dumps({"id": vid, "asked": status["privacyStatus"], "now": st.get("privacyStatus"),
                                 "upload": st.get("uploadStatus"), "reason": st.get("rejectionReason") or st.get("failureReason")}))
+    return vid, st
+
+
+def main():
+    job = json.loads(os.environ["JOB"]) if os.environ.get("JOB") else json.load(open(sys.argv[1]))
+    upload(job, token())
 
 
 if __name__ == "__main__":

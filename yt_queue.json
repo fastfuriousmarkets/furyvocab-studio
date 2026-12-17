@@ -1,5 +1,5 @@
 {
- "note": "Shared YouTube queue for 3 channels. vidIQ free plan: 3 uploads per day (reset 08:00 UTC), counted at upload time, not at air time. Rule from Joy 17/12/2026: 1 upload per channel per day. FuryVocab = the 06:30 five words Short; Fury Markets (UC3PAROzFuF6AAFBSkdYiQpg) = prio 1 long video or podcast if one airs that day, else the 07:00 morning Short; Fury Markets Global (UCXdiMQHFLA4in9eGpjzVHog and 'Fury Markets Global') = prio 1, else prio 2 chart, else the daily Short. Other items stay on TikTok and Instagram and expire on YouTube. Paid vidIQ plan has no daily limit: then send everything.",
+ "note": "Shared YouTube queue for 3 channels. From 17/12/2026 new items carry an \"api\" job and are uploaded free by the GitHub workflow \"YouTube queue (API, free)\" daily at 16:00 GMT+7 (next 48 hours, scheduled at air time, no daily cap); format in WEEKLY.md. Older items without \"api\" are sent by the Claude task through vidIQ (3 uploads a day, 1 per channel) until they run out. Shared YouTube queue for 3 channels. vidIQ free plan: 3 uploads per day (reset 08:00 UTC), counted at upload time, not at air time. Rule from Joy 17/12/2026: 1 upload per channel per day. FuryVocab = the 06:30 five words Short; Fury Markets (UC3PAROzFuF6AAFBSkdYiQpg) = prio 1 long video or podcast if one airs that day, else the 07:00 morning Short; Fury Markets Global (UCXdiMQHFLA4in9eGpjzVHog and 'Fury Markets Global') = prio 1, else prio 2 chart, else the daily Short. Other items stay on TikTok and Instagram and expire on YouTube. Paid vidIQ plan has no daily limit: then send everything.",
  "queue": [
   {
    "item": "r25_allergy",
@@ -60,8 +60,11 @@
    "air": "2026-12-10 06:30",
    "postId": "a489c6d9-fa85-40d5-9906-48d7f4486b87",
    "yt_publication": "be296533-c9cd-4b19-99ff-f25ce49a67e6",
-   "status": "expired",
-   "channel": "FuryVocab"
+   "status": "done",
+   "channel": "FuryVocab",
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "RxnQFE4dXhE"
   },
   {
    "item": "r28_menu",

@@ -1,0 +1,42 @@
+name: YouTube queue (API, free)
+# Every day 16:00 GMT+7: uploads the next 48 hours of approved YouTube items that carry an "api" job,
+# scheduled for their air time, on all 3 channels. No Claude, no vidIQ limit.
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+concurrency: { group: yt-queue, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        include:
+          - { name: FuryVocab, secret: YT_REFRESH_TOKEN }
+          - { name: Fury Markets, secret: YT_REFRESH_TOKEN_FM }
+          - { name: Fury Markets Global, secret: YT_REFRESH_TOKEN_FMG }
+    name: send ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Send
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets[matrix.secret] }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          R2: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/r2/buckets/furyvocab-media/objects
+          CHANNEL: ${{ matrix.name }}
+        run: |
+          git pull -q --rebase origin main
+          python3 scripts/yt_queue_api.py
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet yt_queue.json; then
+            git commit -qam "YouTube queue (API): ${{ matrix.name }}"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          fi
