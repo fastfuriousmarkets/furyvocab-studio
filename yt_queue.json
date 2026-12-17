@@ -138,21 +138,54 @@
   },
   {
    "item": "FM_toi-034",
-   "air": "2026-12-12 19:30",
+   "air": "2026-12-17 17:54",
    "postId": "8ff9b9dd-3ee7-41eb-8ac0-487fcd44acfe",
    "yt_publication": "91ea8934-2dd3-4de1-8166-35279d3efb58",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury034.mp4",
+    "title": "Quy tắc thoát lệnh: biết trước khi nào chốt lời, cắt lỗ #shorts",
+    "description": "Vào lệnh là kỹ năng. Thoát lệnh mới là tiền. Quy tắc thoát lệnh là biết trước khi nào chốt lời, khi nào cắt lỗ, trước cả khi bấm nút.\n\n📌 Lưu lại để xem khi mở biểu đồ\n💬 Bạn hay đóng lệnh sớm hay hay gồng quá lâu?\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\nĐọc thêm: https://fastfuriousmarkets.com/kien-thuc/thoat-lenh/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#giavang #XAUUSD #thoatlenh #tudienfury #furymarkets",
+    "tags": [
+     "thoát lệnh",
+     "chốt lời",
+     "cắt lỗ",
+     "giá vàng",
+     "XAUUSD",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury034.jpg"
+   },
+   "orig_air": "2026-12-12 19:30"
   },
   {
    "item": "FM_en-034",
-   "air": "2026-12-12 21:00",
+   "air": "2026-12-17 17:54",
    "postId": "1cbb99a4-6aa9-4993-8ddb-2fd1d468a7f0",
    "yt_publication": "f97659f6-ecd1-406c-801e-1cce9e6daeb1",
-   "status": "expired",
+   "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN034.mp4",
+    "title": "Write Your Exit Before You Click Buy #shorts",
+    "description": "Write your exit before you click buy. Exit rules mean deciding in advance where you take profit and where you cut the loss, so emotions can't sneak in.\n\n🎁 Free Handbook 101 (checklists and trading journal): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=short-034-en#qua-tang\n🛠️ Free tool: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=short-034-en#tinh-lot\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #gold #tradeexit #furymarkets",
+    "tags": [
+     "exit strategy",
+     "take profit",
+     "stop loss",
+     "trading rules",
+     "gold trading",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN034.jpg"
+   },
+   "orig_air": "2026-12-12 21:00"
   },
   {
    "item": "f13_taste",
@@ -165,12 +198,28 @@
   },
   {
    "item": "FM_sang-035",
-   "air": "2026-12-13 07:00",
+   "air": "2026-12-18 10:00",
    "postId": "990468a5-2d7e-4997-bdc7-85201cf6b18c",
    "yt_publication": "4d47b282-848d-4c90-a61a-10c531f5fb49",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang035.mp4",
+    "title": "MACD là gì? Đọc đà giá như tài xế nhả ga #shorts",
+    "description": "Xe vẫn chạy về phía trước, nhưng tài xế đã nhả ga. MACD là chỉ báo đo đà của giá, bằng cách so hai đường trung bình EMA 12 và EMA 26.\n\nĐọc bài đầy đủ: https://fastfuriousmarkets.com/kien-thuc/macd/\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí.\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#bitcoin #crypto #macd #tudienfury #furymarkets #shorts",
+    "tags": [
+     "MACD là gì",
+     "chỉ báo MACD",
+     "bitcoin",
+     "crypto",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang035.jpg"
+   },
+   "orig_air": "2026-12-13 07:00"
   },
   {
    "item": "r31_compliment",
@@ -194,12 +243,28 @@
   },
   {
    "item": "FM_en-035",
-   "air": "2026-12-13 21:00",
+   "air": "2026-12-18 15:00",
    "postId": "77864516-2a45-4bbe-8bbb-f2efa50f8a22",
    "yt_publication": "69e1cd41-6146-4ca1-afe4-9441d2ac907d",
-   "status": "expired",
+   "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN035.mp4",
+    "title": "What Is MACD? Read Momentum Like a Driver Lifting Off the Gas #shorts",
+    "description": "The car is still moving forward, but the driver has lifted off the gas. MACD measures momentum by comparing two moving averages, the 12 and the 26 period EMA.\n\n🎁 Free Handbook 101 (checklists and trading journal): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=short-035-en#qua-tang\n🛠️ Free tool: https://fastfuriousmarkets.com/lich-kinh-te/?utm_source=youtube&utm_medium=global&utm_campaign=short-035-en\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #bitcoin #macd #furymarkets",
+    "tags": [
+     "MACD",
+     "MACD explained",
+     "momentum",
+     "technical analysis",
+     "bitcoin",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN035.jpg"
+   },
+   "orig_air": "2026-12-13 21:00"
   },
   {
    "item": "f14_school",
@@ -213,12 +278,28 @@
   },
   {
    "item": "FM_sang036",
-   "air": "2026-12-14 07:00",
+   "air": "2026-12-19 10:00",
    "postId": "50f25279-c1ad-4742-b418-66fa88a4e0e6",
    "yt_publication": "03d15c61-29fe-40c1-a80e-7977857551da",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang036.mp4",
+    "title": "Bollinger Bands là gì? Đo biến động, không đo hướng #shorts",
+    "description": "Biển lặng trước cơn bão cũng không báo bão đi hướng nào.\n\nBollinger Bands gồm đường trung bình 20 phiên và hai dải cách đường giữa hai độ lệch chuẩn. Khoảng 95% thời gian giá nằm trong dải, nên chạm hay vượt dải là sự kiện đáng chú ý. Dải co hẹp là biến động đang nén, dải mở rộng là biến động đang lớn. Chỉ báo này đo biến động chứ không đo hướng, nên cần kết hợp xu hướng và vùng giá. Trong xu hướng mạnh, bán chỉ vì giá chạm dải trên là sai lầm kinh điển.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n🔗 https://fastfuriousmarkets.com/kien-thuc/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #bollingerbands #tudienfury",
+    "tags": [
+     "Bollinger Bands",
+     "dải Bollinger",
+     "biến động",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang036.jpg"
+   },
+   "orig_air": "2026-12-14 07:00"
   },
   {
    "item": "r32_raise",
@@ -241,12 +322,27 @@
   },
   {
    "item": "FM_toi036",
-   "air": "2026-12-14 19:30",
+   "air": "2026-12-20 10:00",
    "postId": "ac57f410-7d27-4c82-84c0-9e3154be10ca",
    "yt_publication": "f40e239f-771d-49d5-971e-4221814ba977",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury036.mp4",
+    "title": "Giá chạm dải trên Bollinger có nên bán không? #shorts",
+    "description": "Giá chạm dải trên Bollinger thì có nên bán không?\n\nKhoảng chín mươi lăm phần trăm thời gian giá nằm trong hai dải, nên chạm hay vượt dải là sự kiện đáng chú ý, chưa phải lệnh bán.\n\nBạn dùng Bollinger để canh bứt phá hay để đánh hồi về đường giữa?\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #bollingerbands #tudienfury",
+    "tags": [
+     "Bollinger Bands",
+     "giá vàng",
+     "XAUUSD",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury036.jpg"
+   },
+   "orig_air": "2026-12-14 19:30"
   },
   {
    "item": "FM_pod08",
@@ -260,21 +356,52 @@
   },
   {
    "item": "FM_en036",
-   "air": "2026-12-14 21:00",
+   "air": "2026-12-19 15:00",
    "postId": "9ace5155-17f2-4c6d-8b77-3e276bbb156a",
    "yt_publication": "c7b9f7e0-e3ff-4e16-837e-2aea3c484fb4",
-   "status": "expired",
+   "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN036.mp4",
+    "title": "Bollinger Bands Explained: Don't Sell Just Because Price Hit the Top #shorts",
+    "description": "Bollinger Bands (volatility bands around a moving average). They show whether price is calm or stirring.\n\nMistake: selling just because price touched the upper band.\nFix: wait for a candle to close outside the bands, and only trade with the trend.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=en036#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #bollingerbands #furymarkets",
+    "tags": [
+     "Bollinger Bands",
+     "volatility",
+     "technical analysis",
+     "trading mistakes",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN036.jpg"
+   },
+   "orig_air": "2026-12-14 21:00"
   },
   {
    "item": "FM_pod08en",
-   "air": "2026-12-14 21:00",
+   "air": "2026-12-20 15:00",
    "postId": "fbf991ab-b32e-4f17-988c-0321cd4a71e3",
    "yt_publication": "65ab3752-f982-45a9-bf19-54fa10aca2e0",
-   "status": "expired",
+   "status": "pending",
    "prio": 1,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/Fury-podcast-08-en.mp4",
+    "title": "Who Really Moves the Gold Price? Central Banks, ETFs and the 321 Tonne Paradox | Fury Podcast 08",
+    "description": "Central banks bought 321 tonnes of gold in Q3 2026, so why does the price not move in one direction? Fury Podcast 08 reads the World Gold Council Gold Demand Trends report in plain English: who buys, who sells, and who the price really follows.\n\nChapters:\n0:00 Intro: 321 tonnes of gold in one quarter\n1:28 Part 1: The 321 tonne paradox\n2:42 Part 2: The four groups that buy gold\n4:51 Part 3: The quiet buyers\n6:45 Part 4: Who the price really follows\n9:01 Part 5: Read the report in 15 minutes\n\nSource: World Gold Council, Gold Demand Trends Q3 2026.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=pod08en#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#gold #goldprice #furymarkets",
+    "tags": [
+     "gold price",
+     "central bank gold buying",
+     "gold demand trends",
+     "World Gold Council",
+     "gold ETF",
+     "Fury Podcast",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   },
+   "orig_air": "2026-12-14 21:00"
   },
   {
    "item": "f15_shopping",
@@ -289,21 +416,53 @@
   },
   {
    "item": "FM_sang037",
-   "air": "2026-12-15 07:00",
+   "air": "2026-12-21 10:00",
    "postId": "a2b5b868-1ba1-4e88-ab6a-c9dc60f42551",
    "yt_publication": "7d975920-6558-46fd-8586-93e297aea83f",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang037.mp4",
+    "title": "Lý thuyết Dow là gì? Sóng hay thủy triều #shorts",
+    "description": "Bạn đang nhìn sóng hay đang nhìn thủy triều?\n\nLý thuyết Dow là nền móng của phân tích kỹ thuật. Xu hướng có ba cấp: chính, thứ cấp (nhịp hồi) và nhỏ (nhiễu). Xu hướng chính có ba giai đoạn: tích lũy, bứt phá bền vững và cao trào. Khối lượng nên tăng theo chiều xu hướng. Lý thuyết này không cho tín hiệu vào lệnh, nhưng giúp bạn xác định xu hướng ở bước T của khung T L S. Các nguyên lý mô tả bức tranh chung, không đảm bảo từng lệnh.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n🔗 https://fastfuriousmarkets.com/kien-thuc/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #lythuyetdow #tudienfury",
+    "tags": [
+     "lý thuyết Dow",
+     "xu hướng",
+     "phân tích kỹ thuật",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang037.jpg"
+   },
+   "orig_air": "2026-12-15 07:00"
   },
   {
    "item": "FM_meme04",
-   "air": "2026-12-15 12:00",
+   "air": "2026-12-22 10:00",
    "postId": "744ab765-ca4b-4783-9986-ea6594d6cae6",
    "yt_publication": "d3b8474e-34f1-49fd-8fcd-98300def7b0a",
-   "status": "expired",
+   "status": "pending",
    "prio": 3,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury-meme-04.mp4",
+    "title": "Vàng tăng 3 ngày liền và FOMO kêu lên 😅 #shorts",
+    "description": "Vàng tăng ba ngày liền, FOMO kêu lên và kế hoạch bị bỏ quên 😅🦊\n\nLần gần nhất bạn đuổi theo một cây nến đã chạy xa là khi nào? Comment cho Fury biết nhé.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #trading #FOMO #giavang #furymarkets",
+    "tags": [
+     "FOMO",
+     "trader",
+     "giá vàng",
+     "tâm lý giao dịch",
+     "furymarkets",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury-meme-04.jpg"
+   },
+   "orig_air": "2026-12-15 12:00"
   },
   {
    "item": "r33_bus",
@@ -325,30 +484,76 @@
   },
   {
    "item": "FM_toi037",
-   "air": "2026-12-15 19:30",
+   "air": "2026-12-23 10:00",
    "postId": "7c41b1a3-2a37-4414-8c78-e79c351783a6",
    "yt_publication": "e5b0dcfe-29f6-4301-8dc0-dc39a486b287",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury037.mp4",
+    "title": "Vì sao bạn hay cắt lỗ đúng đáy nhịp hồi? #shorts",
+    "description": "Vì sao bạn hay cắt lỗ đúng đáy của nhịp hồi?\n\nNhiều khi bạn nhầm sóng với thủy triều. Khung nhỏ trông như đảo chiều, nhưng khung lớn thì giá vẫn đang đi lên. Đây là ví dụ minh họa.\n\nBạn thường giao dịch trên khung nào, và xu hướng chính nằm ở khung nào?\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #lythuyetdow #tudienfury",
+    "tags": [
+     "lý thuyết Dow",
+     "nhịp hồi",
+     "cắt lỗ",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury037.jpg"
+   },
+   "orig_air": "2026-12-15 19:30"
   },
   {
    "item": "FM_en037",
-   "air": "2026-12-15 21:00",
+   "air": "2026-12-21 15:00",
    "postId": "0de75883-74b2-4012-ba2f-21f70721cab2",
    "yt_publication": "4d52ea6b-0d51-4f4e-942a-0abda63107c5",
-   "status": "expired",
+   "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN037.mp4",
+    "title": "Dow Theory: Is It a Pullback or a Reversal? #shorts",
+    "description": "Dow Theory (the foundation of technical analysis). A set of principles for reading trend.\n\nMistake: mistaking a small pullback for a trend reversal.\nFix: always name the trend on a higher timeframe first.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=en037#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #dowtheory #furymarkets",
+    "tags": [
+     "Dow Theory",
+     "trend",
+     "pullback",
+     "technical analysis",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN037.jpg"
+   },
+   "orig_air": "2026-12-15 21:00"
   },
   {
    "item": "FM_meme04en",
-   "air": "2026-12-16 01:00",
+   "air": "2026-12-22 15:00",
    "postId": "62706ed8-41ec-48a5-9f49-a833b434c377",
    "yt_publication": "72fd3397-84fd-436d-b011-ed6cb9b31d4f",
-   "status": "expired",
+   "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/Fury-meme-04-en.mp4",
+    "title": "Gold Up 3 Days in a Row and FOMO Kicks In 😅 #shorts",
+    "description": "Gold is up three days in a row, FOMO kicks in, and the plan gets forgotten 😅🦊\n\nWhen did you last chase a candle that had already run? Tell Fury in the comments.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=meme04en#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #FOMO #furymarkets",
+    "tags": [
+     "FOMO trading",
+     "trader life",
+     "trading psychology",
+     "gold",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury-meme-04-en.jpg"
+   },
+   "orig_air": "2026-12-16 01:00"
   },
   {
    "item": "f16_transport",
@@ -363,12 +568,28 @@
   },
   {
    "item": "FM_sang038",
-   "air": "2026-12-16 07:00",
+   "air": "2026-12-24 10:00",
    "postId": "e9a7715e-d0eb-47fa-a882-1def16db6e49",
    "yt_publication": "d2590463-e838-46c4-9196-69045a96d58b",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang038.mp4",
+    "title": "Nến Nhật cơ bản: thân nến, bóng nến, Doji, Engulfing #shorts",
+    "description": "Cây nến chỉ là bức ảnh chụp cuộc giằng co giữa người mua và người bán.\n\nThân nến cho biết ai thắng trong khoảng thời gian đó, bóng nến cho biết ai bị đẩy lùi. Thân dài là một bên thắng rõ, bóng dài là giá bị từ chối. Doji là hai bên giằng co, Engulfing là thân sau ôm trọn thân trước, gợi ý đổi phe. Một cây nến đứng một mình ít khi đủ để vào lệnh, nó chỉ có ý nghĩa khi nằm đúng vùng giá và đúng hướng xu hướng.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n🔗 https://fastfuriousmarkets.com/kien-thuc/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #nennhatcoban #tudienfury",
+    "tags": [
+     "nến Nhật",
+     "Doji",
+     "Engulfing",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang038.jpg"
+   },
+   "orig_air": "2026-12-16 07:00"
   },
   {
    "item": "r34_deadline",
@@ -390,30 +611,78 @@
   },
   {
    "item": "FM_toi038",
-   "air": "2026-12-16 19:30",
+   "air": "2026-12-25 10:00",
    "postId": "d159eb06-b60e-41b8-ad40-c24fda5096a4",
    "yt_publication": "360b9552-0eb3-47d7-a8f6-947768a066d4",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury038.mp4",
+    "title": "Nến đẹp chưa chắc là nến đúng #shorts",
+    "description": "Nến đẹp chưa chắc là nến đúng.\n\nCùng một cây nến từ chối, đặt giữa khoảng trống thì chẳng có nghĩa gì, đặt ở vùng hỗ trợ đúng xu hướng thì mới đáng cân nhắc.\n\nMẫu nến nào bạn hay gặp nhất trên biểu đồ vàng?\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #nennhatcoban #tudienfury",
+    "tags": [
+     "nến Nhật",
+     "vùng hỗ trợ",
+     "giá vàng",
+     "XAUUSD",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury038.jpg"
+   },
+   "orig_air": "2026-12-16 19:30"
   },
   {
    "item": "FM_pod09",
-   "air": "2026-12-16 20:00",
+   "air": "2026-12-26 10:00",
    "postId": "6a0f0523-d62e-4af5-8c6c-1402c7c19e1d",
    "yt_publication": "4f4949ad-3e58-49f6-afba-82abf7e102e1",
-   "status": "expired",
+   "status": "pending",
    "prio": 1,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury-podcast-09-crypto-4-chi-so.mp4",
+    "title": "Đọc thị trường crypto qua 4 chỉ số: Bitcoin, stablecoin, ETF, TVL | Fury Podcast 09",
+    "description": "Một năm crypto có thể đọc qua bốn chỉ số: giá Bitcoin, lượng stablecoin, dòng tiền ETF và TVL. Podcast 09 của Fury giải thích từng chỉ số bằng lời đơn giản, rồi ghép chúng thành một bức tranh thay vì nhìn từng con số riêng lẻ.\n\nMốc thời gian:\n0:00 Mở đầu: một năm, bốn con số\n1:16 Phần 1: Bitcoin, giá và cái bóng của đỉnh\n3:08 Phần 2: Stablecoin, lượng đạn trên bàn\n4:51 Phần 3: ETF, tiền lớn vào hay ra\n6:14 Phần 4: TVL, tiền nằm trong giao thức\n8:07 Phần 5: Ghép bốn chỉ số thành bức tranh\n\nNguồn số liệu: các trang dữ liệu công khai về giá Bitcoin, DefiLlama (stablecoin và TVL), CoinShares và các báo cáo dòng tiền ETF. Số liệu thay đổi từng ngày, hãy tự kiểm tra lại trước khi dùng.\n\n📘 Nhận Sổ tay 101 miễn phí: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=podcast&utm_campaign=pod09#qua-tang\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#crypto #bitcoin #podcast #furymarkets",
+    "tags": [
+     "crypto",
+     "bitcoin",
+     "stablecoin",
+     "ETF bitcoin",
+     "TVL",
+     "podcast crypto",
+     "Fury Podcast",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   },
+   "orig_air": "2026-12-16 20:00"
   },
   {
    "item": "FM_en038",
-   "air": "2026-12-16 21:00",
+   "air": "2026-12-23 15:00",
    "postId": "addc85b8-f8fa-4c0e-a7ce-dbd8ed65f446",
    "yt_publication": "d4204413-d585-4bc0-a79e-1e5df28f41c5",
-   "status": "expired",
+   "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN038.mp4",
+    "title": "How to Read a Candlestick: Don't Enter on a Doji Alone #shorts",
+    "description": "Candlestick (a bar showing open, high, low and close). Each candle tells one chapter of price.\n\nMistake: entering as soon as a Doji or Engulfing appears.\nFix: check the zone, the trend and the next candle before you trust any single candle.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=en038#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #candlestick #furymarkets",
+    "tags": [
+     "candlestick patterns",
+     "Doji",
+     "Engulfing",
+     "price action",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN038.jpg"
+   },
+   "orig_air": "2026-12-16 21:00"
   },
   {
    "item": "f17_freetime",
@@ -428,12 +697,28 @@
   },
   {
    "item": "FM_sang039",
-   "air": "2026-12-17 07:00",
+   "air": "2026-12-27 10:00",
    "postId": "a6b9e201-2934-4c1d-ad59-a98299925587",
    "yt_publication": "879dc0d5-bfd6-4dd9-bc3b-d9be80d64e8e",
-   "status": "expired",
+   "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang039.mp4",
+    "title": "Price Action là gì? Đọc thị trường bằng chính giá #shorts",
+    "description": "Chỉ báo chỉ là bản tính lại của giá, và nó luôn đến sau.\n\nPrice Action là đọc thị trường bằng chính giá: nến, đỉnh đáy và vùng giá. Fury đọc theo ba bước T L S: Trend là xu hướng, Levels là vùng giá, Signal là tín hiệu nến. Tín hiệu đứng một mình thất bại rất nhiều, có xu hướng mà không có vùng thì không biết vào ở đâu, có vùng mà ngược xu hướng thì thường chỉ là nhịp hồi ngắn. Chỉ khi cả ba cùng hướng mới tính tới chuyện đặt SL, tính RR và khối lượng.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n🔗 https://fastfuriousmarkets.com/kien-thuc/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #priceaction #tudienfury",
+    "tags": [
+     "price action",
+     "đọc giá",
+     "giá vàng",
+     "XAUUSD",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang039.jpg"
+   },
+   "orig_air": "2026-12-17 07:00"
   },
   {
    "item": "r35_wifi",
@@ -498,7 +783,21 @@
    "yt_publication": "604a8fbd-04b6-489d-82a5-2a1f91e84fce",
    "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury039.mp4",
+    "title": "Mười chỉ báo vẫn thua một cây nến đúng chỗ #shorts",
+    "description": "Mười chỉ báo vẫn thua một cây nến đúng chỗ.\n\nGiá là dữ liệu gốc, mọi tin tức, dòng tiền và tâm lý cuối cùng đều hiện ra thành giá. Chỉ báo chỉ là bản tính lại của giá nên luôn đến sau.\n\nTrong ba bước T, L, S, bạn hay bỏ sót bước nào nhất?\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #priceaction #tudienfury",
+    "tags": [
+     "price action",
+     "chỉ báo",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury039.jpg"
+   }
   },
   {
    "item": "FM_en039",
@@ -507,7 +806,21 @@
    "yt_publication": "f7eaf1e1-d083-4aac-a427-7bc951687c88",
    "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN039.mp4",
+    "title": "Price Action Explained: Trend, Levels, Signal #shorts",
+    "description": "Price Action (reading the market from price alone). Candles, swing points and price zones, no indicator stack.\n\nMistake: memorising ten candle patterns but ignoring trend and zones.\nFix: read in the order T, L, S: Trend, Levels, Signal.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=en039#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #priceaction #furymarkets",
+    "tags": [
+     "price action",
+     "support and resistance",
+     "trend",
+     "trading",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN039.jpg"
+   }
   },
   {
    "item": "f18_travel",
@@ -525,7 +838,22 @@
    "yt_publication": "0d3f1b59-531a-4bfc-93a4-ac44b134bf52",
    "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang040.mp4",
+    "title": "Khối lượng giao dịch là gì? Cú chạy cần đám đông #shorts",
+    "description": "Một cú chạy không có đám đông thì giống buổi biểu diễn không khán giả.\n\nKhối lượng cho biết có bao nhiêu người thật sự tham gia một cú di chuyển. Giá phá vùng kèm khối lượng tăng thì đáng tin hơn. Giá lên đỉnh mới nhưng khối lượng thấp hơn là đà yếu. Với vàng giao ngay XAU/USD, khối lượng trên MT5 là khối lượng tick, tức số lần giá nhảy, không phải số lượng thật, nên chỉ so sánh phiên này với phiên khác trên cùng một nguồn dữ liệu. Dùng khối lượng như bằng chứng phụ cho bước tín hiệu, không phải nút bấm.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n🔗 https://fastfuriousmarkets.com/kien-thuc/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #khoiluong #tudienfury",
+    "tags": [
+     "khối lượng giao dịch",
+     "volume",
+     "tick volume",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang040.jpg"
+   }
   },
   {
    "item": "FM_meme05",
@@ -534,7 +862,22 @@
    "yt_publication": "d9146a50-f479-4bbf-950e-d41919b8a548",
    "status": "pending",
    "prio": 3,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury-meme-05.mp4",
+    "title": "Lỗ 1R thành 3R rồi ngồi chờ phép màu 😅 #shorts",
+    "description": "Lỗ 1R thành 3R rồi ngồi nhìn app chờ phép màu 😅🦊 Còn bây giờ: cắt lỗ đúng kế hoạch, ngủ ngon.\n\nBạn đã bao giờ nói \"chờ chút nữa\" khi lệnh đang lỗ chưa? Comment cho Fury biết nhé.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #trading #catlo #giavang #furymarkets",
+    "tags": [
+     "cắt lỗ",
+     "stop loss",
+     "trader",
+     "tâm lý giao dịch",
+     "furymarkets",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury-meme-05.jpg"
+   }
   },
   {
    "item": "r36_gym",
@@ -599,7 +942,22 @@
    "yt_publication": "b52fd8d3-1a3b-4ae6-b2e9-2fc6dbecb572",
    "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury040.mp4",
+    "title": "Giá phá vùng mà không ai theo thì sao? #shorts",
+    "description": "Giá phá vùng mà không ai theo thì sao?\n\nHình minh họa: giá phá lên rồi quay lại ngay, vì cú phá không có đám đông đi cùng nên dễ bị kéo ngược.\n\nBạn có hay nhìn volume khi giá phá vùng không?\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #khoiluong #tudienfury",
+    "tags": [
+     "phá vùng",
+     "false breakout",
+     "volume",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury040.jpg"
+   }
   },
   {
    "item": "FM_pod10",
@@ -608,7 +966,22 @@
    "yt_publication": "cddf6a4b-5def-4a52-b43d-70527cde11d6",
    "status": "pending",
    "prio": 1,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury-podcast-10-5-bai-hoc-rui-ro.mp4",
+    "title": "5 bài học quản trị rủi ro trader phải học lại mỗi năm | Fury Podcast 10",
+    "description": "Mười lệnh thua liền không phải chuyện hiếm. Podcast 10 của Fury đi qua năm bài học quản trị rủi ro mà năm nào cũng phải học lại: quy tắc 1%, lỗ 50% cần lãi 100%, tương quan giữa các lệnh, đòn bẩy và liquidation, và kích thước vị thế khi biến động tăng gấp đôi.\n\nMốc thời gian:\n0:00 Mở đầu: mười lệnh thua liền\n1:01 Bài 1: Quy tắc 1%\n2:05 Bài 2: Lỗ 50% cần lãi 100%\n3:17 Bài 3: Tương quan, ba lệnh là một\n4:33 Bài 4: Đòn bẩy và liquidation\n6:06 Bài 5: Kích thước vị thế\n\n📘 Nhận Sổ tay 101 miễn phí (có file nhật ký giao dịch): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=podcast&utm_campaign=pod10#qua-tang\n\nNội dung giáo dục, không phải khuyến nghị đầu tư. Giao dịch luôn có rủi ro.\n\n#quantriruiro #trading #podcast #furymarkets",
+    "tags": [
+     "quản trị rủi ro",
+     "quy tắc 1%",
+     "đòn bẩy",
+     "liquidation",
+     "kích thước vị thế",
+     "Fury Podcast",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   }
   },
   {
    "item": "FM_en040",
@@ -617,7 +990,21 @@
    "yt_publication": "c1d1bcc7-dbb2-4576-bae5-84dfec0b6fff",
    "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN040.mp4",
+    "title": "Is Gold Volume Real? Tick Volume Explained #shorts",
+    "description": "Volume (how many people joined a move). It shows whether a move has a crowd behind it.\n\nMistake: treating gold tick volume like real stock volume.\nFix: use volume as supporting evidence at the signal step, never as a button.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=en040#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #volume #furymarkets",
+    "tags": [
+     "tick volume",
+     "volume trading",
+     "gold",
+     "forex volume",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN040.jpg"
+   }
   },
   {
    "item": "FM_meme05en",
@@ -626,7 +1013,21 @@
    "yt_publication": "6026abde-be21-465f-bfa9-e1d7084ac902",
    "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/Fury-meme-05-en.mp4",
+    "title": "A 1R Loss Became 3R and Now We Wait for a Miracle 😅 #shorts",
+    "description": "A 1R loss became 3R, and now we are staring at the app waiting for a miracle 😅🦊 The fix: cut at the plan, sleep well.\n\nHave you ever said \"just a bit longer\" on a losing trade? Tell Fury in the comments.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=meme05en#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #stoploss #furymarkets",
+    "tags": [
+     "stop loss",
+     "trading psychology",
+     "trader life",
+     "risk management",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury-meme-05-en.jpg"
+   }
   },
   {
    "item": "chart_t02",
@@ -635,7 +1036,19 @@
    "yt_publication": "10449125-6510-47e4-8f99-306ed7682d44",
    "status": "pending",
    "prio": 2,
-   "channel": "Fury Markets Global"
+   "channel": "Fury Markets Global",
+   "api": {
+    "r2_key": "fm/t02.mp4",
+    "title": "Move Your Stop Loss Once and 20 Winning Trades Are Gone #shorts",
+    "description": "Just move your Stop Loss a little... and 20 winning trades are gone.\n\nHave you been here? Tell Fury in the comments.\n\n🎁 Free Handbook 101 (risk rules, trading journal, checklists): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=trades_t02#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #stoploss #furymarkets",
+    "tags": [
+     "stop loss",
+     "risk management",
+     "trading mistakes",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   }
   },
   {
    "item": "f19_health",
@@ -673,7 +1086,22 @@
    "yt_publication": "5a5d83f5-b294-45ff-9bcd-8d8f84d58693",
    "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang041.mp4",
+    "title": "Token vesting là gì? Lịch mở khóa token #shorts",
+    "description": "Có những đợt token được mở ra mà người mua mới không hề hay biết.\n\nToken vesting là lịch quy định khi nào đội ngũ và nhà đầu tư được phép bán token. TGE là ngày token bắt đầu giao dịch, cliff là thời gian khóa hẳn, sau đó là các đợt unlock. FDV là giá trị nếu có đủ mọi token. Điều cần nhìn là đợt mở khóa lớn cỡ nào so với lượng đang lưu hành. Mở khóa không phải lúc nào cũng làm giá giảm vì thị trường hay tính trước, nhưng ít nhất bạn không bị bất ngờ.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n🔗 https://fastfuriousmarkets.com/kien-thuc/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #crypto #tokenvesting #tudienfury",
+    "tags": [
+     "token vesting",
+     "token unlock",
+     "FDV",
+     "crypto",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang041.jpg"
+   }
   },
   {
    "item": "r37_dog",
@@ -733,7 +1161,22 @@
    "yt_publication": "de742af4-f737-4b97-8916-a1adf3e1d503",
    "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury041.mp4",
+    "title": "Coin mới niêm yết, đừng quên lịch mở khóa #shorts",
+    "description": "Coin mới niêm yết, đừng quên lịch mở khóa.\n\nCùng một coin có thể có hai con số: vốn hóa lưu hành và FDV, tức giá trị nếu có đủ mọi token. Ví dụ minh họa là một trăm triệu so với bốn trăm năm mươi triệu đô la.\n\nTrước khi quan tâm một coin mới, bạn có xem lịch unlock không?\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #crypto #tokenvesting #tudienfury",
+    "tags": [
+     "FDV",
+     "vốn hóa",
+     "token unlock",
+     "crypto",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury041.jpg"
+   }
   },
   {
    "item": "FM_en041",
@@ -742,7 +1185,21 @@
    "yt_publication": "589568ee-eaaf-42e6-921f-97e20669883f",
    "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN041.mp4",
+    "title": "Token Vesting Explained: Check FDV and Unlocks First #shorts",
+    "description": "Token vesting (the schedule for when insiders may sell). It shows when the team and funds are allowed to sell.\n\nMistake: looking at circulating market cap and forgetting FDV and the unlock schedule.\nFix: check the unlock calendar and compare FDV with market cap before you decide anything.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=en041#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #crypto #tokenvesting #furymarkets",
+    "tags": [
+     "token vesting",
+     "token unlock",
+     "FDV",
+     "crypto",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN041.jpg"
+   }
   },
   {
    "item": "f20_people",
@@ -777,7 +1234,22 @@
    "yt_publication": "2026fdc1-29de-47eb-ae3f-025ecb1863e3",
    "status": "pending",
    "prio": 4,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/FurySang042.mp4",
+    "title": "Heikin Ashi là gì? Nến trung bình dễ thấy xu hướng #shorts",
+    "description": "Bức tranh vẫn là bức tranh đó, chỉ là kính đã được lau.\n\nHeikin Ashi nghĩa là thanh trung bình. Mỗi nến dùng trung bình của nến hiện tại và nến trước nên màu đổi ít hơn, xu hướng dễ thấy hơn. Đổi lại nó chậm hơn giá thật, tín hiệu đổi màu thường đến muộn, và giá đóng mở trên nến không phải giá thật nên không dùng để đặt SL hay TP. Cách dùng an toàn là bằng chứng phụ ở bước tín hiệu, sau khi xu hướng và vùng giá đã đúng.\n\n💬 Comment HANDBOOK, Fury gửi bạn Sổ tay 101 miễn phí\n🔗 https://fastfuriousmarkets.com/kien-thuc/\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#shorts #giavang #heikinashi #tudienfury",
+    "tags": [
+     "Heikin Ashi",
+     "nến Heikin Ashi",
+     "xu hướng",
+     "giá vàng",
+     "tudienfury",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FurySang042.jpg"
+   }
   },
   {
    "item": "r38_heater",
@@ -837,7 +1309,23 @@
    "yt_publication": "2ead5c9c-f3c9-461a-b514-8776266bbb60",
    "status": "pending",
    "prio": 1,
-   "channel": "UC3PAROzFuF6AAFBSkdYiQpg"
+   "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
+   "api": {
+    "r2_key": "fm/Fury-ai-mua-ai-ban-vang.mp4",
+    "title": "Ai mua, ai bán vàng? 4 nhóm quyết định giá vàng",
+    "description": "Lượng vàng giảm mà giá trị lại tăng, vì sao? Fury chia người mua và người bán vàng thành bốn nhóm: ngân hàng trung ương, quỹ ETF vàng, trang sức, và vàng thỏi cùng vàng đồng. Cuối video có bốn con số để bạn tự kiểm tra, rồi mới nói chuyện giá.\n\nMốc thời gian:\n0:00 Lượng vàng giảm, giá trị lại tăng\n0:43 Phần 1: Giá vàng là một cái chợ\n1:12 Phần 2: Nhóm 1, ngân hàng trung ương\n2:15 Phần 3: Nhóm 2, quỹ ETF vàng\n3:05 Phần 4: Trang sức và vàng thỏi, vàng đồng\n4:15 Phần 5: Bốn con số tự kiểm và lời giải bí ẩn\n4:57 Tóm tắt\n\nNguồn: Hội đồng Vàng Thế giới (World Gold Council), Gold Demand Trends quý ba 2026.\n\n📘 Nhận Sổ tay 101 miễn phí: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=long&utm_campaign=ai-mua-ai-ban-vang#qua-tang\n\nNội dung giáo dục, không phải khuyến nghị đầu tư.\n\n#giavang #xauusd #furymarkets",
+    "tags": [
+     "ai mua vàng",
+     "nhu cầu vàng",
+     "ngân hàng trung ương mua vàng",
+     "ETF vàng",
+     "giá vàng",
+     "World Gold Council",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-Fury-ai-mua-ai-ban-vang-cut.jpg"
+   }
   },
   {
    "item": "FM_en042",
@@ -846,7 +1334,21 @@
    "yt_publication": "42ed0b69-f301-41a5-b775-efe787b1a176",
    "status": "pending",
    "prio": 3,
-   "channel": "UCXdiMQHFLA4in9eGpjzVHog"
+   "channel": "UCXdiMQHFLA4in9eGpjzVHog",
+   "api": {
+    "r2_key": "fm/FuryEN042.mp4",
+    "title": "Heikin Ashi Explained: Don't Trade the Colour Change Alone #shorts",
+    "description": "Heikin Ashi (averaged bars). Candles smoothed by averaging.\n\nMistake: entering a trade only because the Heikin Ashi colour just changed.\nFix: use it only as supporting evidence once trend and zone are right.\n\nFree Handbook 101 gift: https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=en042#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #heikinashi #furymarkets",
+    "tags": [
+     "Heikin Ashi",
+     "candles",
+     "trend trading",
+     "technical analysis",
+     "Fury Markets"
+    ],
+    "categoryId": "27",
+    "cover_key": "fm/cover-FuryEN042.jpg"
+   }
   },
   {
    "item": "w1221_work",
@@ -931,7 +1433,19 @@
    "yt_publication": "b6001122-ea0e-4f6f-a5bf-b6358e4b6ea1",
    "status": "pending",
    "prio": 2,
-   "channel": "Fury Markets Global"
+   "channel": "Fury Markets Global",
+   "api": {
+    "r2_key": "fm/c11.mp4",
+    "title": "Five Losses in a Row and Still in the Game: The 1% Rule #shorts",
+    "description": "Five losses in a row. Still in the game. That is the 1% rule.\n\nHave you been here? Tell Fury in the comments.\n\n🎁 Free Handbook 101 (risk rules, trading journal, checklists): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=chart_c11#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #riskmanagement #furymarkets",
+    "tags": [
+     "1% rule",
+     "risk management",
+     "position sizing",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   }
   },
   {
    "item": "w1222_nature",
@@ -1093,7 +1607,19 @@
    "yt_publication": "6e89354d-87de-47c5-b54e-2db6cbbc3e9d",
    "status": "pending",
    "prio": 2,
-   "channel": "Fury Markets Global"
+   "channel": "Fury Markets Global",
+   "api": {
+    "r2_key": "fm/c10.mp4",
+    "title": "The Best Trade Today Might Be No Trade #shorts",
+    "description": "One more trade. One more trade. The best trade today might be no trade.\n\nHave you been here? Tell Fury in the comments.\n\n🎁 Free Handbook 101 (risk rules, trading journal, checklists): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=chart_c10#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #overtrading #furymarkets",
+    "tags": [
+     "overtrading",
+     "trading discipline",
+     "trading psychology",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   }
   },
   {
    "item": "w1224_home",
@@ -1254,7 +1780,19 @@
    "yt_publication": "8e4bb365-1fc0-4132-a40a-6067d7e4e381",
    "status": "pending",
    "prio": 2,
-   "channel": "Fury Markets Global"
+   "channel": "Fury Markets Global",
+   "api": {
+    "r2_key": "fm/c03.mp4",
+    "title": "Most of Trading Is Waiting for the Right Setup #shorts",
+    "description": "Waiting for the right setup. Then strike. Most of trading is waiting.\n\nHave you been here? Tell Fury in the comments.\n\n🎁 Free Handbook 101 (risk rules, trading journal, checklists): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=chart_c03#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #patience #furymarkets",
+    "tags": [
+     "trading patience",
+     "trading discipline",
+     "setup",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   }
   },
   {
    "item": "w1226_money",
@@ -1417,7 +1955,19 @@
    "yt_publication": "32e0f00a-7760-4b4b-b626-5d3da6b31ff9",
    "status": "pending",
    "prio": 2,
-   "channel": "Fury Markets Global"
+   "channel": "Fury Markets Global",
+   "api": {
+    "r2_key": "fm/c06.mp4",
+    "title": "Your Trading Journal Finds Your Edge Before You Do #shorts",
+    "description": "Wrote every trade. Found my edge. Your journal finds it before you do.\n\nHave you been here? Tell Fury in the comments.\n\n🎁 Free Handbook 101 (risk rules, trading journal, checklists): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=chart_c06#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #tradingjournal #furymarkets",
+    "tags": [
+     "trading journal",
+     "trading edge",
+     "trading discipline",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   }
   },
   {
    "item": "chart_c09",
@@ -1426,7 +1976,19 @@
    "yt_publication": "1a287bdf-ec03-4b00-8bc1-09bc3ebe0ee9",
    "status": "pending",
    "prio": 2,
-   "channel": "Fury Markets Global"
+   "channel": "Fury Markets Global",
+   "api": {
+    "r2_key": "fm/c09.mp4",
+    "title": "Boring and Consistent Beats Exciting and Broke #shorts",
+    "description": "Small boring steps every week add up. Boring and consistent beats exciting and broke.\n\nHave you been here? Tell Fury in the comments.\n\n🎁 Free Handbook 101 (risk rules, trading journal, checklists): https://fastfuriousmarkets.com/?utm_source=youtube&utm_medium=global&utm_campaign=chart_c09#qua-tang\n\nEducational content only, not financial advice. Trading involves risk.\n\n#shorts #trading #consistency #furymarkets",
+    "tags": [
+     "trading consistency",
+     "trading discipline",
+     "trading psychology",
+     "Fury Markets"
+    ],
+    "categoryId": "27"
+   }
   }
  ]
 }
