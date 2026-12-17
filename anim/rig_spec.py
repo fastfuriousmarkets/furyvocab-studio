@@ -1020,3 +1020,85 @@ SHORTS.update({
         _b("F", "Are you usually early or late? Answer in a sentence!", "Early or late?<br>Full sentence! 👇", [("F", "wave", 0, "end"), ("L", "wave", 0, "end")], cta=True),
     ]),
 })
+
+# Week 28 Dec 2026 to 03 Jan 2027 (themes rotate day by day)
+_END = [("F", "wave", 0, "end"), ("L", "wave", 0, "end")]
+_HAPPY = [("L", "expr", 0, "end", dict(eyes="happy")), ("F", "cheer", 0, "end")]
+_POINT = [("F", "point", 0, "end"), ("L", "think", 0, "end")]
+_NOD = [("F", "nod", 0, "end"), ("L", "nod", .4, "end")]
+def _ep(next_, title, bg, path, beats, look="F"):
+    d = dict(title=title, bg=bg, cta_path=path, chars={"F": dict(FURY_IN), "L": dict(LEO_R)}, beats=beats)
+    if next_: d["next"] = next_
+    return d
+SHORTS.update({
+"r46_wrong_email": _ep("Leo wants to leave early", "Sent the <b>WRONG</b><br>email? 📧", "room", "Career English packs", [
+    _b("L", "Fury! I send the cat photo to all company!", "<s>I send the cat photo to all company!</s> 😱", [("L", "jump", 0, .9, dict(h=120)), ("F", "expr", 0, "end", dict(eyes="wide", mouth="o"))], props=_prop("🐱")),
+    _b("F", "Stay calm. Write, please disregard my last email.", "Please <b>disregard</b><br>my last email. 🙏", _POINT, card=_card("disregard", "/ˌdɪsrɪˈɡɑːrd/", "🗑️ ignore it")),
+    _b("F", "Then explain briefly. I sent it by mistake.", "I sent it<br><b>by mistake</b>. 📨", _NOD, card=_card("by mistake", "/baɪ mɪˈsteɪk/", "🙈 not on purpose")),
+    _b("F", "And end politely. Sorry for any confusion.", "Sorry for any<br><b>confusion</b>. 🙂", [("F", "think", 0, "end"), ("L", "think", 0, "end")], card=_card("confusion", "/kənˈfjuːʒən/", "❓ when people are not sure")),
+    _b("L", "Please disregard my last email. I sent it by mistake. Sorry for any confusion.", "Please disregard my last email.<br>I sent it by mistake. 😊", _HAPPY),
+    _b("F", "Great. Now why is the boss replying?", "Why is the boss<br>replying? 👀", [("F", "look", 0, "end", dict(lx=4)), ("L", "sweat", 0, "end")]),
+    _b("L", "She wants more cat photos.", "She wants<br><b>more cat photos</b>. 🐱", [("L", "cheer", 0, "end"), ("F", "fall", .5, "end")], hold=.6),
+    _b("F", "Ever sent a message to the wrong person? Tell me!", "Wrong person?<br>Tell me! 👇", _END, cta=True),
+]),
+"r47_leave_early": _ep("Leo calls the doctor", "Need to <b>LEAVE</b><br>early? 🕓", "room", "Career English packs", [
+    _b("L", "Boss, I go home now. Bye.", "<s>I go home now. Bye.</s> 🎒", [("L", "run", 0, "+1.2", dict(x0=760, x1=900)), ("F", "expr", 0, "end", dict(eyes="wide", mouth="o"))], props=_prop("🎒")),
+    _b("F", "Ask first. Would it be possible to leave a bit early?", "Would it be <b>possible</b><br>to leave a bit early? 🙂", _POINT, card=_card("would it be possible", "/wʊd ɪt bi ˈpɑːsəbəl/", "🙏 a polite way to ask")),
+    _b("F", "Give a short reason. I have a family appointment.", "I have a family<br><b>appointment</b>. 🗓️", _NOD, card=_card("appointment", "/əˈpɔɪntmənt/", "🗓️ a planned meeting time")),
+    _b("F", "Then promise something. I'll make up the time tomorrow.", "I'll <b>make up</b> the time<br>tomorrow. ⏱️", [("F", "think", 0, "end"), ("L", "think", 0, "end")], card=_card("make up the time", "/meɪk ʌp ðə taɪm/", "⏱️ work extra later")),
+    _b("L", "Would it be possible to leave a bit early? I'll make up the time tomorrow.", "Would it be possible<br>to leave a bit early? 😊", _HAPPY),
+    _b("F", "Sure. What time do you need to go?", "Sure. What time? 🕓", [("F", "hips", 0, "end"), ("L", "think", 0, "end")]),
+    _b("L", "Nine fifteen. In the morning.", "9:15.<br><b>In the morning.</b> 😴", [("L", "slump", 0, "end"), ("F", "facepalm", .4, "end")], hold=.6),
+    _b("F", "How do you ask to leave early? Write it below!", "How would YOU ask? 👇", _END, cta=True),
+]),
+"r48_appointment": _ep("Leo gives a speech at a party", "Book a <b>DOCTOR</b><br>in English 📞", "room", "Career English packs", [
+    _b("L", "Hello. I want doctor. Now.", "<s>I want doctor. Now.</s> 📞", [("L", "angry", 0, "end"), ("F", "qmark", .3, "end")], props=_prop("📞")),
+    _b("F", "Start like this. I'd like to make an appointment, please.", "I'd like to make<br>an <b>appointment</b>. 🗓️", _POINT, card=_card("make an appointment", "/meɪk ən əˈpɔɪntmənt/", "🗓️ book a time")),
+    _b("F", "Say the problem. I've had a sore throat for two days.", "I've had a <b>sore throat</b><br>for two days. 🤒", _NOD, card=_card("sore throat", "/sɔːr θroʊt/", "😖 your throat hurts")),
+    _b("F", "Then ask, do you have anything this afternoon?", "Do you have anything<br><b>this afternoon</b>? 🕒", [("F", "think", 0, "end"), ("L", "think", 0, "end")], card=_card("this afternoon", "/ðɪs ˌæftərˈnuːn/", "🕒 later today")),
+    _b("L", "I'd like to make an appointment, please. I've had a sore throat for two days.", "I'd like to make an appointment.<br>I've had a sore throat. 😊", _HAPPY),
+    _b("F", "Three o'clock is free. Can I have your name?", "3 o'clock is free.<br>Your name? 📝", [("F", "nod", 0, "end"), ("L", "nod", .4, "end")]),
+    _b("L", "Leo. L, E, O. My throat feels better already.", "Leo. L, E, O.<br>I feel <b>better already</b>! 😄", [("L", "cheer", 0, "end"), ("F", "fall", .6, "end")], hold=.6),
+    _b("F", "What do you say when you call a doctor? Comment!", "Your phone line? 👇", _END, cta=True),
+]),
+"r49_toast": _ep("What is Leo's English level?", "Make a <b>TOAST</b><br>that works 🥂", "room", "Shadowing and video › Shadowing", [
+    _b("L", "Everybody! Drink! Finish!", "<s>Everybody! Drink! Finish!</s> 🥂", [("L", "cheer", 0, "end"), ("F", "expr", 0, "end", dict(eyes="wide", mouth="o"))], props=_prop("🥂")),
+    _b("F", "Warmer. I'd like to make a toast.", "I'd like to<br><b>make a toast</b>. 🥂", _POINT, card=_card("make a toast", "/meɪk ə toʊst/", "🥂 a few words before drinking")),
+    _b("F", "Thank people. Thank you all for being here.", "Thank you all<br><b>for being here</b>. 💗", _NOD, card=_card("for being here", "/fɔːr ˈbiːɪŋ hɪr/", "🙏 for coming")),
+    _b("F", "Then finish short. Here's to good friends.", "<b>Here's to</b><br>good friends! ✨", [("F", "cheer", 0, "end"), ("L", "think", 0, "end")], card=_card("here's to", "/hɪrz tuː/", "🎉 let us celebrate")),
+    _b("L", "I'd like to make a toast. Thank you all for being here. Here's to good friends.", "I'd like to make a toast.<br>Here's to good friends! 😊", _HAPPY),
+    _b("F", "Beautiful. You can sit down now.", "Beautiful.<br>Sit down now. 🙂", [("F", "nod", 0, "end"), ("L", "nod", .4, "end")]),
+    _b("L", "Wait. I have eleven more pages.", "Wait. I have<br><b>11 more pages</b>. 📜", [("L", "jump", 0, .9, dict(h=110)), ("F", "fall", .5, "end")], hold=.6),
+    _b("F", "Write your own one line toast in the comments!", "Your one line toast? 👇", _END, cta=True),
+]),
+"r50_level_test": _ep("Leo can't come tonight", "What is your<br><b>LEVEL</b>? 🧭", "room", "Home › Placement test", [
+    _b("L", "My English level is very very good. Maybe.", "My level is<br>very very good. <b>Maybe.</b> 😎", [("L", "hips", 0, "end"), ("F", "think", 0, "end")], props=_prop("😎")),
+    _b("F", "Don't guess. Take the free placement test on our website.", "Take the free<br><b>placement test</b>. 🧭", _POINT, card=_card("placement test", "/ˈpleɪsmənt test/", "📊 a test that finds your level")),
+    _b("F", "It takes about five minutes, and places you from A1 to B2.", "About 5 minutes.<br><b>A1 to B2</b>. ⏱️", _NOD, card=_card("level", "/ˈlevəl/", "🪜 how far you are")),
+    _b("F", "Then you get your own plan in five stages.", "Your own plan<br>in <b>5 stages</b>. 🗺️", [("F", "cheer", 0, "end"), ("L", "think", 0, "end")], card=_card("stage", "/steɪdʒ/", "👣 one step of a plan")),
+    _b("L", "I'll take the test right now.", "I'll take the test<br>right now. ✍️", [("L", "nod", 0, "end"), ("F", "nod", .4, "end")]),
+    _b("F", "Good. No looking at my answers.", "No looking at<br>my answers! 🙈", [("F", "hips", 0, "end"), ("L", "look", 0, "end", dict(lx=-4))]),
+    _b("L", "What if I only look with one eye?", "Only <b>one eye</b>? 👁️", [("L", "expr", 0, "end", dict(eyes="happy")), ("F", "facepalm", .4, "end")], hold=.6),
+    _b("F", "Guess your level first, then test it. Comment both!", "Guess: A1, A2,<br>B1 or B2? 👇", _END, cta=True),
+]),
+"r51_reschedule": _ep("Leo's suitcase does not arrive", "Can't <b>MAKE IT</b>?<br>Move the plan 📅", "street", "Shadowing and video › Shadowing", [
+    _b("L", "Fury, tonight I no go. Bye.", "<s>Tonight I no go. Bye.</s> 📱", [("L", "slump", 0, "end"), ("F", "expr", 0, "end", dict(eyes="wide", mouth="o"))], props=_prop("🎳")),
+    _b("F", "Kinder. I'm so sorry, I can't make it tonight.", "I'm so sorry,<br>I can't <b>make it</b>. 🙏", _POINT, card=_card("make it", "/meɪk ɪt/", "✅ be able to come")),
+    _b("F", "Then offer a new time. Could we do Saturday instead?", "Could we do Saturday<br><b>instead</b>? 📅", _NOD, card=_card("instead", "/ɪnˈsted/", "🔁 in place of that")),
+    _b("F", "And show you care. I've been looking forward to it.", "I've been<br><b>looking forward</b> to it. 🌟", [("F", "think", 0, "end"), ("L", "think", 0, "end")], card=_card("look forward to", "/lʊk ˈfɔːrwərd tuː/", "😊 feel happy about something coming")),
+    _b("L", "I'm so sorry, I can't make it tonight. Could we do Saturday instead?", "I can't make it tonight.<br>Saturday instead? 😊", _HAPPY),
+    _b("F", "Saturday works. What happened tonight?", "Saturday works.<br>What happened? 🤔", [("F", "hips", 0, "end"), ("L", "sweat", 0, "end")]),
+    _b("L", "My sofa asked me to stay.", "My <b>sofa</b> asked me<br>to stay. 🛋️", [("L", "slump", 0, "end"), ("F", "laugh", .3, "end")], hold=.6),
+    _b("F", "How do you cancel nicely? Comment your sentence!", "Your polite line? 👇", _END, cta=True),
+]),
+"r52_lost_bag": _ep(None, "Your <b>BAG</b> did not<br>arrive? 🧳", "room", "Map and travel › Travel", [
+    _b("L", "Where my bag? You eat my bag?", "<s>Where my bag? You eat my bag?</s> 😠", [("L", "angry", 0, "end"), ("F", "qmark", .3, "end")], props=_prop("🧳")),
+    _b("F", "Stay calm. Say, my suitcase didn't arrive.", "My suitcase<br><b>didn't arrive</b>. 🧳", _POINT, card=_card("arrive", "/əˈraɪv/", "🛬 reach a place")),
+    _b("F", "Describe it. It's a small black suitcase with a red ribbon.", "Small and black,<br>with a red <b>ribbon</b>. 🎀", _NOD, card=_card("ribbon", "/ˈrɪbən/", "🎀 a narrow strip of cloth")),
+    _b("F", "Then ask, could you deliver it to my hotel?", "Could you <b>deliver</b><br>it to my hotel? 🏨", [("F", "think", 0, "end"), ("L", "think", 0, "end")], card=_card("deliver", "/dɪˈlɪvər/", "🚚 bring it to you")),
+    _b("L", "My suitcase didn't arrive. Could you deliver it to my hotel?", "My suitcase didn't arrive.<br>Could you deliver it? 😊", _HAPPY),
+    _b("F", "Of course. What's inside the bag?", "What's <b>inside</b>? 🔎", [("F", "hips", 0, "end"), ("L", "think", 0, "end")]),
+    _b("L", "Forty bananas. It's a short trip.", "<b>40 bananas.</b><br>It's a short trip. 🍌", [("L", "cheer", 0, "end"), ("F", "fall", .5, "end")], hold=.6),
+    _b("F", "Has your bag ever gone missing? Tell me in English!", "Lost a bag before? 👇", _END, cta=True),
+]),
+})

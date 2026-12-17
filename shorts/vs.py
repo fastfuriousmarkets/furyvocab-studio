@@ -32,7 +32,11 @@ CARDS = {
 }
 import sys as _s
 if len(_s.argv)>1:
-    sys.path.insert(0,'.'); from dec_spec import P
+    sys.path.insert(0,'.')
+    if _s.argv[1]=="jan":
+        from jan_spec import P
+    else:
+        from dec_spec import P
     cols=[('#FFD6EA','#BFE3FF'),('#FFE3C2','#D6F5DE'),('#FFF0A8','#E6DCFF'),('#C9F0FF','#FFD6EA'),('#D6F5DE','#FFE3C2'),('#E6DCFF','#FFF0A8')]
     CARDS={p[0]:dict(a=p[1],ai=p[2],b=p[3],bi=p[4],la=p[5],lb=p[6],rule_a=p[7],rule_b=p[8],ca=cols[i%6][0],cb=cols[i%6][1]) for i,p in enumerate(P)}
 for k, c in CARDS.items():
@@ -57,4 +61,9 @@ ff-fury{{position:absolute;left:50%;bottom:20px;transform:translateX(-50%)}}
 <div class="brand">🦊 FuryVocab</div><div class="vs">VS</div><ff-fury pose="think" size="230"></ff-fury>
 </body></html>'''
     open(f"{k}.html","w").write(h)
-    subprocess.run(["python3","/tmp/shot.py","1080","1350",f"/home/claude/fv/vs/{k}.html",f"/home/claude/fv/vs/dec/{k}.png" if len(_s.argv)>1 else f"/home/claude/fv/vs/{k}.png"],check=True)
+    out=f"/home/claude/fv/vs/dec/{k}.png" if len(_s.argv)>1 else f"/home/claude/fv/vs/{k}.png"
+    if _s.argv[1:]==["jan"]:  # January cards go out with the other photo posts
+        import os; os.makedirs(f"/home/claude/fv/carousels/vs_{k}",exist_ok=True); out=f"/home/claude/fv/carousels/vs_{k}/01.png"
+    subprocess.run(["python3","/tmp/shot.py","1080","1350",f"/home/claude/fv/vs/{k}.html",out],check=True)
+    if _s.argv[1:]==["jan"]:
+        from PIL import Image; Image.open(out).convert("RGB").save(out[:-3]+"jpg",quality=90)

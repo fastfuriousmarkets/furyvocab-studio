@@ -108,3 +108,17 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
 - Grammar ladder done: past simple (3), past continuous (4). Next: 6 will vs going to, 7 can / could (5 is done).
 - Photo formats used: Wed laptop parts (16/12), opposites (23/12). Next Wed: what's inside. Next "Say it like a native" (odd week, week of 28/12): daily life.
 - Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park.
+- Week 28/12 to 03/01 (themes rotate day by day). Words: see podcast/fivewords_spec.py w1228 to w0103.
+  | Day | 06:30 five words | 12:30 photo | 17:30 VS | 19:30 skit | Podcast |
+  |---|---|---|---|---|---|
+  | Mon 28 | Health and body | Spot the words classroom (School) | scheduled earlier | r46 wrong email (Work) | Ep45 bus and train (City) |
+  | Tue 29 | City and transport | Grammar will vs going to | scheduled earlier | r47 leave early (Work) | Ep46 money habits (Shopping) |
+  | Wed 30 | School and study | What's inside: fridge (Food) | scheduled earlier | r48 doctor appointment (Health) | Ep47 customer service (Work) |
+  | Thu 31 | Free time | Spot the words airport (Travel) | scheduled earlier | r49 toast (People) | Ep48 nature (Nature) |
+  | Fri 01 | Home | Grammar can and could | beside/besides | r50 placement test (website) | Ep49 phone and apps (Tech) |
+  | Sat 02 | Travel | Say it like a native: at a friend's home (daily life) | meet/know | r51 reschedule (Free time) | Ep50 30 day check in |
+  | Sun 03 | Work | Recap quiz + odd one out | in time/on time | r52 lost bag (Travel) | Ep51 Shadow With Me 4 |
+- Grammar ladder done: will vs going to (6), can / could (7). Next: 8 must / have to / should, 9 comparatives.
+- Next Wed: picture grid or parts of a thing. Next "Say it like a native" (even week, week of 04/01): WORK situation.
+- Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport.
+- VS pairs used from January: shorts/jan_spec.py (beside/besides, meet/know, in time/on time).

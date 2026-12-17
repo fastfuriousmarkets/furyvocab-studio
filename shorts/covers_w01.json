@@ -1,0 +1,16 @@
+{
+"w1228_health":{"bg":"green","a":"DOCTOR","b":"WORDS 🩺","sub":"Say all 5 right","pose":"think","size":150,"props":[["🩺",90,1150,170],["🌡️",820,1180,150]]},
+"w1229_city":{"bg":"blue","a":"CITY WALK","b":"TEST! 🏙️","sub":"5 street words","pose":"point","size":140,"props":[["🚦",90,1150,170],["⛪",820,1180,150]]},
+"w1230_school":{"bg":"yellow","a":"SILENT K?","b":"TRY IT 🔬","sub":"5 study words","pose":"oops","size":150,"props":[["📚",90,1150,170],["🧪",820,1180,150]]},
+"w1231_freetime":{"bg":"pink","a":"YOU SAY IT","b":"WRONG! 🎸","sub":"5 hobby words","pose":"oops","size":140,"props":[["🎸",90,1150,170],["📷",820,1180,150]]},
+"w0101_home":{"bg":"orange","a":"CAN YOU","b":"SAY IT? 🏡","sub":"5 things at home","pose":"think","size":150,"props":[["🚰",90,1150,170],["🪟",820,1180,150]]},
+"w0102_travel":{"bg":"blue","a":"TRIP","b":"WORDS 🧳","sub":"Say them before you fly","pose":"point","size":160,"props":[["✈️",90,1150,170],["🛂",820,1180,150]]},
+"w0103_work":{"bg":"green","a":"HARD WORK","b":"WORDS! 💼","sub":"Can you say all 5?","pose":"yay","size":135,"props":[["🤝",90,1150,170],["🗂️",820,1180,150]]},
+"r46_wrong_email":{"bg":"yellow","a":"WRONG","b":"EMAIL? 📧","sub":"Fix it politely","pose":"oops","size":160,"props":[["📧",90,1150,170],["😱",820,1180,150]]},
+"r47_leave_early":{"bg":"blue","a":"NEED TO","b":"LEAVE EARLY? 🕓","sub":"Ask your boss like this","pose":"think","size":120,"props":[["🕓",90,1150,170],["🏢",820,1180,150]]},
+"r48_appointment":{"bg":"green","a":"SEE A","b":"DOCTOR? 📞","sub":"Book it in English","pose":"point","size":150,"props":[["📞",90,1150,170],["🩺",820,1180,150]]},
+"r49_toast":{"bg":"pink","a":"MAKE A","b":"TOAST! 🥂","sub":"Short and warm","pose":"yay","size":160,"props":[["🥂",90,1150,170],["🎉",820,1180,150]]},
+"r50_level_test":{"bg":"orange","a":"WHAT IS YOUR","b":"LEVEL? 🧭","sub":"Free 5 minute test","pose":"point","size":120,"props":[["🧭",90,1150,170],["📊",820,1180,150]]},
+"r51_reschedule":{"bg":"yellow","a":"CAN'T","b":"MAKE IT? 📅","sub":"Move the plan politely","pose":"warn","size":140,"props":[["📅",90,1150,170],["🎳",820,1180,150]]},
+"r52_lost_bag":{"bg":"blue","a":"NO BAG","b":"AT THE AIRPORT? 🧳","sub":"Say this at the desk","pose":"oops","size":110,"props":[["🧳",90,1150,170],["✈️",820,1180,150]]}
+}

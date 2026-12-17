@@ -23,6 +23,11 @@
    "theme": "rotating",
    "files": "drafts_w52.txt",
    "r2": "week/2026-12-10/"
+  },
+  "2026-12-28": {
+   "status": "specs",
+   "theme": "rotating",
+   "note": "Also draft 3 VS cards at 17:30 (IG + TikTok photo): 01/01 vs_beside_besides, 02/01 vs_meet_know, 03/01 vs_intime_ontime (captions from shorts/jan_spec.py, VS caption pattern in WEEKLY.md). YouTube titles are in playlists.json map."
   }
  }
 }
