@@ -1,0 +1,18 @@
+name: YouTube status check
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "video ids, comma separated (empty = all API uploads)", required: false, default: "" }
+      channel: { description: "FuryVocab, Fury Markets or Fury Markets Global", required: true, default: FuryVocab }
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ inputs.channel == 'Fury Markets' && secrets.YT_REFRESH_TOKEN_FM || inputs.channel == 'Fury Markets Global' && secrets.YT_REFRESH_TOKEN_FMG || secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: python3 scripts/yt_status.py
