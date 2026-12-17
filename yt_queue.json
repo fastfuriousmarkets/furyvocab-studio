@@ -141,7 +141,7 @@
    "air": "2026-12-17 17:54",
    "postId": "8ff9b9dd-3ee7-41eb-8ac0-487fcd44acfe",
    "yt_publication": "91ea8934-2dd3-4de1-8166-35279d3efb58",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -160,7 +160,10 @@
     "categoryId": "27",
     "cover_key": "fm/cover-Fury034.jpg"
    },
-   "orig_air": "2026-12-12 19:30"
+   "orig_air": "2026-12-12 19:30",
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "BoxxoZoFhGU"
   },
   {
    "item": "FM_en-034",
@@ -201,7 +204,7 @@
    "air": "2026-12-18 10:00",
    "postId": "990468a5-2d7e-4997-bdc7-85201cf6b18c",
    "yt_publication": "4d47b282-848d-4c90-a61a-10c531f5fb49",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -219,7 +222,10 @@
     "categoryId": "27",
     "cover_key": "fm/cover-FurySang035.jpg"
    },
-   "orig_air": "2026-12-13 07:00"
+   "orig_air": "2026-12-13 07:00",
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "vg1wKnHoTDU"
   },
   {
    "item": "r31_compliment",
@@ -281,7 +287,7 @@
    "air": "2026-12-19 10:00",
    "postId": "50f25279-c1ad-4742-b418-66fa88a4e0e6",
    "yt_publication": "03d15c61-29fe-40c1-a80e-7977857551da",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -299,7 +305,10 @@
     "categoryId": "27",
     "cover_key": "fm/cover-FurySang036.jpg"
    },
-   "orig_air": "2026-12-14 07:00"
+   "orig_air": "2026-12-14 07:00",
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "liW6Eul5c0c"
   },
   {
    "item": "r32_raise",
@@ -781,7 +790,7 @@
    "air": "2026-12-17 19:30",
    "postId": "63a593a2-6122-4857-a434-dabab63e4359",
    "yt_publication": "604a8fbd-04b6-489d-82a5-2a1f91e84fce",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -797,7 +806,10 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-Fury039.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "QEBoSICaLhs"
   },
   {
    "item": "FM_en039",
@@ -836,7 +848,7 @@
    "air": "2026-12-18 07:00",
    "postId": "616b442a-d00a-4aea-acd9-846c21d3ef84",
    "yt_publication": "0d3f1b59-531a-4bfc-93a4-ac44b134bf52",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -853,14 +865,17 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-FurySang040.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "lykRuMZg_uU"
   },
   {
    "item": "FM_meme05",
    "air": "2026-12-18 12:00",
    "postId": "3a035185-98c5-4ce5-b996-4841cd6bc9b4",
    "yt_publication": "d9146a50-f479-4bbf-950e-d41919b8a548",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -877,7 +892,10 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-Fury-meme-05.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "SYWuw_o0x3g"
   },
   {
    "item": "r36_gym",
@@ -940,7 +958,7 @@
    "air": "2026-12-18 19:30",
    "postId": "95034015-eccf-4df5-9228-6b56f2810125",
    "yt_publication": "b52fd8d3-1a3b-4ae6-b2e9-2fc6dbecb572",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -957,14 +975,17 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-Fury040.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "ohe6-FeEF9I"
   },
   {
    "item": "FM_pod10",
    "air": "2026-12-18 20:00",
    "postId": "56b59a44-c908-463e-a5b6-ebb04d5d7b62",
    "yt_publication": "cddf6a4b-5def-4a52-b43d-70527cde11d6",
-   "status": "pending",
+   "status": "done",
    "prio": 1,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -981,7 +1002,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "bsENYQSOwiQ"
   },
   {
    "item": "FM_en040",
@@ -1084,7 +1108,7 @@
    "air": "2026-12-19 07:00",
    "postId": "3330afa1-b359-49a8-9ed5-3799b311c9ae",
    "yt_publication": "5a5d83f5-b294-45ff-9bcd-8d8f84d58693",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "channel": "UC3PAROzFuF6AAFBSkdYiQpg",
    "api": {
@@ -1101,7 +1125,10 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-FurySang041.jpg"
-   }
+   },
+   "sent": "2026-12-17",
+   "via": "api",
+   "yt_video": "f1LSbZ1AZC8"
   },
   {
    "item": "r37_dog",
