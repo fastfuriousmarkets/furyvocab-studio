@@ -68,7 +68,7 @@ Tested 17/12: uploads with Joy's own Google Cloud project stay public (f10_drink
 - When Joy says "duyệt hết": publish only the TikTok and Instagram destinations in vidIQ. Do NOT publish YouTube destinations in vidIQ.
 - Append every YouTube item to yt_queue.json with an "api" job (all fields filled, English only, no dashes):
   {"item", "air": "YYYY-MM-DD HH:MM" (GMT+7), "channel": "FuryVocab" | "Fury Markets" | "Fury Markets Global", "status": "pending", "prio",
-   "api": {"r2_key": "week/<run date>/<item>.mp4", "cover_key": "week/<run date>/<item>_cover.jpg", "title" (max 100, Shorts end with #shorts),
+   "api": {"r2_key": "week/<run date>/<item>.mp4" (or "url": public https link), "cover_key": "week/<run date>/<item>_cover.jpg" (or "cover_url"), "title" (max 100, Shorts end with #shorts),
            "description", "tags": [...], "categoryId": "27"}}
 - The GitHub workflow "YouTube queue (API, free)" runs daily at 16:00 GMT+7 and uploads the next 48 hours, scheduled for each air time. Playlists (auto) then sorts them. No Claude run is needed.
 - Items without "api" (added before 17/12) are still sent by the scheduled task "YouTube queue 3 kênh" through vidIQ until they run out.

@@ -2,7 +2,8 @@
 """Upload one video from R2 to YouTube with the owner's own API project (free).
 
 Reads one job (JSON) from the env var JOB or the file given as argument:
-  {"r2_key": "week/.../x.mp4", "cover_key": "week/.../x_cover.jpg" (optional),
+  {"r2_key": "week/.../x.mp4" OR "url": "https://...mp4",
+   "cover_key": "week/.../x_cover.jpg" OR "cover_url": "https://...jpg" (optional),
    "title": "...", "description": "...", "tags": [...], "categoryId": "27",
    "privacy": "public" | "private" | "unlisted", "publishAt": "2026-12-20T23:30:00Z" (optional)}
 publishAt needs privacy "private"; YouTube makes it public at that time.
@@ -21,6 +22,13 @@ def token():
     return json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", body))["access_token"]
 
 
+def fetch(job, key_field, url_field):
+    """A file from R2 (key) or from a public https URL (url), e.g. fastfuriousmarkets.com/social/lo-X/..."""
+    if job.get(url_field):
+        return urllib.request.urlopen(urllib.request.Request(job[url_field], headers={"User-Agent": "fury-yt"})).read()
+    return r2(job[key_field])
+
+
 def r2(key):
     req = urllib.request.Request(os.environ["R2"] + "/" + urllib.parse.quote(key),
                                  headers={"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"]})
@@ -28,7 +36,7 @@ def r2(key):
 
 
 def upload(job, tok):
-    data = r2(job["r2_key"])
+    data = fetch(job, "r2_key", "url")
     print("video bytes:", len(data))
     status = {"privacyStatus": job.get("privacy", "public"), "selfDeclaredMadeForKids": False}
     if job.get("publishAt"):
@@ -47,9 +55,9 @@ def upload(job, tok):
     vid = json.load(urllib.request.urlopen(up))["id"]
     print("uploaded:", vid, "https://youtu.be/" + vid)
 
-    if job.get("cover_key"):
+    if job.get("cover_key") or job.get("cover_url"):
         try:
-            img = r2(job["cover_key"])
+            img = fetch(job, "cover_key", "cover_url")
             t = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
                                        data=img, method="POST",
                                        headers={"Authorization": "Bearer " + tok, "Content-Type": "image/jpeg"})
