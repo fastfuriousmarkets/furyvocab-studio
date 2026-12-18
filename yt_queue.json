@@ -851,7 +851,7 @@
    "air": "2026-12-18 18:00",
    "postId": "125c392f-69a5-403c-be75-beac78416e84",
    "yt_publication": "88a78ef7-e092-4b9d-97c0-bfc9a7da089d",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 4,
    "orig_air": "2026-12-18 06:30",
@@ -868,7 +868,10 @@
      "airport english"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-18",
+   "via": "api",
+   "yt_video": "z6t7WjOdGeU"
   },
   {
    "item": "FM_sang040",
@@ -1171,7 +1174,7 @@
    "air": "2026-12-19 19:30",
    "postId": "20eeb2a5-a4c5-439a-816c-0fb672b8086e",
    "yt_publication": "13865e2d-6a7f-4dba-90d5-0aa4033c2e79",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 4,
    "api": {
@@ -1190,14 +1193,17 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-18",
+   "via": "api",
+   "yt_video": "j0GhGK3jBz8"
   },
   {
    "item": "ep36",
    "air": "2026-12-19 19:30",
    "postId": "bbe87782-52b0-495a-8d04-75c2c608a4b8",
    "yt_publication": "5ad5b631-fc76-4b0d-a55d-f6e9a3fc88a6",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 1,
    "api": {
@@ -1215,7 +1221,10 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-18",
+   "via": "api",
+   "yt_video": "bKXB5xd3AuA"
   },
   {
    "item": "FM_toi041",
@@ -1269,7 +1278,7 @@
    "air": "2026-12-20 06:30",
    "postId": "ad932f7b-db26-477f-8fd7-720d9c3fe297",
    "yt_publication": "3ce6dd40-393b-478e-b48e-3cd10fe885b5",
-   "status": "pending",
+   "status": "done",
    "channel": "FuryVocab",
    "prio": 4,
    "api": {
@@ -1288,7 +1297,10 @@
      "fury vocab"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-18",
+   "via": "api",
+   "yt_video": "Rj9gyAtWRco"
   },
   {
    "item": "FM_sang042",
