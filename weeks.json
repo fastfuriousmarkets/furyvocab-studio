@@ -46,6 +46,11 @@
    "status": "specs",
    "theme": "rotating",
    "note": "Specs pushed 18/12/2026. Build queue is in queue_w04.sh and was NOT copied to queue.sh yet: R2 answers 'Please enable R2 through the Cloudflare Dashboard' (week 11 Jan build rendered fine but failed at Upload to R2 with 403). After Joy re-enables R2: re-run the failed week 11 Jan Build week run, then copy queue_w04.sh to queue.sh and push to build this week. 17:30 VS cards 18 to 24 Jan from shorts/jan_spec.py. Pre approval: see 2027-01-04 note (Joy approved on 18/12/2026)."
+  },
+  "2027-01-25": {
+   "status": "specs",
+   "theme": "rotating",
+   "note": "Specs pushed 18/12/2026. Build queue is in queue_w05.sh and was NOT copied to queue.sh yet: R2 still answers 'Please enable R2 through the Cloudflare Dashboard' (403). After Joy re-enables R2 and weeks 11 Jan and 18 Jan are built: copy queue_w05.sh to queue.sh and push to build this week. 17:30 VS cards 25 to 31 Jan from shorts/jan_spec.py. Last week of target_end. Pre approval: see 2027-01-04 note (Joy approved on 18/12/2026)."
   }
  }
 }

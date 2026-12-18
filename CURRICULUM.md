@@ -164,3 +164,17 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
 - Photo formats used: Wed what's inside school bag (20/01). Next Wed: parts of a thing or opposites. Next "Say it like a native" (odd week, week of 25/01): daily life.
 - Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport, garden, bus stop, kitchen, laundry room, office desk, train station.
 - VS pairs used in January 18 to 24: fewer/less, bored/boring, loose/lose, worse/worst, almost/most, each/every, until/by.
+- Week 25/01 to 31/01 (themes rotate day by day). Words: podcast/fivewords_spec.py w0125 to w0131.
+  | Day | 06:30 five words | 12:30 photo | 17:30 VS | 19:30 skit | Podcast |
+  |---|---|---|---|---|---|
+  | Mon 25 | City (subway, downtown, tram, billboard, fountain) | Spot the words bakery (Food) | tall/high | r74 admit a mistake (Work) | Ep73 work emails (Work) |
+  | Tue 26 | Home (pillow, blanket, radiator, doormat, cushion) | Grammar there is / there are | clothes/cloth | r75 cold medicine at the pharmacy (Health) | Ep74 grocery shopping (Shopping) |
+  | Wed 27 | School (chalk, essay, timetable, principal, eraser) | Parts of a car (City) | holiday/vacation | r76 Shadowing (website) | Ep75 computer and phone problems (Tech) |
+  | Thu 28 | Travel (hostel, backpack, sunscreen, ferry, jet lag) | Spot the words doctor's office (Health) | choose/choice | r77 swap a shift (Work) | Ep76 sports and exercise (Free time) |
+  | Fri 29 | Work (resume, cubicle, payroll, intern, spreadsheet) | Grammar first conditional | arrive in/arrive at | r78 forgot a birthday (People) | Ep77 your best friend (People) |
+  | Sat 30 | Nature (desert, forest, cave, swamp, pebble) | Say it like a native: at a coffee shop (daily life) | breath/breathe | r79 where is the restroom (Shopping) | Ep78 Guess the Job quiz |
+  | Sun 31 | Animals (octopus, dolphin, butterfly, mosquito, crocodile) | Recap quiz + odd one out | soon/early | r80 invite a friend to the movies (Free time) | Ep79 Fury's Hotel roleplay |
+- Grammar ladder done: there is / there are (15), first conditional (16). Next: 17 second conditional, 18 passive voice.
+- Photo formats used: Wed parts of a car (27/01). Next Wed: opposites or picture grid. Next "Say it like a native" (even week, week of 01/02): WORK situation.
+- Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport, garden, bus stop, kitchen, laundry room, office desk, train station, bakery, doctor's office.
+- VS pairs used in January 25 to 31: tall/high, clothes/cloth, holiday/vacation, choose/choice, arrive in/arrive at, breath/breathe, soon/early.

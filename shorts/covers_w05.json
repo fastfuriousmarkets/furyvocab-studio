@@ -1,0 +1,156 @@
+{
+"w0125_city": {
+"bg": "blue",
+"a": "CITY",
+"b": "WORDS! 🏙️",
+"sub": "Downtown, not down tone",
+"pose": "point",
+"size": 145,
+"props": [
+[
+"🚇",
+90,
+1150,
+170
+],
+[
+"⛲",
+820,
+1180,
+150
+]
+]
+},
+"w0126_home": {
+"bg": "pink",
+"a": "COZY HOME",
+"b": "TEST! 🛋️",
+"sub": "Cushion, pillow, blanket",
+"pose": "yay",
+"size": 140,
+"props": [
+[
+"🛋️",
+90,
+1150,
+170
+],
+[
+"🛏️",
+820,
+1180,
+150
+]
+]
+},
+"w0127_school": {
+"bg": "yellow",
+"a": "CLASSROOM",
+"b": "WRONG? 📝",
+"sub": "The L in chalk is silent",
+"pose": "warn",
+"size": 135,
+"props": [
+[
+"🖍️",
+90,
+1150,
+170
+],
+[
+"📝",
+820,
+1180,
+150
+]
+]
+},
+"w0128_travel": {
+"bg": "green",
+"a": "TRAVEL",
+"b": "WORDS! 🎒",
+"sub": "Hostel is not hotel",
+"pose": "oops",
+"size": 145,
+"props": [
+[
+"🎒",
+90,
+1150,
+170
+],
+[
+"⛴️",
+820,
+1180,
+150
+]
+]
+},
+"w0129_work": {
+"bg": "orange",
+"a": "OFFICE",
+"b": "TEST! 📊",
+"sub": "Resume, not re zoom",
+"pose": "think",
+"size": 150,
+"props": [
+[
+"📊",
+90,
+1150,
+170
+],
+[
+"📄",
+820,
+1180,
+150
+]
+]
+},
+"w0130_nature": {
+"bg": "green",
+"a": "DESERT OR",
+"b": "DESSERT? 🏜️",
+"sub": "5 wild places to say right",
+"pose": "warn",
+"size": 130,
+"props": [
+[
+"🏜️",
+90,
+1150,
+170
+],
+[
+"🌲",
+820,
+1180,
+150
+]
+]
+},
+"w0131_animals": {
+"bg": "blue",
+"a": "ANIMAL",
+"b": "WORDS! 🐙",
+"sub": "Mosquito, octopus and more",
+"pose": "yay",
+"size": 145,
+"props": [
+[
+"🐙",
+90,
+1150,
+170
+],
+[
+"🐊",
+820,
+1180,
+150
+]
+]
+}
+}

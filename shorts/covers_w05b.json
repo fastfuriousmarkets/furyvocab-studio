@@ -1,0 +1,156 @@
+{
+"r74_my_mistake": {
+"bg": "orange",
+"a": "MADE A",
+"b": "MISTAKE? 🙋",
+"sub": "Say this at work",
+"pose": "oops",
+"size": 140,
+"props": [
+[
+"📉",
+90,
+1150,
+170
+],
+[
+"🛠️",
+820,
+1180,
+150
+]
+]
+},
+"r75_pharmacy": {
+"bg": "green",
+"a": "GOT A",
+"b": "COLD? 💊",
+"sub": "Ask the pharmacist",
+"pose": "think",
+"size": 145,
+"props": [
+[
+"🤧",
+90,
+1150,
+170
+],
+[
+"💊",
+820,
+1180,
+150
+]
+]
+},
+"r76_shadowing": {
+"bg": "blue",
+"a": "SPEAK",
+"b": "FASTER 🎧",
+"sub": "Shadowing on our website",
+"pose": "point",
+"size": 145,
+"props": [
+[
+"🎧",
+90,
+1150,
+170
+],
+[
+"🗣️",
+820,
+1180,
+150
+]
+]
+},
+"r77_swap_shift": {
+"bg": "yellow",
+"a": "SWAP A",
+"b": "SHIFT? 🔄",
+"sub": "Ask your coworker like this",
+"pose": "speak",
+"size": 135,
+"props": [
+[
+"📅",
+90,
+1150,
+170
+],
+[
+"🔄",
+820,
+1180,
+150
+]
+]
+},
+"r78_forgot_birthday": {
+"bg": "pink",
+"a": "FORGOT A",
+"b": "BIRTHDAY? 🎂",
+"sub": "Say sorry like this",
+"pose": "oops",
+"size": 130,
+"props": [
+[
+"🎂",
+90,
+1150,
+170
+],
+[
+"🎉",
+820,
+1180,
+150
+]
+]
+},
+"r79_restroom": {
+"bg": "green",
+"a": "WHERE IS THE",
+"b": "RESTROOM? 🚻",
+"sub": "Ask politely",
+"pose": "think",
+"size": 125,
+"props": [
+[
+"🚻",
+90,
+1150,
+170
+],
+[
+"🛗",
+820,
+1180,
+150
+]
+]
+},
+"r80_cinema": {
+"bg": "orange",
+"a": "INVITE A",
+"b": "FRIEND? 🍿",
+"sub": "To the movies, like this",
+"pose": "yay",
+"size": 140,
+"props": [
+[
+"🍿",
+90,
+1150,
+170
+],
+[
+"🎬",
+820,
+1180,
+150
+]
+]
+}
+}
