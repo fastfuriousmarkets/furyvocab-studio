@@ -404,7 +404,7 @@
    "air": "2026-12-20 15:00",
    "postId": "fbf991ab-b32e-4f17-988c-0321cd4a71e3",
    "yt_publication": "65ab3752-f982-45a9-bf19-54fa10aca2e0",
-   "status": "pending",
+   "status": "done",
    "prio": 1,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -422,7 +422,10 @@
     ],
     "categoryId": "27"
    },
-   "orig_air": "2026-12-14 21:00"
+   "orig_air": "2026-12-14 21:00",
+   "sent": "2026-12-18",
+   "via": "api",
+   "yt_video": "dWXE4Cq4pcM"
   },
   {
    "item": "f15_shopping",
@@ -1261,7 +1264,7 @@
    "air": "2026-12-19 21:00",
    "postId": "b2babf9c-6405-4589-a826-788177dbb680",
    "yt_publication": "589568ee-eaaf-42e6-921f-97e20669883f",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "channel": "UCXdiMQHFLA4in9eGpjzVHog",
    "api": {
@@ -1277,7 +1280,10 @@
     ],
     "categoryId": "27",
     "cover_key": "fm/cover-FuryEN041.jpg"
-   }
+   },
+   "sent": "2026-12-18",
+   "via": "api",
+   "yt_video": "YUgeJQDcQ_o"
   },
   {
    "item": "f20_people",
