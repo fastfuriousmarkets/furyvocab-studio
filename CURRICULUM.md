@@ -122,3 +122,17 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
 - Next Wed: picture grid or parts of a thing. Next "Say it like a native" (even week, week of 04/01): WORK situation.
 - Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport.
 - VS pairs used from January: shorts/jan_spec.py (beside/besides, meet/know, in time/on time).
+- Week 04/01 to 10/01 (themes rotate day by day). Words: podcast/fivewords_spec.py w0104 to w0110.
+  | Day | 06:30 five words | 12:30 photo | 17:30 VS | 19:30 skit | Podcast |
+  |---|---|---|---|---|---|
+  | Mon 04 | Food (zucchini, asparagus, lasagna, pretzel, burrito) | Spot the words garden (Nature) | during/while | r53 ask for feedback (Work) | Ep52 small talk with colleagues (Work) |
+  | Tue 05 | Shopping (voucher, wholesale, mannequin, boutique, outlet) | Grammar must / have to / should | wait/expect | r54 leaking sink (Home) | Ep53 online shopping and returns |
+  | Wed 06 | Weather (blizzard, tornado, puddle, frost, thunderstorm) | Parts of a bike | ago/before | r55 charger (Tech) | Ep54 describe your weekend |
+  | Thu 07 | Tech (pixel, bandwidth, hashtag, selfie, touchscreen) | Spot the words bus stop (City) | so/such | r56 say no politely (Work) | Ep55 healthy habits |
+  | Fri 08 | Feelings (relieved, cheerful, overwhelmed, ashamed, delighted) | Grammar comparatives and superlatives | everyday/every day | r57 weather small talk | Ep56 interview follow up (Work) |
+  | Sat 09 | Hobbies (knitting, jigsaw, sketch, camping, campfire) | Say it like a native: giving an update in a meeting (WORK) | stay/live | r58 meet his parents | Ep57 City Survival 3 |
+  | Sun 10 | Health (vaccine, stretcher, sneeze, ambulance, cramp) | Recap quiz + odd one out | used to/get used to | r59 Career English packs (website) | Ep58 Shadow With Me 5 |
+- Grammar ladder done: must / have to / should (8), comparatives and superlatives (9). Next: 10 some / any, 11 a / an / the.
+- Photo formats used: Wed bike parts (06/01). Next Wed: opposites or picture grid. Next "Say it like a native" (odd week, week of 11/01): daily life.
+- Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport, garden, bus stop.
+- VS pairs used in January 04 to 10: during/while, wait/expect, ago/before, so/such, everyday/every day, stay/live, used to/get used to.

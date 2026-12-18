@@ -1,0 +1,156 @@
+{
+"r53_feedback": {
+"bg": "yellow",
+"a": "ASK FOR",
+"b": "FEEDBACK 💬",
+"sub": "Do not say tell me now",
+"pose": "think",
+"size": 140,
+"props": [
+[
+"💬",
+90,
+1150,
+170
+],
+[
+"📋",
+820,
+1180,
+150
+]
+]
+},
+"r54_leaking_sink": {
+"bg": "blue",
+"a": "SINK",
+"b": "LEAKING? 🚰",
+"sub": "Tell the landlord calmly",
+"pose": "oops",
+"size": 150,
+"props": [
+[
+"🚰",
+90,
+1150,
+170
+],
+[
+"🔧",
+820,
+1180,
+150
+]
+]
+},
+"r55_charger": {
+"bg": "green",
+"a": "PHONE AT",
+"b": "1%? 🔋",
+"sub": "Ask for a charger politely",
+"pose": "warn",
+"size": 150,
+"props": [
+[
+"🔋",
+90,
+1150,
+170
+],
+[
+"🔌",
+820,
+1180,
+150
+]
+]
+},
+"r56_say_no": {
+"bg": "pink",
+"a": "SAY NO",
+"b": "POLITELY 🙅",
+"sub": "Boss gives more work",
+"pose": "point",
+"size": 140,
+"props": [
+[
+"🙅",
+90,
+1150,
+170
+],
+[
+"📚",
+820,
+1180,
+150
+]
+]
+},
+"r57_weather_chat": {
+"bg": "orange",
+"a": "WEATHER",
+"b": "SMALL TALK ☁️",
+"sub": "Start a chat with anyone",
+"pose": "yay",
+"size": 120,
+"props": [
+[
+"☀️",
+90,
+1150,
+170
+],
+[
+"🌧️",
+820,
+1180,
+150
+]
+]
+},
+"r58_meet_parents": {
+"bg": "yellow",
+"a": "MEET HIS",
+"b": "PARENTS 👋",
+"sub": "Say this first",
+"pose": "think",
+"size": 140,
+"props": [
+[
+"👋",
+90,
+1150,
+170
+],
+[
+"🍰",
+820,
+1180,
+150
+]
+]
+},
+"r59_career_packs": {
+"bg": "blue",
+"a": "ENGLISH FOR",
+"b": "YOUR JOB 💼",
+"sub": "Free packs on the website",
+"pose": "point",
+"size": 130,
+"props": [
+[
+"💼",
+90,
+1150,
+170
+],
+[
+"🎧",
+820,
+1180,
+150
+]
+]
+}
+}

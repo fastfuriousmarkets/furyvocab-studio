@@ -40,6 +40,7 @@ if len(_s.argv)>1:
     cols=[('#FFD6EA','#BFE3FF'),('#FFE3C2','#D6F5DE'),('#FFF0A8','#E6DCFF'),('#C9F0FF','#FFD6EA'),('#D6F5DE','#FFE3C2'),('#E6DCFF','#FFF0A8')]
     CARDS={p[0]:dict(a=p[1],ai=p[2],b=p[3],bi=p[4],la=p[5],lb=p[6],rule_a=p[7],rule_b=p[8],ca=cols[i%6][0],cb=cols[i%6][1]) for i,p in enumerate(P)}
 for k, c in CARDS.items():
+    if len(_s.argv)>2 and k not in _s.argv[2:]: continue
     fs = lambda L: min(52, int(330/(0.56*max(len(w) for e,w in L))))
     rows = lambda L: "".join(f'<div class="r" style="font-size:{fs(L)}px"><span class="e">{e}</span>{w}</div>' for e, w in L)
     h = f'''<!doctype html><html><head><meta charset="utf-8"><style>

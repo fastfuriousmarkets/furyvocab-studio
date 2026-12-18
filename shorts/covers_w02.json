@@ -1,0 +1,9 @@
+{
+"w0104_food":{"bg":"orange","a":"CHEF WORDS","b":"TEST! 🍝","sub":"Say all 5 right","pose":"think","size":140,"props":[["🍝",90,1150,170],["🥨",820,1180,150]]},
+"w0105_shopping":{"bg":"pink","a":"SHOP LIKE","b":"A PRO! 🛍️","sub":"5 words you say wrong","pose":"oops","size":145,"props":[["🎟️",90,1150,170],["👜",820,1180,150]]},
+"w0106_weather":{"bg":"blue","a":"STORM","b":"WORDS! ⛈️","sub":"Can you say all 5?","pose":"warn","size":150,"props":[["🌪️",90,1150,170],["☔",820,1180,150]]},
+"w0107_tech":{"bg":"green","a":"TECH WORDS","b":"WRONG? 📱","sub":"5 words geeks love","pose":"point","size":135,"props":[["🤳",90,1150,170],["📶",820,1180,150]]},
+"w0108_feelings":{"bg":"yellow","a":"HOW DO","b":"YOU FEEL? 💛","sub":"5 feeling words","pose":"think","size":140,"props":[["🥳",90,1150,170],["😮‍💨",820,1180,150]]},
+"w0109_hobbies":{"bg":"pink","a":"HOBBY","b":"WORDS! 🎨","sub":"Silent K is hiding","pose":"yay","size":160,"props":[["🧶",90,1150,170],["🧩",820,1180,150]]},
+"w0110_health":{"bg":"green","a":"DOCTOR","b":"TEST! 🩺","sub":"5 health words","pose":"speak","size":160,"props":[["💉",90,1150,170],["🚑",820,1180,150]]}
+}
