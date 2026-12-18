@@ -1,0 +1,156 @@
+{
+"r67_extension": {
+"bg": "yellow",
+"a": "NEED MORE",
+"b": "TIME? ⏳",
+"sub": "Ask your boss like this",
+"pose": "think",
+"size": 130,
+"props": [
+[
+"📊",
+90,
+1150,
+170
+],
+[
+"📅",
+820,
+1180,
+150
+]
+]
+},
+"r68_new_colleague": {
+"bg": "green",
+"a": "NEW",
+"b": "COLLEAGUE? 🤝",
+"sub": "Say this first",
+"pose": "yay",
+"size": 135,
+"props": [
+[
+"🤝",
+90,
+1150,
+170
+],
+[
+"🪑",
+820,
+1180,
+150
+]
+]
+},
+"r69_read_articles": {
+"bg": "blue",
+"a": "READ 10 MIN",
+"b": "A DAY 📖",
+"sub": "Free on our website",
+"pose": "point",
+"size": 130,
+"props": [
+[
+"📖",
+90,
+1150,
+170
+],
+[
+"👆",
+820,
+1180,
+150
+]
+]
+},
+"r70_library_book": {
+"bg": "orange",
+"a": "BOOK",
+"b": "LATE? 📚",
+"sub": "Say sorry like a pro",
+"pose": "oops",
+"size": 145,
+"props": [
+[
+"📚",
+90,
+1150,
+170
+],
+[
+"💰",
+820,
+1180,
+150
+]
+]
+},
+"r71_noisy_neighbor": {
+"bg": "pink",
+"a": "NOISY",
+"b": "NEIGHBOR? 🔊",
+"sub": "Polite, not angry",
+"pose": "warn",
+"size": 135,
+"props": [
+[
+"🔊",
+90,
+1150,
+170
+],
+[
+"🌙",
+820,
+1180,
+150
+]
+]
+},
+"r72_vet": {
+"bg": "green",
+"a": "PET IS",
+"b": "SICK? 🐱",
+"sub": "Tell the vet this",
+"pose": "speak",
+"size": 145,
+"props": [
+[
+"🐱",
+90,
+1150,
+170
+],
+[
+"🏥",
+820,
+1180,
+150
+]
+]
+},
+"r73_parking": {
+"bg": "yellow",
+"a": "WHERE CAN",
+"b": "I PARK? 🅿️",
+"sub": "3 questions to ask",
+"pose": "think",
+"size": 130,
+"props": [
+[
+"🚗",
+90,
+1150,
+170
+],
+[
+"🎫",
+820,
+1180,
+150
+]
+]
+}
+}

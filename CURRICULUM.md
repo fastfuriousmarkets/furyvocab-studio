@@ -150,3 +150,17 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
 - Photo formats used: Wed sports picture grid (13/01). Next Wed: what's inside or parts of a thing. Next "Say it like a native" (even week, week of 18/01): WORK situation.
 - Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport, garden, bus stop, kitchen, laundry room.
 - VS pairs used in January 11 to 17: other/another, although/despite, lie/lay, economic/economical, afford/pay for, like/as, enough/too.
+- Week 18/01 to 24/01 (themes rotate day by day). Words: podcast/fivewords_spec.py w0118 to w0124.
+  | Day | 06:30 five words | 12:30 photo | 17:30 VS | 19:30 skit | Podcast |
+  |---|---|---|---|---|---|
+  | Mon 18 | Food (yogurt, steak, pancake, cucumber, cabbage) | Spot the words office desk (Work) | fewer/less | r67 ask for more time (Work) | Ep66 phone calls at work (Work) |
+  | Tue 19 | Shopping (discount, refund, warranty, wallet, installment) | Grammar prepositions of place | bored/boring | r68 new colleague (Work) | Ep67 your neighborhood (City) |
+  | Wed 20 | Health (dentist, bandage, thermometer, allergy, headache) | What's inside: school bag (School) | loose/lose | r69 Read articles (website) | Ep68 household chores (Home) |
+  | Thu 21 | Tech (keyboard, password, download, laptop, wireless) | Spot the words train station (City) | worse/worst | r70 late library book (School) | Ep69 clothes and fashion (Shopping) |
+  | Fri 22 | Feelings (nervous, grateful, curious, proud, confident) | Grammar question words | almost/most | r71 noisy neighbor (Home) | Ep70 study habits (School) |
+  | Sat 23 | Hobbies (chess, karaoke, gardening, pottery, origami) | Say it like a native: on a video call (WORK) | each/every | r72 sick pet at the vet (Animals) | Ep71 City Survival 4 |
+  | Sun 24 | Weather (humidity, drizzle, rainbow, breeze, lightning) | Recap quiz + odd one out | until/by | r73 where can I park (City) | Ep72 Shadow With Me 6 |
+- Grammar ladder done: prepositions of place (13), question words (14). Next: 15 there is / there are, 16 first conditional.
+- Photo formats used: Wed what's inside school bag (20/01). Next Wed: parts of a thing or opposites. Next "Say it like a native" (odd week, week of 25/01): daily life.
+- Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport, garden, bus stop, kitchen, laundry room, office desk, train station.
+- VS pairs used in January 18 to 24: fewer/less, bored/boring, loose/lose, worse/worst, almost/most, each/every, until/by.

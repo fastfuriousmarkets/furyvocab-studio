@@ -1,0 +1,156 @@
+{
+"w0118_food": {
+"bg": "orange",
+"a": "FOOD WORDS",
+"b": "WRONG? 🥞",
+"sub": "Steak is not steek",
+"pose": "oops",
+"size": 140,
+"props": [
+[
+"🥩",
+90,
+1150,
+170
+],
+[
+"🥞",
+820,
+1180,
+150
+]
+]
+},
+"w0119_shopping": {
+"bg": "green",
+"a": "MONEY",
+"b": "WORDS! 💳",
+"sub": "5 words shoppers mix up",
+"pose": "point",
+"size": 150,
+"props": [
+[
+"🏷️",
+90,
+1150,
+170
+],
+[
+"👛",
+820,
+1180,
+150
+]
+]
+},
+"w0120_health": {
+"bg": "blue",
+"a": "DOCTOR",
+"b": "TEST! 🩺",
+"sub": "Can you say all 5?",
+"pose": "think",
+"size": 150,
+"props": [
+[
+"🌡️",
+90,
+1150,
+170
+],
+[
+"🩹",
+820,
+1180,
+150
+]
+]
+},
+"w0121_tech": {
+"bg": "pink",
+"a": "TECH WORDS",
+"b": "WRONG? 💻",
+"sub": "Keyboard, not keyword",
+"pose": "warn",
+"size": 140,
+"props": [
+[
+"⌨️",
+90,
+1150,
+170
+],
+[
+"🔐",
+820,
+1180,
+150
+]
+]
+},
+"w0122_feelings": {
+"bg": "yellow",
+"a": "FEELING",
+"b": "WORDS! 😊",
+"sub": "5 words, 5 tricks",
+"pose": "yay",
+"size": 145,
+"props": [
+[
+"🥹",
+90,
+1150,
+170
+],
+[
+"😎",
+820,
+1180,
+150
+]
+]
+},
+"w0123_freetime": {
+"bg": "orange",
+"a": "HOBBY",
+"b": "TEST! 🎤",
+"sub": "Karaoke in English?",
+"pose": "speak",
+"size": 150,
+"props": [
+[
+"🎤",
+90,
+1150,
+170
+],
+[
+"♟️",
+820,
+1180,
+150
+]
+]
+},
+"w0124_weather": {
+"bg": "blue",
+"a": "WEATHER",
+"b": "WORDS! 🌈",
+"sub": "Can you say all 5?",
+"pose": "point",
+"size": 145,
+"props": [
+[
+"🌈",
+90,
+1150,
+170
+],
+[
+"⚡",
+820,
+1180,
+150
+]
+]
+}
+}
