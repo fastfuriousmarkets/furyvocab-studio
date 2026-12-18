@@ -20,7 +20,7 @@ Schedule (GMT+7, Joy 19/11, replaces earlier slots):
 7. Carousels: 3 entries in carousel_spec.py, `python3 carousel.py`.
 8. Media is already in R2 (week/<date>/ from the workflow): enable managed r2.dev domain, import to vidIQ (video_upload / upload_image), DISABLE the domain again.
 9. vidIQ drafts (0 credits): podcasts YouTube only with thumbnailImageId, chapters, IPA vocab, quiz, site link, tags; Shorts to YouTube (title, cover as thumbnail, own description) + TikTok (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true) + Instagram; carousels to Instagram AND TikTok photo mode (same images, separate TikTok caption with its own title up to 90 characters, PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, autoAddMusic true (Joy chose yes on 12/11)). Max 5 hashtags. No dashes in any text.
-10. Never publish without Joy's approval of the drafts. Send her a summary table + playlist mapping and wait for "duyệt hết".
+10. Joy pre-approved every week (18/12/2026): no drafts waiting for review. After the frame check, publish TikTok and Instagram at once in vidIQ and queue YouTube in yt_queue.json (api jobs). Tell Joy only the summary, or stop if a build failed or a frame looks wrong.
 11. Commit new episode/spec files to this repo.
 12. Playlists are sorted automatically by the "Playlists (auto)" workflow using playlists.json. When creating drafts, add every new YouTube title to "map" in playlists.json with its playlist (exact title), so sorting never depends on guessing; add a rule only when a new series starts. Fury Markets channels use playlists-fm.json and playlists-fmg.json the same way (their weekly batch adds titles to those maps).
 
