@@ -8,7 +8,18 @@
     "Trading Risk and Psychology",
     "Gold and Macro Explained"
   ],
-  "map": {},
+  "map": {
+    "Breakeven Inflation: How the Bond Market Guesses Inflation #shorts": "Gold and Macro Explained",
+    "PMI Explained: Why 50 Is the Line That Matters #shorts": "Gold and Macro Explained",
+    "Jobless Claims: The Fastest Read on the US Job Market #shorts": "Gold and Macro Explained",
+    "Same Gold, Different Price: Convert the Units First #shorts": "Gold and Macro Explained",
+    "Employment Cost Index: The Wage Gauge the Fed Watches #shorts": "Gold and Macro Explained",
+    "Where to Put Your Stop Loss and Take Profit #shorts": "Trading Risk and Psychology",
+    "Risk Reward Ratio: Win Less and Still Profit #shorts": "Trading Risk and Psychology",
+    "New Year Trading Resolutions vs Week One 😅 #shorts": "Trading Risk and Psychology",
+    "1 Loss, 10 Revenge Trades: The Overtrading Trap 😅 #shorts": "Trading Risk and Psychology",
+    "How to Build a Trading Plan in 6 Steps | Fury Markets Podcast": "Fury Markets Podcast"
+  },
   "rules": [
     {
       "match": "Podcast",
