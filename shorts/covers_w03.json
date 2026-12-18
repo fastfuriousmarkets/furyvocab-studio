@@ -1,0 +1,156 @@
+{
+"w0111_city": {
+"bg": "blue",
+"a": "STREET",
+"b": "WORDS! 🚦",
+"sub": "Can you say all 5?",
+"pose": "point",
+"size": 145,
+"props": [
+[
+"🚦",
+90,
+1150,
+170
+],
+[
+"🚕",
+820,
+1180,
+150
+]
+]
+},
+"w0112_home": {
+"bg": "orange",
+"a": "HOME WORDS",
+"b": "WRONG? 🏠",
+"sub": "Silent K is hiding",
+"pose": "oops",
+"size": 140,
+"props": [
+[
+"🚪",
+90,
+1150,
+170
+],
+[
+"🪜",
+820,
+1180,
+150
+]
+]
+},
+"w0113_school": {
+"bg": "yellow",
+"a": "SCHOOL",
+"b": "TEST! 🎓",
+"sub": "5 words students mix up",
+"pose": "think",
+"size": 150,
+"props": [
+[
+"📚",
+90,
+1150,
+170
+],
+[
+"🎓",
+820,
+1180,
+150
+]
+]
+},
+"w0114_travel": {
+"bg": "blue",
+"a": "TRAVEL",
+"b": "WORDS! ✈️",
+"sub": "Say them like a pro",
+"pose": "yay",
+"size": 150,
+"props": [
+[
+"🛂",
+90,
+1150,
+170
+],
+[
+"🧳",
+820,
+1180,
+150
+]
+]
+},
+"w0115_nature": {
+"bg": "green",
+"a": "NATURE",
+"b": "TEST! 🌋",
+"sub": "Can you say all 5?",
+"pose": "warn",
+"size": 150,
+"props": [
+[
+"🌋",
+90,
+1150,
+170
+],
+[
+"💦",
+820,
+1180,
+150
+]
+]
+},
+"w0116_work": {
+"bg": "pink",
+"a": "OFFICE WORDS",
+"b": "WRONG? 💼",
+"sub": "5 words bosses use",
+"pose": "speak",
+"size": 135,
+"props": [
+[
+"🧾",
+90,
+1150,
+170
+],
+[
+"🗒️",
+820,
+1180,
+150
+]
+]
+},
+"w0117_animals": {
+"bg": "yellow",
+"a": "ZOO",
+"b": "WORDS! 🦒",
+"sub": "5 animals, 5 tricks",
+"pose": "point",
+"size": 150,
+"props": [
+[
+"🦒",
+90,
+1150,
+170
+],
+[
+"🐧",
+820,
+1180,
+150
+]
+]
+}
+}

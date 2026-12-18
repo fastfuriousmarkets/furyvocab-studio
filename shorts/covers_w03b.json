@@ -1,0 +1,156 @@
+{
+"r60_late_meeting": {
+"bg": "yellow",
+"a": "JOINED A",
+"b": "MEETING LATE? 💻",
+"sub": "Say this, not sorry sorry",
+"pose": "think",
+"size": 125,
+"props": [
+[
+"💻",
+90,
+1150,
+170
+],
+[
+"⏰",
+820,
+1180,
+150
+]
+]
+},
+"r61_bank_account": {
+"bg": "green",
+"a": "OPEN A",
+"b": "BANK ACCOUNT 🏦",
+"sub": "Ask these 3 questions",
+"pose": "point",
+"size": 125,
+"props": [
+[
+"🏦",
+90,
+1150,
+170
+],
+[
+"💳",
+820,
+1180,
+150
+]
+]
+},
+"r62_phone_message": {
+"bg": "pink",
+"a": "TAKE A",
+"b": "MESSAGE 📞",
+"sub": "On a work call",
+"pose": "speak",
+"size": 140,
+"props": [
+[
+"📞",
+90,
+1150,
+170
+],
+[
+"📝",
+820,
+1180,
+150
+]
+]
+},
+"r63_ipa_sounds": {
+"bg": "blue",
+"a": "SHIP OR",
+"b": "SHEEP? 🐑",
+"sub": "Hear every sound",
+"pose": "think",
+"size": 145,
+"props": [
+[
+"🔊",
+90,
+1150,
+170
+],
+[
+"🐑",
+820,
+1180,
+150
+]
+]
+},
+"r64_other_size": {
+"bg": "orange",
+"a": "WRONG",
+"b": "SIZE? 👟",
+"sub": "Ask like this",
+"pose": "oops",
+"size": 150,
+"props": [
+[
+"👟",
+90,
+1150,
+170
+],
+[
+"🪞",
+820,
+1180,
+150
+]
+]
+},
+"r65_congratulate": {
+"bg": "pink",
+"a": "GOOD NEWS?",
+"b": "SAY THIS 🎉",
+"sub": "Friends love it",
+"pose": "yay",
+"size": 135,
+"props": [
+[
+"🎉",
+90,
+1150,
+170
+],
+[
+"💍",
+820,
+1180,
+150
+]
+]
+},
+"r66_taxi": {
+"bg": "yellow",
+"a": "TAXI",
+"b": "ENGLISH 🚕",
+"sub": "Tell the driver where",
+"pose": "point",
+"size": 145,
+"props": [
+[
+"🚕",
+90,
+1150,
+170
+],
+[
+"🪙",
+820,
+1180,
+150
+]
+]
+}
+}

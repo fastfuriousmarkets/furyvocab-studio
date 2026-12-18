@@ -136,3 +136,17 @@ Joy asked again for: grammar, visual pictures of everyday objects, common phrase
 - Photo formats used: Wed bike parts (06/01). Next Wed: opposites or picture grid. Next "Say it like a native" (odd week, week of 11/01): daily life.
 - Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport, garden, bus stop.
 - VS pairs used in January 04 to 10: during/while, wait/expect, ago/before, so/such, everyday/every day, stay/live, used to/get used to.
+- Week 11/01 to 17/01 (themes rotate day by day). Words: podcast/fivewords_spec.py w0111 to w0117.
+  | Day | 06:30 five words | 12:30 photo | 17:30 VS | 19:30 skit | Podcast |
+  |---|---|---|---|---|---|
+  | Mon 11 | City (roundabout, commuter, crosswalk, pothole, skyscraper) | Spot the words kitchen (Food) | other/another | r60 joined a meeting late (Work) | Ep59 short presentation (Work) |
+  | Tue 12 | Home (wardrobe, doorknob, staircase, hallway, attic) | Grammar some / any | although/despite | r61 open a bank account (Shopping) | Ep60 childhood (People) |
+  | Wed 13 | School (semester, lecture, tuition, diploma, syllabus) | Picture grid sports (Free time) | lie/lay | r62 take a phone message (Work) | Ep61 travel plans (Travel) |
+  | Thu 14 | Travel (customs, departure, layover, passport, boarding) | Spot the words laundry room (Home) | economic/economical | r63 IPA sounds (website) | Ep62 social media (Tech) |
+  | Fri 15 | Nature (waterfall, volcano, canyon, valley, cliff) | Grammar a / an / the | afford/pay for | r64 ask for another size (Shopping) | Ep63 ask for help at work (Work) |
+  | Sat 16 | Work (promotion, supervisor, invoice, agenda, overtime) | Say it like a native: at the post office (daily life) | like/as | r65 congratulate a friend (People) | Ep64 Fury's Cafe roleplay |
+  | Sun 17 | Animals (giraffe, penguin, kangaroo, squirrel, hedgehog) | Recap quiz + odd one out | enough/too | r66 taxi (City) | Ep65 Career English 2 |
+- Grammar ladder done: some / any (10), a / an / the (11). Next: 12 in / on / at time is already used, so 13 prepositions of place, 14 question words.
+- Photo formats used: Wed sports picture grid (13/01). Next Wed: what's inside or parts of a thing. Next "Say it like a native" (even week, week of 18/01): WORK situation.
+- Spot the words scenes used: living room, supermarket, bathroom, pharmacy, winter park, classroom, airport, garden, bus stop, kitchen, laundry room.
+- VS pairs used in January 11 to 17: other/another, although/despite, lie/lay, economic/economical, afford/pay for, like/as, enough/too.
