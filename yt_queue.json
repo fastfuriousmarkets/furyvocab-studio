@@ -848,12 +848,27 @@
   },
   {
    "item": "f18_travel",
-   "air": "2026-12-18 06:30",
+   "air": "2026-12-18 18:00",
    "postId": "125c392f-69a5-403c-be75-beac78416e84",
    "yt_publication": "88a78ef7-e092-4b9d-97c0-bfc9a7da089d",
    "status": "pending",
    "channel": "FuryVocab",
-   "prio": 4
+   "prio": 4,
+   "orig_air": "2026-12-18 06:30",
+   "api": {
+    "r2_key": "week/2026-12-03/f18_travel.mp4",
+    "cover_key": "week/2026-12-03/f18_travel_cover.jpg",
+    "title": "Airport Test! Can You Say These 5 Travel Words? 🧳 #shorts",
+    "description": "Airport test! 5 travel words to say right 🧳\n\nluggage /ˈlʌɡɪdʒ/ · 2 parts: LUG · ij\nitinerary /aɪˈtɪnəreri/ · stress on TIN: ai · TIN · uh · rair · ee\npassenger /ˈpæsəndʒər/ · stress on 1: PAS · un · jer\nsouvenir /ˌsuːvəˈnɪr/ · stress at the end: soo · vuh · NEER\ncruise /kruːz/ · 1 part: KROOZ\n\nHow many did you get right? Comment your score 👇\nPractice every sound with real audio, free: https://english.fastfuriousmarkets.com (link in bio)\n#englishpronunciation #learnenglish #travelenglish #englishvocabulary #furyvocab",
+    "tags": [
+     "english pronunciation",
+     "travel english",
+     "learn english",
+     "english vocabulary",
+     "airport english"
+    ],
+    "categoryId": "27"
+   }
   },
   {
    "item": "FM_sang040",
