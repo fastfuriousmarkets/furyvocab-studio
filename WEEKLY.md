@@ -46,8 +46,11 @@ Before capturing site screens, check EN mode for leftover Vietnamese; small text
 - TikTok: most posts sit at 100 to 150 plays; the ones that broke 300 are practical speaking situations people face (job interview "Tell me about yourself", small talk "How's it going?"). Prioritize real situation topics (interview, work chat, travel problems, complaints, phone calls) for clips and PR episodes.
 - Long podcasts get 0 to 18 views so far (new channel, search driven). Keep the daily schedule, but make titles search phrases people type ("English listening practice", "job interview English conversation"), pin a comment on every Short linking its full episode, and end each Short with "Full episode on the channel".
 
-## Thumbnails for Shorts (19/11)
-YouTube often ignores a thumbnail attached at upload for Shorts. After the YouTube video exists, set the sunburst cover with vidiq_update_video_thumbnail (5 credits each). Check vidiq_balance first; if credits are short, send Joy the covers as a zip named by date so she can upload them in YouTube Studio, and say so plainly. Never report thumbnails as done without checking.
+## Thumbnails for Shorts (updated 18/12/2026, free)
+YouTube thumbnails are now set by the GitHub uploader (scripts/yt_upload.py calls thumbnails.set with the item's "cover_key" or "cover_url"), so vidIQ thumbnail calls (5 credits each) are no longer used for any item that has an "api" job.
+- Every "api" job in yt_queue.json MUST carry "cover_key" (week/<run date>/<item>_cover.jpg) so the cover is applied at upload.
+- Never call vidiq_update_video_thumbnail for api items. Use it only for legacy items without "api", and only if vidiq_balance shows enough credits.
+- The uploader prints "thumbnail: set" or "thumbnail: not set" in its log; check the "YouTube queue (API, free)" run if a cover looks missing.
 
 ## Fury VS cards (Joy 20/11, learned from @learntrainenglish / Vocab app, remixed, never copied)
 Format that works for them: one confusing pair, split screen in two soft colours, 5 short collocations per side, each with an icon, a fill in the blank question in the caption, a one line rule.
