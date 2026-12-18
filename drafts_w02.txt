@@ -1,4 +1,4 @@
-TikTok posts scheduled (GMT+7). postId
+TikTok and Instagram posts scheduled (GMT+7). postId. Instagram added 18/12 after reconnect.
 04/01 06:30 w0104_food 9a6bc9d1-67ab-4206-93ed-16d85e75c445 (has refused IG destination)
 05/01 06:30 w0105_shopping 638be2bb-e055-41ab-ba77-a5c652df9d7c
 06/01 06:30 w0106_weather 12bad237-2326-420e-91ab-256030f97365
