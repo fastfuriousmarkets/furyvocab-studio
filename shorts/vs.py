@@ -63,8 +63,8 @@ ff-fury{{position:absolute;left:50%;bottom:20px;transform:translateX(-50%)}}
 </body></html>'''
     open(f"{k}.html","w").write(h)
     out=f"/home/claude/fv/vs/dec/{k}.png" if len(_s.argv)>1 else f"/home/claude/fv/vs/{k}.png"
-    if _s.argv[1:]==["jan"]:  # January cards go out with the other photo posts
+    if (len(_s.argv)>1 and _s.argv[1]=="jan"):  # January cards go out with the other photo posts
         import os; os.makedirs(f"/home/claude/fv/carousels/vs_{k}",exist_ok=True); out=f"/home/claude/fv/carousels/vs_{k}/01.png"
     subprocess.run(["python3","/tmp/shot.py","1080","1350",f"/home/claude/fv/vs/{k}.html",out],check=True)
-    if _s.argv[1:]==["jan"]:
+    if (len(_s.argv)>1 and _s.argv[1]=="jan"):
         from PIL import Image; Image.open(out).convert("RGB").save(out[:-3]+"jpg",quality=90)
