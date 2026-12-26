@@ -2821,7 +2821,7 @@
    "item": "FM_sang050",
    "air": "2026-12-28 07:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/FurySang050.mp4",
@@ -2838,7 +2838,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-26",
+   "via": "api",
+   "yt_video": "PfYo53lt3K0"
   },
   {
    "item": "FM_en050",
@@ -2866,7 +2869,7 @@
    "item": "FM_toi050",
    "air": "2026-12-28 19:30",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/Fury050.mp4",
@@ -2884,7 +2887,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-26",
+   "via": "api",
+   "yt_video": "8mbZbSmJ1r4"
   },
   {
    "item": "FM_sang051",
@@ -3366,7 +3372,7 @@
    "item": "FM_pod14",
    "air": "2026-12-28 20:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 1,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/podcast/Fury-podcast-14-ke-hoach-4-rui-ro.mp4",
@@ -3384,7 +3390,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-26",
+   "via": "api",
+   "yt_video": "dR_JEoWVZQ0"
   },
   {
    "item": "FM_pod15",
