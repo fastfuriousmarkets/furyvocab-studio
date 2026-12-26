@@ -2847,7 +2847,7 @@
    "item": "FM_en050",
    "air": "2026-12-28 21:00",
    "channel": "Fury Markets Global",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/FuryEN050.mp4",
@@ -2863,7 +2863,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-26",
+   "via": "api",
+   "yt_video": "m5QqFRafRMA"
   },
   {
    "item": "FM_toi050",
@@ -3446,7 +3449,7 @@
    "item": "FM_pod14en",
    "air": "2026-12-28 21:00",
    "channel": "Fury Markets Global",
-   "status": "pending",
+   "status": "done",
    "prio": 1,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/podcast/Fury-podcast-14-en.mp4",
@@ -3463,7 +3466,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-26",
+   "via": "api",
+   "yt_video": "53xRMAhaN_I"
   },
   {
    "item": "FM_dai_kehoach",
