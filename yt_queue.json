@@ -2925,7 +2925,7 @@
    "item": "FM_en051",
    "air": "2026-12-29 21:00",
    "channel": "Fury Markets Global",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/FuryEN051.mp4",
@@ -2941,7 +2941,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-27",
+   "via": "api",
+   "yt_video": "peBoHFRBqzc"
   },
   {
    "item": "FM_toi051",
