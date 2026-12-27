@@ -2899,7 +2899,7 @@
    "item": "FM_sang051",
    "air": "2026-12-29 07:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/FurySang051.mp4",
@@ -2916,7 +2916,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-27",
+   "via": "api",
+   "yt_video": "8hC9_3aH8ho"
   },
   {
    "item": "FM_en051",
@@ -2944,7 +2947,7 @@
    "item": "FM_toi051",
    "air": "2026-12-29 19:30",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/Fury051.mp4",
@@ -2962,7 +2965,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-27",
+   "via": "api",
+   "yt_video": "e9n6xBx8HSo"
   },
   {
    "item": "FM_sang052",
@@ -3289,7 +3295,7 @@
    "item": "FM_meme08",
    "air": "2026-12-29 12:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/meme/Fury-meme-08.mp4",
@@ -3305,7 +3311,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-27",
+   "via": "api",
+   "yt_video": "q2bJLnUwApQ"
   },
   {
    "item": "FM_meme08en",
