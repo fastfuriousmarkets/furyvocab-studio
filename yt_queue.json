@@ -3133,7 +3133,7 @@
    "item": "FM_sang054",
    "air": "2027-01-01 07:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/FurySang054.mp4",
@@ -3150,7 +3150,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-30",
+   "via": "api",
+   "yt_video": "cO7fm4bXb2w"
   },
   {
    "item": "FM_en054",
@@ -3178,7 +3181,7 @@
    "item": "FM_toi054",
    "air": "2027-01-01 19:30",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/Fury054.mp4",
@@ -3196,7 +3199,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-30",
+   "via": "api",
+   "yt_video": "H_rP98yJvO4"
   },
   {
    "item": "FM_sang055",
@@ -3365,7 +3371,7 @@
    "item": "FM_meme09",
    "air": "2027-01-01 12:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 3,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/meme/Fury-meme-09.mp4",
@@ -3381,7 +3387,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-30",
+   "via": "api",
+   "yt_video": "uZVSVf0P7_Q"
   },
   {
    "item": "FM_meme09en",
@@ -3462,7 +3471,7 @@
    "item": "FM_pod16",
    "air": "2027-01-01 20:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 1,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/podcast/Fury-podcast-16-ke-hoach-6-ky-luat.mp4",
@@ -3479,7 +3488,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-30",
+   "via": "api",
+   "yt_video": "lFMxj4I0_18"
   },
   {
    "item": "FM_pod14en",
