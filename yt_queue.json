@@ -3211,7 +3211,7 @@
    "item": "FM_sang055",
    "air": "2027-01-02 07:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/FurySang055.mp4",
@@ -3228,7 +3228,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-31",
+   "via": "api",
+   "yt_video": "9uuAwO8QnW4"
   },
   {
    "item": "FM_en055",
@@ -3256,7 +3259,7 @@
    "item": "FM_toi055",
    "air": "2027-01-02 19:30",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/Fury055.mp4",
@@ -3274,7 +3277,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2026-12-31",
+   "via": "api",
+   "yt_video": "5APo9uh5lok"
   },
   {
    "item": "FM_sang056",
