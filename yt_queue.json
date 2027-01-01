@@ -3289,7 +3289,7 @@
    "item": "FM_sang056",
    "air": "2027-01-03 07:00",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 4,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/short/FurySang056.mp4",
@@ -3306,7 +3306,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2027-01-01",
+   "via": "api",
+   "yt_video": "m_gMbwC6U4E"
   },
   {
    "item": "FM_en056",
@@ -3538,7 +3541,7 @@
    "item": "FM_dai_kehoach",
    "air": "2027-01-03 19:30",
    "channel": "Fury Markets",
-   "status": "pending",
+   "status": "done",
    "prio": 1,
    "api": {
     "url": "https://fastfuriousmarkets.com/social/lo-2026-12-28/dai/Fury-cach-viet-ke-hoach-giao-dich.mp4",
@@ -3556,7 +3559,10 @@
      "Fury Markets"
     ],
     "categoryId": "27"
-   }
+   },
+   "sent": "2027-01-01",
+   "via": "api",
+   "yt_video": "5NjO8ZvbtM8"
   }
  ]
 }
